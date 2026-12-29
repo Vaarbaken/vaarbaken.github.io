@@ -11,7 +11,7 @@ jobs:
   ophalen:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    environment: { name: github-pages, url: "${{ steps.zet.outputs.page_url }}" }
+    environment: { name: github-pages, url: "${{ steps.zet.outputs.page_url || steps.weer.outputs.page_url }}" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,6 +29,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with: { path: uit }
       - id: zet
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      # GitHub vindt het pakket soms niet meteen; dan na een halve minuut nog een keer.
+      - if: steps.zet.outcome == 'failure'
+        run: sleep 30
+      - id: weer
+        if: steps.zet.outcome == 'failure'
         uses: actions/deploy-pages@v4
       # Pas na het plaatsen melden dat een bron niet lukte.
       - if: steps.haal.outcome == 'failure'
