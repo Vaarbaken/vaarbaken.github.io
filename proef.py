@@ -24,4 +24,10 @@ def counts(quiet): return [(date(2027, 1, 4) + timedelta(i), 5 if i % 7 == quiet
 assert haal.shift(counts(6)) == 0 and haal.shift(counts(0)) == 1 and haal.shift(counts(3)) is None and haal.shift([(d, 40) for d, _ in counts(1)]) is None
 a = {"start": 0, "op": 1, "cm": [1, 2, None]}; b = {"start": 600_000, "op": 2, "cm": [9, 3, 4]}
 assert haal.merge(a, b, 0) == {"start": 0, "op": 2, "cm": [1, 9, 3, 4]} and haal.merge(a, b, 600_000)["start"] == 600_000
+import tonnen
+def ton(x=4.5, y=52.5, **p): return tonnen.rws({"properties": p, "geometry": {"type": "MultiPoint", "coordinates": [[x, y]]}}).split("\t")
+assert ton(objKleur="4", objVorm="spits", ttKleur="Kegel, punt naar boven", benaming="A 21", vTtC="L", signGroep="Iso (isophased)", signGrC="7", signPerio="(1)", lichtKlC="8", opgeheven="4") == ["450000", "5250000", "k", "4", "u", "A 21", "Iso G 8s"]
+assert ton(objKleur="6,2,6", objVorm="spar", ttKleur="2 Kegels, punten naar elkaar", benaming="X", vTtC="1", signGroep="Niet toegewezen", signGrC="#")[2:] == ["p", "626", "W", "X", ""]
+assert ton(objKleur="3,1", objVorm="bol", ttKleur="X", benaming="VR", vTtC="2", signGrC="#")[3] == "31v"
+assert tonnen.frl({"attributes": {"TYPE_OMSCHRIJVING": "cardinaal boei zuid", "SUBTHEMA": "cardinale boei", "NAAM": "Z1", "TOPTEKEN": " ", "LICHT": " "}, "geometry": {"x": 5.7, "y": 53.0}}).split("\t")[3:5] == ["62", "S"]
 print("proeven goed")
