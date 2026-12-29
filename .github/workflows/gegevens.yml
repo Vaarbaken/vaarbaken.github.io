@@ -3,6 +3,8 @@ name: gegevens
 on:
   schedule: [{ cron: "7,17,27,37,47,57 * * * *" }]
   workflow_dispatch:
+  # Een wijziging aan de website gaat meteen online.
+  push: { branches: [main] }
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: gegevens, cancel-in-progress: false }
 jobs:
