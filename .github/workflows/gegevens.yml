@@ -1,0 +1,33 @@
+# Haalt de gegevens op en zet ze met de website online. Draait gratis in een openbare opslagplaats.
+name: gegevens
+on:
+  schedule: [{ cron: "7,17,27,37,47,57 * * * *" }]
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: gegevens, cancel-in-progress: false }
+jobs:
+  ophalen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: { name: github-pages, url: "${{ steps.zet.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      # De vorige goede bestanden: mislukt er een bron, dan blijven die staan.
+      - uses: actions/cache/restore@v4
+        with: { path: publiek, key: "publiek-${{ github.run_id }}", restore-keys: publiek- }
+      - run: python proef.py
+      - id: haal
+        continue-on-error: true
+        run: python haal.py
+      - uses: actions/cache/save@v4
+        with: { path: publiek, key: "publiek-${{ github.run_id }}" }
+      - run: mkdir -p uit/gegevens && cp -r website/. uit/ && cp publiek/* uit/gegevens/
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: uit }
+      - id: zet
+        uses: actions/deploy-pages@v4
+      # Pas na het plaatsen melden dat een bron niet lukte.
+      - if: steps.haal.outcome == 'failure'
+        run: cat publiek/stand.json && exit 1

@@ -1,0 +1,194 @@
+"""Haalt de gegevens voor de app bij de bronnen op, controleert ze en zet ze klaar in de map publiek. Alleen de standaardbibliotheek van Python.
+
+Elk onderdeel staat op zichzelf: mislukt er een, dan blijft het vorige goede bestand staan en komt de fout in stand.json.
+Gebruik: python haal.py [--map publiek] [--alleen getij,stremmingen,...] [--nu]"""
+import argparse, concurrent.futures as cf, gzip, hashlib, json, os, re, struct, sys, time, urllib.parse, urllib.request
+from datetime import date, datetime, timedelta, timezone
+
+HERE = os.path.dirname(os.path.abspath(__file__)); CET = timezone(timedelta(hours=1))
+FIS = "https://www.vaarweginformatie.nl/wfswms/dataservice/1.4"; NTS = "https://www.vaarweginformatie.nl/frp/api/messages/nts/summaries"
+TIDE = "https://ddapi20-waterwebservices.rijkswaterstaat.nl/ONLINEWAARNEMINGENSERVICES/OphalenWaarnemingen"
+RAIL = "https://services-eu1.arcgis.com/i9nHmdn9BFM05DeE/arcgis/rest/services/Spoorbruggen/FeatureServer"
+RWS = ("https://service.pdok.nl/rws/vaarwegmarkeringen-nederland/wfs/v1_0?service=WFS&version=2.0.0&request=GetFeature&typeNames=vaarwegmarkeringen-nederland:"
+       "vaarweg_markeringen_drijvend_rd&outputFormat=application/json&srsName=EPSG:4326&count=1000&startIndex=")
+FRL = ("https://geoportaal.fryslan.nl/arcgis/rest/services/ProvinciaalGeoRegister/PGR2/MapServer/7/query?f=json&outSR=4326&resultRecordCount=1000"
+       "&outFields=SUBTHEMA,TYPE_OMSCHRIJVING,NAAM,TOPTEKEN,LICHT&orderByFields=OBJECTID&where=1%3D1&resultOffset=")
+# Hoe oud een onderdeel mag worden voordat het opnieuw wordt opgehaald, in minuten.
+AGE = {"getij": 9, "stremmingen": 29, "vaarwegen": 12 * 60, "spoorbruggen": 24 * 60, "tonnen": 24 * 60}
+FORECAST = 3 * 60; STEP = 600_000
+
+class Bad(Exception): pass
+
+def get(url, body=None, times=3):
+    for n in range(times):
+        try:
+            h = {"User-Agent": "Mozilla/5.0 (compatible; data-fetch)", "Accept-Encoding": "gzip"}
+            if body is not None: h["Content-Type"] = "application/json"
+            with urllib.request.urlopen(urllib.request.Request(url, None if body is None else json.dumps(body).encode(), h), timeout=60) as r:
+                d = r.read(); d = gzip.decompress(d) if r.headers.get("Content-Encoding") == "gzip" else d
+                return json.loads(d) if d.strip() else None
+        except Exception:
+            if n == times - 1: raise
+            time.sleep(2 * (n + 1))
+
+def ms(t): return int(t.timestamp() * 1000)
+
+# ---- getij
+def stations():
+    """Codes van de plaatsen met een verwachting, uit hetzelfde bestand als de app."""
+    with open(os.path.join(HERE, "plaatsen.txt"), encoding="utf8") as f: return [l.strip() for l in f if l.strip()]
+
+def series(o, least):
+    v = {}
+    for w in (o or {}).get("WaarnemingenLijst") or []:
+        for m in w["MetingenLijst"]:
+            x = (m.get("Meetwaarde") or {}).get("Waarde_Numeriek")
+            if x is not None and abs(x) < 1000: v[ms(datetime.fromisoformat(m["Tijdstip"]))] = int(x + .5) if x >= 0 else -int(-x + .5)
+    if len(v) < least: return None
+    a = min(v); return {"start": a, "op": 0, "cm": [v.get(t) for t in range(a, max(v) + 1, STEP)]}
+
+def merge(old, new, first):
+    v = {}
+    for s in (old, new):
+        if s: v.update({s["start"] + i * STEP: c for i, c in enumerate(s["cm"]) if c is not None and s["start"] + i * STEP >= first})
+    if not v: return None
+    a = min(v); return {"start": a, "op": new["op"], "cm": [v.get(t) for t in range(a, max(v) + 1, STEP)]}
+
+def tide(old, now):
+    old = old or {}; today = datetime.fromtimestamp(now / 1000, CET).replace(hour=0, minute=0, second=0, microsecond=0); day = ms(today)
+    fc, me = dict(old.get("reeksen", {})), dict(old.get("gemeten", {})); codes = stations()
+    def ask(code, kind, since=None):
+        meta = {"Grootheid": {"Code": "WATHTE"}, "ProcesType": kind}
+        if kind != "meting": meta["Groepering"] = {"Code": ""}
+        f = lambda t: t.isoformat(timespec="milliseconds")
+        b = datetime.fromtimestamp(since / 1000, CET) if since else today
+        s = series(get(TIDE, {"Locatie": {"Code": code}, "AquoPlusWaarnemingMetadata": {"AquoMetadata": meta}, "Periode": {"Begindatumtijd": f(b), "Einddatumtijd": f(today + timedelta(days=1 if kind == "meting" else 4))}}, 2), 1 if kind == "meting" else 6)
+        if s: s["op"] = now
+        return s
+    want = [("verwachting", c, None) for c in codes if now - fc.get(c, {}).get("op", 0) > FORECAST * 60_000]
+    for c in codes:
+        m = me.get(c); end = m["start"] + (len(m["cm"]) - 1) * STEP if m else 0; want.append(("meting", c, end if end > day else None))
+    def one(w):
+        try: return w, ask(w[1], w[0], w[2]), None
+        except Exception as e: return w, None, e
+    good, bad = {"verwachting": 0, "meting": 0}, 0
+    with cf.ThreadPoolExecutor(6) as p:
+        for (kind, c, _), s, e in p.map(one, want):
+            bad += e is not None
+            if not s: continue
+            good[kind] += 1
+            if kind == "meting": me[c] = merge(me.get(c), s, day - 86_400_000)
+            else: fc[c] = s
+    if bad > len(want) / 2: raise Bad(f"{bad} van {len(want)} vragen over het getij mislukt")
+    end = lambda s: s["start"] + (len(s["cm"]) - 1) * STEP
+    fc = {c: s for c, s in fc.items() if end(s) > now}; me = {c: s for c, s in me.items() if s and end(s) > now - 86_400_000}
+    if len(fc) < len(codes) / 2: raise Bad(f"maar {len(fc)} van {len(codes)} verwachtingen")
+    return {"opgehaald": now, "reeksen": fc, "gemeten": me}, f"{len(fc)} verwachtingen, {len(me)} metingen ({good['verwachting']} en {good['meting']} nieuw, {bad} mislukt)"
+
+# ---- vaarwegen
+KEEP = {k: v.split() for k, v in {
+    "bridge": "Id Name City Geometry FairwaySectionId FairwayId CanOpen PhoneNumber OperatingTimesId Note IsRemoteControlled Condition MhwReferenceLevel",
+    "lock": "Id Name City Geometry FairwaySectionId FairwayId PhoneNumber OperatingTimesId Note IsRemoteControlled Condition", "chamber": "Id ParentId Length GateWidth",
+    "opening": "ParentId Type HeightClosed ClearanceHeightClosed ClearanceHeightOpened", "operatingtimes": "Id Name Note SignInPeriod NormalSchedules HolidaySchedules ExceptionSchedules",
+    "radiocallinpoint": "ParentId VhfChannels Note", "section": "Id StartJunctionId EndJunctionId FairwayId Geometry", "fairway": "Id Name",
+    "touristharbour": "Id Name Geometry VinHarbourId LongStayPlaces ShortStayPlaces SuppliesFuel Condition", "vinharbour": "Id City Note"}.items()}
+
+def fairways(old, now):
+    g = get(FIS + "/geogeneration"); n = g["GeoGeneration"]
+    if old and old.get("generation") == n and all(k in old for k in KEEP): return old, f"generatie {n}, niets nieuws"
+    out = {"generation": n, "published": g.get("PublicationDate") or ""}; page = lambda t, o: get(f"{FIS}/{n}/{t}?offset={o}&count=500")
+    with cf.ThreadPoolExecutor(4) as p:
+        for t, first in zip(KEEP, list(p.map(lambda t: page(t, 0), KEEP))):
+            total = first["TotalCount"]; rows = first["Result"] + [r for q in p.map(lambda o: page(t, o), range(500, total, 500)) for r in q["Result"]]
+            if len(rows) < total: raise Bad(f"onvolledig: {t} {len(rows)} van {total}")
+            if old and len(rows) < .8 * len(old.get(t, [])): raise Bad(f"{t} is ineens veel kleiner: {len(old[t])} naar {len(rows)}")
+            out[t] = [{k: r[k] for k in KEEP[t] if k in r} for r in rows]
+    return out, f"generatie {n}, {sum(len(out[t]) for t in KEEP)} onderdelen"
+
+def notices(old, now):
+    r = get(f"{NTS}?validFrom={now}&validUntil={now + 14 * 86_400_000}&ntsTypes=FTM&limitationGroup=ALL")
+    if not isinstance(r, list): raise Bad("geen lijst met berichten")
+    if old and len(old) > 40 and len(r) < len(old) / 4: raise Bad(f"ineens veel minder berichten: {len(old)} naar {len(r)}")
+    return r, f"{len(r)} berichten"
+
+# ---- spoorbruggen
+def shift(counts):
+    """Het rustigste patroon hoort op zondag; valt het op maandag, dan staan de datums een dag te laat."""
+    avg = []
+    for w in range(7):
+        l = [n for d, n in counts if d.weekday() == w]; days = len({d for d, _ in counts if d.weekday() == w})
+        if not days: return None
+        avg.append(sum(l) / days)
+    low = min(range(7), key=lambda w: avg[w])
+    return None if avg[low] > .75 * sum(avg) / 7 else {6: 0, 0: 1}.get(low)
+
+def rail(old, now):
+    def q(layer, **p):
+        r = get(f"{RAIL}/{layer}/query?" + urllib.parse.urlencode({"f": "json", **p}))
+        if "error" in r: raise Bad("ProRail gaf een fout")
+        return r
+    today = datetime.fromtimestamp(now / 1000, CET).date(); slots = {}; off = 0
+    while True:
+        r = q(1, where=f"datum>=DATE '{today - timedelta(1)}' AND datum<DATE '{today + timedelta(60)}'", outFields="brug_afkorting,netto_open,netto_dicht,datum", orderByFields="OBJECTID", resultOffset=off, resultRecordCount=2000)
+        for f in r["features"]:
+            a = f["attributes"]
+            if a["netto_open"] and a["netto_dicht"]: slots.setdefault(a["brug_afkorting"], {}).setdefault(date(1970, 1, 1) + timedelta(a["datum"] // 86_400_000), []).append((a["netto_open"], a["netto_dicht"]))
+        off += len(r["features"])
+        if not r["features"] or not r.get("exceededTransferLimit"): break
+    s = shift([(d, len(l)) for b in slots.values() for d, l in b.items()])
+    if s is None: raise Bad("datums van ProRail zijn niet te controleren")
+    out = []
+    for f in q(0, where="1=1", outFields="brug_afkorting,rws_naam,link", returnGeometry="false")["features"]:
+        a = f["attributes"]; days = slots.get(a["brug_afkorting"]); pats, dj = [], {}
+        if not days: continue
+        for d in sorted(days):
+            t = " ".join(f"{x}-{y}" for x, y in sorted(set(days[d])))
+            if t not in pats: pats.append(t)
+            dj[str(d - timedelta(s))] = pats.index(t)
+        m = re.search(r"BRIDGE/(\d+)", a["link"] or ""); out.append({"id": int(m[1]) if m else 0, "name": a["rws_naam"] or "", "from": str(today), "to": str(today + timedelta(58)), "patterns": pats, "days": dj})
+    if not out: raise Bad("geen spoorbruggen")
+    return out, f"{len(out)} spoorbruggen, {s} dag verschoven"
+
+# ---- betonning: het omzetten naar regels gebeurt in tonnen.py
+def buoys(old, now):
+    from tonnen import rws, frl
+    out, n = {}, 0
+    for base, f, key in ((RWS, rws, "RWS"), (FRL, frl, "Fryslân")):
+        i = 0
+        while True:
+            r = get(base + str(i))
+            if "error" in r: raise Bad(f"{key} gaf een fout")
+            for x in r["features"]:
+                l = f(x)
+                if l: out[l] = None
+            i += len(r["features"])
+            if len(r["features"]) < 1000: break
+        if key == "RWS" and len(out) < 5000: raise Bad("betonning onvolledig")
+    if old and len(out) < .8 * len(old.split("\n")): raise Bad("ineens veel minder tonnen")
+    return "\n".join(out), f"{len(out)} tonnen"
+
+PARTS = {"getij": tide, "vaarwegen": fairways, "stremmingen": notices, "spoorbruggen": rail, "tonnen": buoys}
+
+def write(path, data):
+    with open(path + ".nieuw", "wb") as f: f.write(data)
+    os.replace(path + ".nieuw", path)
+
+def main():
+    a = argparse.ArgumentParser(); a.add_argument("--map", default=os.path.join(HERE, "publiek")); a.add_argument("--alleen", default=""); a.add_argument("--nu", action="store_true"); o = a.parse_args()
+    os.makedirs(o.map, exist_ok=True); sp = os.path.join(o.map, "stand.json"); state = json.load(open(sp, encoding="utf8")) if os.path.exists(sp) else {}
+    names = o.alleen.split(",") if o.alleen else list(PARTS); failed = False
+    for n in names:
+        now = int(time.time() * 1000); s = state.setdefault(n, {}); p = os.path.join(o.map, n + ".json.gz")
+        if not o.nu and os.path.exists(p) and now - s.get("gelukt", 0) < AGE[n] * 60_000: print(f"{n}: nog vers"); continue
+        try: old = json.loads(gzip.decompress(open(p, "rb").read())) if os.path.exists(p) else None
+        except Exception: old = None
+        t = time.time(); s["geprobeerd"] = now
+        try:
+            d, note = PARTS[n](old, now); raw = json.dumps(d, ensure_ascii=False, separators=(",", ":")).encode(); h = hashlib.sha256(raw).hexdigest()[:16]
+            if h != s.get("kenmerk") or not os.path.exists(p): z = gzip.compress(raw, 9, mtime=0); write(p, z); s.update(kenmerk=h, veranderd=now, bytes=len(z))
+            s.update(gelukt=now, fout=None); print(f"{n}: {note}, {s['bytes'] // 1024} KB, {time.time() - t:.0f} s")
+        except Exception as e: failed = True; s["fout"] = f"{type(e).__name__}: {e}"[:200]; print(f"{n}: MISLUKT {s['fout']}")
+        write(sp, json.dumps(state, indent=1, ensure_ascii=False).encode())
+    return failed
+
+if __name__ == "__main__": sys.exit(1 if main() else 0)

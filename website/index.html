@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vaarbaken</title>
+<meta name="description" content="Vaarbaken laat schippers zien wat er voor de boeg ligt: bruggen, sluizen, getij, dieptes en havens in heel Nederland. Voor Android en Windows, ook zonder internet.">
+<link rel="icon" href="beeld/pictogram.png">
+<style>
+:root{color-scheme:light;--navy:#0b3c5d;--diep:#072a42;--water:#cfe6f4;--ink:#13242e;--zacht:#48606e;--roze:#c2185b}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Segoe UI",Roboto,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}a{color:var(--navy)}h1,h2,h3,p{margin:0}
+.band{padding:clamp(44px,6vw,88px) max(5vw,18px)}.in{max-width:1180px;margin:auto}
+header{background:var(--navy);color:#fff;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center;padding:16px max(5vw,18px)}
+nav a{color:#fff;text-decoration:none;min-height:44px;display:flex;align-items:center;gap:10px}nav a:first-child{font-size:21px;font-weight:700;margin-right:auto}nav a:hover{text-decoration:underline}
+.top{padding:clamp(20px,4vw,48px) max(5vw,18px) 0}.top .in{display:grid;gap:18px}
+h1{font-size:clamp(34px,5.2vw,58px);line-height:1.06;max-width:17ch;letter-spacing:-.01em}
+.top p{font-size:clamp(18px,1.6vw,21px);max-width:58ch;color:#dcebf5}
+.knop{display:inline-flex;align-items:center;min-height:56px;padding:12px 26px;border-radius:12px;font-weight:600;font-size:18px;text-decoration:none;background:#fff;color:var(--navy)}
+.knop:hover{background:var(--water)}.rij{display:flex;flex-wrap:wrap;gap:12px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--roze);outline-offset:3px;border-radius:6px}
+.toon{position:relative;margin-top:clamp(18px,3vw,36px);padding-right:clamp(0px,9vw,120px)}
+.scherm{border:10px solid #101b22;border-bottom:0;border-radius:18px 18px 0 0;box-shadow:0 -10px 60px #0006}
+.tel{border:8px solid #101b22;border-radius:30px;box-shadow:0 18px 40px #0005;overflow:hidden;background:#fff}
+.toon .tel{position:absolute;right:0;bottom:-70px;width:min(25%,250px)}
+h2{font-size:clamp(28px,3.4vw,42px);line-height:1.12;max-width:22ch}h3{font-size:22px;line-height:1.25}
+.vier{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin-top:38px}.vier figure{margin:0;display:grid;gap:14px;align-content:start}.vier figcaption{display:grid;gap:6px;color:var(--zacht)}.vier h3{color:var(--ink)}
+.vier .tel{height:clamp(300px,34vw,430px)}
+.blauw{background:var(--water)}.twee{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}.twee div,.stuk{display:grid;gap:16px}
+.twee img{border-radius:12px;box-shadow:0 14px 40px #0b3c5d40}
+.diep{background:var(--diep);color:#fff}.diep a{color:#bfe0f5}.haal{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);margin-top:32px}.haal>div{display:grid;gap:14px;align-content:start;border-top:3px solid #fff5;padding-top:22px}
+ol{margin:0;padding-left:22px;display:grid;gap:6px}.blauw .knop{background:var(--navy);color:#fff}.blauw .knop:hover{background:var(--diep)}.knop.nog{background:none;color:#fff;border:2px solid #fff8}
+.vraag{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(28px,5vw,72px);align-items:start}.let{border:3px solid var(--roze);border-radius:16px;padding:24px 28px;display:grid;gap:8px;max-width:78ch}
+details{border-top:1px solid #b9cbd6;max-width:78ch}details:last-of-type{border-bottom:1px solid #b9cbd6}summary{cursor:pointer;font-weight:600;font-size:19px;padding:16px 0}details p,details ul{margin:0 0 18px;color:var(--zacht)}details ul{padding-left:22px}
+footer a{color:#fff}footer{background:var(--navy);color:#dcebf5;padding:28px max(5vw,18px);font-size:15px}
+@media(max-width:860px){.vier{grid-template-columns:1fr 1fr}.vier .tel{height:340px}.twee,.haal,.vraag{grid-template-columns:1fr}.toon{padding-right:0}.toon .tel{width:30%;right:2px;bottom:-30px;border-width:5px;border-radius:18px}}
+@media(max-width:560px){nav{gap:0 18px}nav a:first-child{width:100%}.scherm{border-width:6px}.vier{grid-template-columns:1fr;gap:34px}.vier .tel{height:430px;width:290px;max-width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header>
+<nav><a href="#"><img src="beeld/pictogram.png" width="38" height="38" alt="">Vaarbaken</a><a href="#wat">Wat kan het?</a><a href="#halen">Downloaden</a><a href="#meedoen">Meedoen</a><a href="#vragen">Vragen</a></nav>
+<div class="top"><div class="in">
+<h1>Weet wat er voor de boeg ligt</h1>
+<p>Past je boot onder de brug? Wanneer gaat hij open? Staat er straks genoeg water op het wad? Vaarbaken laat het zien, voor alle vaarwegen in Nederland. Ook als je onderweg geen internet hebt.</p>
+<div class="rij"><a class="knop" href="#halen">Vaarbaken downloaden</a></div>
+<div class="toon"><img class="scherm" src="beeld/windows.webp" width="1600" height="1013" alt="Vaarbaken op Windows: een route van Volendam naar Huizen op de kaart, met dieptes en tonnen"><div class="tel"><img src="beeld/telefoon-route.webp" width="560" height="1138" alt="Vaarbaken op de telefoon: een route over het wad met de beste vertrektijd"></div></div>
+</div></div></header>
+<main>
+<section class="band" id="wat"><div class="in"><h2>Alles wat je onderweg wilt weten</h2>
+<div class="vier">
+<figure><div class="tel"><img loading="lazy" src="beeld/telefoon-brug.webp" width="560" height="1138" alt="Scherm van een brug met ruimte, bediening en telefoonnummer"></div><figcaption><h3>Bruggen en sluizen</h3>Past je boot eronderdoor of moet hij open? Met bedientijden, marifoonkanaal en telefoonnummer.</figcaption></figure>
+<figure><div class="tel"><img loading="lazy" src="beeld/telefoon-vertrek.webp" width="560" height="1138" alt="Grafiek met het water op de route per vertrektijd"></div><figcaption><h3>De beste vertrektijd</h3>Schuif met je vinger door de dag. Groen betekent: dan heb je onderweg overal genoeg water.</figcaption></figure>
+<figure><div class="tel"><img loading="lazy" src="beeld/telefoon-wad.webp" width="560" height="916" alt="Kaart van het wad bij laagwater"></div><figcaption><h3>Het wad beweegt mee</h3>Zie op de kaart welke platen droogvallen, nu of over een paar uur. De wind telt mee.</figcaption></figure>
+<figure><div class="tel"><img loading="lazy" src="beeld/telefoon-haven.webp" width="560" height="1138" alt="Scherm van een jachthaven met ligplaatsen en voorzieningen"></div><figcaption><h3>Jachthavens</h3>Ligplaatsen, voorzieningen en telefoonnummers, voor zover bekend. Eén tik en je vaart erheen.</figcaption></figure>
+</div></div></section>
+<section class="band blauw"><div class="in twee"><img loading="lazy" src="beeld/uitzetten.webp" width="1300" height="823" alt="Een tocht uitzetten op Windows met genummerde punten"><div>
+<h2>Thuis uitzetten, aan boord varen</h2>
+<p>Op je computer of tablet met Windows zet je een tocht uit door punten op de kaart te tikken. Vaarbaken volgt de vaargeul, houdt rekening met je diepgang en waarschuwt voor land en ondiep water.</p>
+<p>Met een code op het scherm staat je tocht ook op je telefoon.</p>
+<p>Aan boord werkt de Windows-versie samen met je instrumenten. Zenden die via wifi uit (NMEA 0183), dan zie je gps, diepte, snelheid en wind meteen in beeld, en ook schepen van je eigen AIS-ontvanger.</p>
+<p>Geen instrumenten op wifi? Dan gebruikt Vaarbaken de gps van je tablet of laptop, als die er een heeft.</p></div></div></section>
+<section class="band diep" id="halen"><div class="in"><h2>Voor nu gratis</h2><p style="margin-top:14px;max-width:62ch">Vaarbaken is gemaakt door een schipper, als hobby. Het komende jaar wordt het nog flink uitgebreid, met hulp van de gebruikers. Afhankelijk van de wensen en het succes kan er later een kleine bijdrage worden gevraagd.</p>
+<div class="haal">
+<div><h3>Android-telefoon</h3><span class="knop nog" style="justify-self:start">Binnenkort</span><ol><li>Download het bestand op je telefoon.</li><li>Tik het bestand aan. Android vraagt of je apps van je browser wilt toestaan: kies Toestaan.</li><li>Tik op Installeren en open Vaarbaken.</li></ol></div>
+<div><h3>Windows-computer of -tablet</h3><span class="knop nog" style="justify-self:start">Binnenkort</span><ol><li>Download het bestand.</li><li>Open het en volg de stappen.</li><li>Vul in hoe diep en hoe hoog je boot is.</li></ol></div>
+</div></div></section>
+<section class="band blauw" id="meedoen"><div class="in stuk"><h2>Help Vaarbaken beter te maken</h2>
+<p style="max-width:62ch">Mis je iets, klopt er iets niet of heb je een goed idee? Laat het weten. Vertel er bij een fout graag bij waar je was en wat je op het scherm zag.</p>
+<div><a class="knop" href="suggestie.html">Stuur een bericht</a></div></div></section>
+<section class="band" id="vragen"><div class="in vraag">
+<div class="let"><h3>Blijf zelf kijken</h3><p>Vaarbaken is een hulpmiddel en vervangt de officiële kaarten en berichten niet. Dieptes zijn soms jaren geleden gemeten en tonnen worden verlegd, dus het kan anders zijn dan op het scherm. Wat je buiten ziet gaat altijd voor.</p></div>
+<div><h2 style="margin-bottom:20px">Vragen</h2>
+<details><summary>Werkt het zonder internet?</summary><p>Ja. De kaart, bruggen, sluizen, havens en het berekende getij staan op je toestel. Voor het actuele water met wind, nieuwe stremmingen en andere schepen is af en toe internet nodig.</p></details>
+<details><summary>Hoe verbind ik mijn instrumenten?</summary><p>Je hebt een kastje aan boord nodig dat de gegevens als NMEA 0183 over wifi uitzendt. Verbind je tablet of laptop met die wifi en kies in Vaarbaken Instellingen, Instrumenten aan boord, Zoek mijn instrumenten. Zelf instellen kan ook, met UDP of TCP.</p></details>
+<details><summary>Heeft mijn tablet of laptop een gps?</summary><p>Veel laptops en tablets hebben die niet. Windows schat je plaats dan met wifi in de buurt, en op het water is dat te onnauwkeurig. Vaarbaken waarschuwt je daarvoor. Een telefoon heeft wel een gps.</p></details>
+<details><summary>Hoe oud is de kaart, en hoe oud zijn de dieptes?</summary><p>We tekenen de kaart zelf, met officiële gegevens van Rijkswaterstaat, het Kadaster en de provincie Fryslân. Het zijn dus geen oude papieren kaarten. De kaart in deze versie is gemaakt in december 2026. Wat daarna is veranderd, zie je pas in een volgende versie.</p>
+<p>De dieptes zijn metingen van een bepaald moment. Hoe oud ze zijn verschilt per gebied:</p>
+<ul><li>IJsselmeer, Markermeer en Randmeren: laatst bekende metingen tot en met 2025, een klein deel tot en met 2022</li><li>Waddenzee: laatst bekende metingen tot en met 2025, omgerekend naar de waterstand van het moment dat je bekijkt. De bodem verschuift daar snel. Waar een meting ontbreekt zie je de diepte bij laagwater uit de vaarkaart van Rijkswaterstaat. Die kaart helpt ook bij het kiezen van de vaargeul.</li><li>Friese meren en vaarwegen: metingen uit 2019 tot en met 2023</li><li>Zeeland: de diepte bij laagwater uit de vaarkaarten van Rijkswaterstaat van 2026. Wanneer er is gemeten staat daar meestal niet bij.</li><li>Vertrektijden op water met eb en vloed: berekend met metingen tot en met 2025</li><li>Rivieren en de meeste kanalen: nog geen dieptes in Vaarbaken</li></ul>
+<p>Een plek kan dus al langer geleden zijn gemeten dan het jaar dat hier staat. Houd ruimte onder je kiel en kijk op je dieptemeter.</p></details>
+<details><summary>Hoe actueel zijn water, tonnen en stremmingen?</summary><p id="stand">Het water wordt elke tien minuten opgehaald, stremmingen elk half uur, bruggen en sluizen twee keer per dag en tonnen elke dag.</p></details>
+<details><summary>Wat gebeurt er met mijn gegevens?</summary><p>Er is geen account nodig. Je positie en je tochten blijven op je eigen toestel. Wil je andere schepen zien, dan vraagt Vaarbaken alleen op welk stuk kaart je bekijkt. Deze website gebruikt geen cookies en telt geen bezoekers. Stuur je ons een bericht, dan gebruiken we je e-mailadres alleen om te antwoorden. Berichten gaan via Forminit, een Brits bedrijf dat ze in Ierland bewaart tot wij ze wissen. Forminit legt ook je IP-adres, je browser en ongeveer waar je bent vast.</p></details>
+<details><summary>Waar komen de gegevens vandaan?</summary><ul><li>Rijkswaterstaat: vaarwegen, bruggen, sluizen, stremmingen, dieptes, tonnen en waterstanden</li><li>Kadaster: de kaart</li><li>Provincie Fryslân: dieptes en tonnen</li><li>ProRail: openingstijden van spoorbruggen</li><li>OpenStreetMap: jachthavens en voorzieningen. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-bijdragers</a></li><li>Open Waters AIS: andere schepen</li></ul></details>
+<details><summary>Zie ik alle andere schepen?</summary><p>Nee. Veel kleine boten zenden niets uit, en posities kunnen een paar minuten oud zijn.</p></details>
+</div></div></section>
+</main>
+<footer><div class="in">Vaarbaken · voor schippers in Nederland · <a href="suggestie.html">Stuur een bericht</a></div></footer>
+<script>{
+// Laat zien wanneer het water voor het laatst is opgehaald; lukt dat niet, dan blijft de vaste tekst staan.
+fetch('gegevens/stand.json').then(r=>r.ok?r.json():null).then(s=>{const t=s?.getij?.gelukt;if(typeof t!=='number')return;
+const m=Math.round((Date.now()-t)/6e4);document.getElementById('stand').append(m<1?' Het water is net bijgewerkt.':m<120?` Het water is ${m} ${m===1?'minuut':'minuten'} geleden bijgewerkt.`:` Het water is voor het laatst bijgewerkt op ${new Date(t).toLocaleString('nl-NL',{dateStyle:'long',timeStyle:'short'})}.`)}).catch(()=>{})
+}</script></body></html>
