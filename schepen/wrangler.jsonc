@@ -1,0 +1,11 @@
+{
+  "name": "vaarbaken-schepen",
+  "main": "dienst.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  // Niets vastleggen: in een vraag staat welk stuk kaart iemand bekijkt.
+  "observability": { "enabled": false },
+  "durable_objects": { "bindings": [{ "name": "SCHEPEN", "class_name": "Schepen" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Schepen"] }]
+}
