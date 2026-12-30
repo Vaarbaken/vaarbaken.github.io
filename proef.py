@@ -30,4 +30,18 @@ assert ton(objKleur="4", objVorm="spits", ttKleur="Kegel, punt naar boven", bena
 assert ton(objKleur="6,2,6", objVorm="spar", ttKleur="2 Kegels, punten naar elkaar", benaming="X", vTtC="1", signGroep="Niet toegewezen", signGrC="#")[2:] == ["p", "626", "W", "X", ""]
 assert ton(objKleur="3,1", objVorm="bol", ttKleur="X", benaming="VR", vTtC="2", signGrC="#")[3] == "31v"
 assert tonnen.frl({"attributes": {"TYPE_OMSCHRIJVING": "cardinaal boei zuid", "SUBTHEMA": "cardinale boei", "NAAM": "Z1", "TOPTEKEN": " ", "LICHT": " "}, "geometry": {"x": 5.7, "y": 53.0}}).split("\t")[3:5] == ["62", "S"]
+# Rivierstanden: laatste stand en laagste van het etmaal, zonder uitschieters; wat nu ontbreekt, houdt zijn eigen tijd.
+from datetime import datetime
+T0 = 1_800_000_000_000
+def water(v): return {"WaarnemingenLijst": [{"MetingenLijst": [{"Tijdstip": datetime.fromtimestamp((T0 + i * 600_000) / 1000, haal.CET).isoformat(), "Meetwaarde": {"Waarde_Numeriek": x}} for i, x in enumerate(v)]}]}
+END = T0 + 9 * 600_000
+assert haal.level(water([100, 98, 97, 99, 400, 101, 102, 103, 104, 105]), END) == [104, END, 97]
+assert haal.level(water([100, 98, 97, 99, -999999999, 101, 102, 20, 104, 105]), END) == [104, END, 97] and haal.level(water([1, 2]), END) is None and haal.level(None, END) is None
+codes = [l.strip() for l in open("rivieren.txt", encoding="utf8") if l.strip()]
+haal.get = lambda u, b, *a: water([100] * 10) if b["Locatie"]["Code"] != codes[0] else None
+r = haal.rivers({"meters": {codes[0]: [50, END - 1000, 40], "weg": [1, END, 1]}}, END)[0]["meters"]; assert r[codes[0]] == [50, END - 1000, 40] and r[codes[1]] == [100, END, 100] and "weg" not in r
+assert codes[0] not in haal.rivers({"meters": {codes[0]: [50, END - 90_000_000, 40]}}, END)[0]["meters"]
+haal.get = lambda *a: None
+try: haal.rivers({}, END); assert False, "te weinig meters"
+except haal.Bad: pass
 print("proeven goed")

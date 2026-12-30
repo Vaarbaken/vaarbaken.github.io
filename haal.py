@@ -14,7 +14,7 @@ RWS = ("https://service.pdok.nl/rws/vaarwegmarkeringen-nederland/wfs/v1_0?servic
 FRL = ("https://geoportaal.fryslan.nl/arcgis/rest/services/ProvinciaalGeoRegister/PGR2/MapServer/7/query?f=json&outSR=4326&resultRecordCount=1000"
        "&outFields=SUBTHEMA,TYPE_OMSCHRIJVING,NAAM,TOPTEKEN,LICHT&orderByFields=OBJECTID&where=1%3D1&resultOffset=")
 # Hoe oud een onderdeel mag worden voordat het opnieuw wordt opgehaald, in minuten.
-AGE = {"getij": 9, "stremmingen": 29, "vaarwegen": 12 * 60, "spoorbruggen": 24 * 60, "tonnen": 24 * 60}
+AGE = {"getij": 9, "rivier": 29, "stremmingen": 29, "vaarwegen": 12 * 60, "spoorbruggen": 24 * 60, "tonnen": 24 * 60}
 FORECAST = 3 * 60; STEP = 600_000
 
 class Bad(Exception): pass
@@ -84,6 +84,34 @@ def tide(old, now):
     fc = {c: s for c, s in fc.items() if end(s) > now}; me = {c: s for c, s in me.items() if s and end(s) > now - 86_400_000}
     if len(fc) < len(codes) / 2: raise Bad(f"maar {len(fc)} van {len(codes)} verwachtingen")
     return {"opgehaald": now, "reeksen": fc, "gemeten": me}, f"{len(fc)} verwachtingen, {len(me)} metingen ({good['verwachting']} en {good['meting']} nieuw, {bad} mislukt)"
+
+# ---- rivier
+def level(o, now):
+    """Stand van nu en laagste van het laatste etmaal, in cm NAP. Losse uitschieters tellen niet mee."""
+    v = sorted((ms(datetime.fromisoformat(m["Tijdstip"])), x) for w in (o or {}).get("WaarnemingenLijst") or [] for m in w["MetingenLijst"] if (x := (m.get("Meetwaarde") or {}).get("Waarde_Numeriek")) is not None and abs(x) < 6000)
+    v = [(t, x) for t, x in v if t <= now + 600_000]
+    if len(v) < 6: return None
+    mid = sorted(x for _, x in v)[len(v) // 2]; v = [(t, x) for t, x in v if abs(x - mid) < 300]
+    # Een waarde die in een keer ver van beide buren ligt, is een meetfout.
+    v = [p for i, p in enumerate(v) if not (0 < i < len(v) - 1 and abs(p[1] - v[i - 1][1]) > 40 and abs(p[1] - v[i + 1][1]) > 40)]
+    if len(v) < 6: return None
+    cm = sorted(x for _, x in v[-3:])[1]; low = min(x for _, x in v)
+    return [int(cm // 1), v[-1][0], int(min(low, cm) // 1)]
+
+def rivers(old, now):
+    """Waterstanden waar de app de diepte van de rivieren mee uitrekent."""
+    with open(os.path.join(HERE, "rivieren.txt"), encoding="utf8") as f: codes = [l.strip() for l in f if l.strip()]
+    f = lambda t: t.isoformat(timespec="milliseconds"); end = datetime.fromtimestamp(now / 1000, CET)
+    def one(c):
+        try: return c, level(get(TIDE, {"Locatie": {"Code": c}, "AquoPlusWaarnemingMetadata": {"AquoMetadata": {"Grootheid": {"Code": "WATHTE"}, "Hoedanigheid": {"Code": "NAP"}, "ProcesType": "meting"}}, "Periode": {"Begindatumtijd": f(end - timedelta(hours=25)), "Einddatumtijd": f(end)}}, 2), now)
+        except Exception: return c, None
+    with cf.ThreadPoolExecutor(6) as p: new = {c: l for c, l in p.map(one, codes) if l}
+    if len(new) < len(codes) / 2: raise Bad(f"maar {len(new)} van {len(codes)} waterstanden")
+    # Wat nu ontbreekt, blijft met zijn eigen tijd staan; de app gebruikt niets ouder dan een dag.
+    keep = {c: l for c, l in ((old or {}).get("meters") or {}).items() if c in codes and now - l[1] < 86_400_000}
+    for c, l in new.items():
+        if l[1] >= keep.get(c, [0, 0])[1]: keep[c] = l
+    return {"opgehaald": now, "meters": keep}, f"{len(new)} van {len(codes)} waterstanden"
 
 # ---- vaarwegen
 KEEP = {k: v.split() for k, v in {
@@ -167,7 +195,7 @@ def buoys(old, now):
     if old and len(out) < .8 * len(old.split("\n")): raise Bad("ineens veel minder tonnen")
     return "\n".join(out), f"{len(out)} tonnen"
 
-PARTS = {"getij": tide, "vaarwegen": fairways, "stremmingen": notices, "spoorbruggen": rail, "tonnen": buoys}
+PARTS = {"getij": tide, "rivier": rivers, "vaarwegen": fairways, "stremmingen": notices, "spoorbruggen": rail, "tonnen": buoys}
 
 def write(path, data):
     with open(path + ".nieuw", "wb") as f: f.write(data)
