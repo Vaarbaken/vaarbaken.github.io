@@ -8,6 +8,12 @@ const inhoud = v => ({ blocks: [
 {
   const $ = id => document.getElementById(id), f = $('f');
   const zeg = (t, veld) => { $('melding').textContent = t; $('melding').className = 'fout'; if (veld) { veld.setAttribute('aria-invalid', 'true'); veld.focus(); } };
+  // Van de knop bij iPhone en iPad: het bericht staat al klaar.
+  if (new URLSearchParams(location.search).has('ios')) {
+    document.querySelector('h1').textContent = 'Vaarbaken op iPhone of iPad'; $('toestel').value = 'iPhone of iPad';
+    $('bericht').value = 'Ik wil Vaarbaken graag op mijn iPhone of iPad gebruiken.';
+    document.querySelector('main p').textContent = 'Je bericht staat klaar. Vul je e-mailadres in als je het wilt horen zodra deze versie er komt, en klik op Versturen.';
+  }
   f.addEventListener('input', e => { e.target.removeAttribute('aria-invalid'); $('melding').textContent = ''; });
   f.addEventListener('submit', async e => {
     e.preventDefault(); const v = Object.fromEntries(new FormData(f));
