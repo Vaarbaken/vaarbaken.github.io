@@ -14,7 +14,9 @@ RWS = ("https://service.pdok.nl/rws/vaarwegmarkeringen-nederland/wfs/v1_0?servic
 FRL = ("https://geoportaal.fryslan.nl/arcgis/rest/services/ProvinciaalGeoRegister/PGR2/MapServer/7/query?f=json&outSR=4326&resultRecordCount=1000"
        "&outFields=SUBTHEMA,TYPE_OMSCHRIJVING,NAAM,TOPTEKEN,LICHT&orderByFields=OBJECTID&where=1%3D1&resultOffset=")
 # Hoe oud een onderdeel mag worden voordat het opnieuw wordt opgehaald, in minuten.
-AGE = {"getij": 9, "rivier": 29, "stremmingen": 29, "vaarwegen": 12 * 60, "spoorbruggen": 24 * 60, "tonnen": 24 * 60}
+AGE = {"getij": 9, "rivier": 29, "stremmingen": 29, "vaarwegen": 12 * 60, "spoorbruggen": 24 * 60, "tonnen": 24 * 60, "aanleg": 24 * 60}
+# Lukt het niet, dan pas na zoveel minuten opnieuw vragen: deze bron is een gewone website, geen dienst voor programma's.
+WAIT = {"aanleg": 6 * 60}
 FORECAST = 3 * 60; STEP = 600_000
 
 class Bad(Exception): pass
@@ -195,7 +197,16 @@ def buoys(old, now):
     if old and len(out) < .8 * len(old.split("\n")): raise Bad("ineens veel minder tonnen")
     return "\n".join(out), f"{len(out)} tonnen"
 
-PARTS = {"getij": tide, "rivier": rivers, "vaarwegen": fairways, "stremmingen": notices, "spoorbruggen": rail, "tonnen": buoys}
+# ---- aanlegplekken van de Marrekrite
+def moorings(old, now):
+    import aanleg
+    p = get(aanleg.URL + "points.json"); a = get(aanleg.URL + "attributes.json")
+    if not p or not a: raise Bad("lege lijst")
+    l = aanleg.rows(p, a, aanleg.names()); n = len(old.rstrip("\n").split("\n")) if old else 0
+    if len(l) < 400 or len(l) < .9 * n: raise Bad(f"ineens veel minder aanlegplekken: {n} naar {len(l)}")
+    d = "".join("\t".join(r) + "\n" for r in l); return d, f"{len(l)} aanlegplekken, {aanleg.changes(old, d) if old else 'eerste keer'}"
+
+PARTS = {"getij": tide, "rivier": rivers, "vaarwegen": fairways, "stremmingen": notices, "spoorbruggen": rail, "tonnen": buoys, "aanleg": moorings}
 
 def write(path, data):
     with open(path + ".nieuw", "wb") as f: f.write(data)
@@ -208,6 +219,7 @@ def main():
     for n in names:
         now = int(time.time() * 1000); s = state.setdefault(n, {}); p = os.path.join(o.map, n + ".json.gz")
         if not o.nu and os.path.exists(p) and now - s.get("gelukt", 0) < AGE[n] * 60_000: print(f"{n}: nog vers"); continue
+        if not o.nu and s.get("fout") and now - s.get("geprobeerd", 0) < WAIT.get(n, 0) * 60_000: print(f"{n}: later opnieuw, {s['fout']}"); continue
         try: old = json.loads(gzip.decompress(open(p, "rb").read())) if os.path.exists(p) else None
         except Exception: old = None
         t = time.time(); s["geprobeerd"] = now

@@ -44,4 +44,20 @@ assert codes[0] not in haal.rivers({"meters": {codes[0]: [50, END - 90_000_000, 
 haal.get = lambda *a: None
 try: haal.rivers({}, END); assert False, "te weinig meters"
 except haal.Bad: pass
+# Aanlegplekken: een vreemde of halve lijst houdt de vorige op zijn plaats, en na een fout vragen we niet elke tien minuten opnieuw.
+import aanleg, copy
+def place(i, nr, **k): return {"id": i, "name": nr, "city": "Grou", "point": "SRID=4326;POINT(53.1 5.8)", **k}
+PT = {"1": {"type": {"d": "Steiger"}, "points": [place(i, f"AB {i:03d}") for i in range(1, 501)]}}
+AT = {str(i): [{"name": "Vaarwater", "value": "PIKMAR"}, {"name": "Kamperen", "value": True}, {"name": "Lengte aanleg", "value": 30}] for i in range(1, 501)}
+def feed(p, a): haal.get = lambda u, *x: p if "points" in u else a
+def bad(f, why):
+    p, a = copy.deepcopy(PT), copy.deepcopy(AT); f(p["1"], a)
+    try: aanleg.rows(p, a, {}); assert False, why
+    except ValueError: pass
+bad(lambda t, a: t["type"].update(d="Vlot"), "onbekende soort"); bad(lambda t, a: t["points"][0].update(point="POINT(51.0 5.8)"), "buiten Friesland"); bad(lambda t, a: t["points"][0].update(name="AB 002"), "dubbel nummer"); bad(lambda t, a: a["1"].append({"name": "Vogelrustgebied, tussen 1 mei en 1 juni", "value": True}), "andere vogelrust")
+with tempfile.TemporaryDirectory() as d:
+    feed(PT, AT); assert not run(d, "aanleg", haal.moorings); t = read(d, "aanleg"); assert t.count("\n") == 500 and t.split("\n")[0].split("\t") == ["AB 001", "AB-1", "Pikmar", "Grou", "53.10000", "5.80000", "S", "?", "1", "?", "?", "30", "0", "", "", ""]
+    A2 = copy.deepcopy(AT); A2["2"].append({"name": "Tijdelijk buiten gebruik", "value": {"fr": "05/01/2027", "to": "20/02/2027", "re": "onderhoud"}}); feed(PT, A2); assert not run(d, "aanleg", haal.moorings, "--nu"); n = read(d, "aanleg"); assert n.split("\n")[1].endswith("2027-01-05\t2027-02-20\tonderhoud") and aanleg.changes(t, n) == "1 gewijzigd (AB 002)" and aanleg.changes(n, n) == "niets veranderd"
+    half = copy.deepcopy(PT); half["1"]["points"] = half["1"]["points"][:420]; feed(half, AT); assert run(d, "aanleg", haal.moorings, "--nu") and read(d, "aanleg") == n and "veel minder" in stand(d)["aanleg"]["fout"]
+    s = stand(d); s["aanleg"]["gelukt"] = 0; json.dump(s, open(os.path.join(d, "stand.json"), "w", encoding="utf8")); assert not run(d, "aanleg", boom) and "veel minder" in stand(d)["aanleg"]["fout"], "eerst wachten"
 print("proeven goed")

@@ -1,0 +1,680 @@
+FL10	Ringwiel
+FL11	Korte vliet
+FL12	Zandmeer
+FL13	Zandmeer
+FL14	Zandmeer
+FL15A	Zandmeer boterpol
+FL15B	Zandmeer boterpol
+FL16A	Zandmeer
+FL16B	Grote Gaastermeer
+FL16C	Grote Gaastermeer
+FL18A	Grote Gaastermeer
+FL18B	Grote Gaastermeer
+FL18C	Grote Gaastermeer
+FL18D	Grote Gaastermeer
+FL18E	Grote Gaastermeer
+FL18F	Grote Gaastermeer
+FL18G	Grote Gaastermeer
+FL1A	Vlakkebrekken
+FL1B	Vlakkebrekken
+FL20	Jeltesloot
+FL22	WoudsenderRakken
+FL23A	Langehoekspolle/Fluessen
+FL23B	Langehoekspolle/Fluessen
+FL23C	Langehoekspolle/Fluessen
+FL23D	Langehoekspolle/Fluessen
+FL23E	Langehoekspolle/Fluessen
+FL23F	Langehoekspolle/Fluessen
+FL24A	Leijepolle/Heeger/Fluessen
+FL24B	Leijepolle/Heeger/Fluessen
+FL24C	Leijepolle/Heeger/Fluessen
+FL25	Noorder Ee Woudsend
+FL28A	Nije Kruzpole/Fluessen
+FL28B	Nije Kruzpole/Fluessen
+FL28C	Nije Kruzpole/Fluessen
+FL28D	Nije Kruzpole/Fluessen
+FL29	Jan Boerskanaal
+FL3	Vlakkebrekken
+FL30A	Hofmeer
+FL30B	Hofmeer
+FL30C	Hofmeer
+FL32	Morra
+FL33A	De Morra
+FL33B	De Morra
+FL35A	Bombrekken
+FL35B	Bombrekken
+FL35C	Bombrekken
+FL35D	Bombrekken
+FL36	J F Kanaal./Jeltesloot
+FL37A	van Swinderenvaart/Luts
+FL37B	van Swinderenvaart/Luts
+FL38	Zandmeer
+FL39	Bolswardertrekvaart
+FL4	Vlakkebrekken
+FL40A	Bolswarder Trekvaart
+FL40B	Bolswarder Trekvaart
+FL41A	Het Var/Zwartewoude
+FL41B	Het Var/Zwartewoude
+FL42A	Franeker Vaart
+FL42B	Franeker Vaart
+FL43	Bombrekken
+FL44	Bombrekken
+FL45	Van Swinderenvaart
+FL46	Wildemerk
+FL5	Zandmeer
+FL6	Vlakkebrekken
+FL7	Vlakkebrekken
+FL8A	Ategracht
+FL8B	Ategracht
+FL8C	Ategracht
+LM10	Nieuwe Zwemmer
+LM11	Grote Wielen
+LM12	Rijperkerkstervaart
+LM13	Kruiswater
+LM14	de Murk
+LM15	Dokkumer Diep
+LM16	Dokkumer Ee
+LM17	Dokkumer Ee
+LM18	Dokkumer Ee
+LM19	Dokkumer Ee
+LM2	Dokkumer Grootdiep
+LM20	Miedumerdiep/Dok. Ee
+LM21	Dokkumer Ee/Stienservaart
+LM24A	Dokkemer Diep
+LM24B	Dokkemer Diep
+LM24C	Dokkemer Diep
+LM24D	Dokkemer Diep
+LM24E	Dokkemer Diep
+LM24F	Dokkumer Diep
+LM25	Dokkumer Diep/Slenk
+LM26A	Dokkumer Diep/Slenk
+LM26B	Dokkumer Diep/Slenk
+LM27A	Slenk/Zoutkamperril
+LM27B	Slenk/Zoutkamperril
+LM27C	Slenk/Zoutkamperril
+LM27D	Slenk/Zoutkamperril
+LM28	Oude Zwemmer
+LM3	Dokkumer Grootdiep
+LM30	Kuikhoenstervaart
+LM31A	Kuikhornstervaart
+LM31B	Kuikhornstervaart
+LM32	Nieuwe Vaart
+LM33A	Nieuwe Vaart
+LM33B	Nieuwe Vaart
+LM34	Nieuwe Vaart
+LM35	Nieuwe Zwemmer
+LM36	Zijlsterrijd
+LM37	Dokkumer Diep
+LM38	Dokkumer Ee
+LM39	Dokkumer Ee
+LM4	Dokkumer Grootdiep
+LM40A	Finkumer vaart
+LM40B	Finkumer vaart
+LM42A	Nieuwe Vaart
+LM42B	Nieuwe Vaart
+LM43	Bonke vaart
+LM44	Grotewielen
+LM45	Grotewielen
+LM46	Grotewielen
+LM47	Grotewielen
+LM48	Grotewielen
+LM49	Grotewielen
+LM50	Grotewielen
+LM51	Grotewielen
+LM52	Grotewielen
+LM53	Grotewielen
+LM55A	Hempens
+LM55B	Hempens
+LM55C	Hempens
+LM56	Berltsumervaart
+LM57	Berlikumer wijd
+LM58	Berlikumer wijd
+LM59	Finkumer vaart
+LM5A	Dokkumer Grootdiep
+LM5B	Dokkumer Grootdiep
+LM5C	Dokkumer Grootdiep
+LM60	Murk
+LM61	Oudekerker vaart
+LM62	Dokkumer Ee
+LM63A	Lauwersmeer
+LM63B	Lauwersmeer
+LM63C	Lauwersmeer
+LM64A	Lauwersmeer
+LM64B	Lauwersmeer
+LM64C	Lauwersmeer
+LM65	Arumervaart
+LM66	Arumervaart
+LM67A	Tzummervaart
+LM67B	Tzummervaart
+LM67C	Tzummervaart
+LM68	Achlumervaart
+LM69	Blikvaart
+LM7	Nieuwe Vaart
+LM70	Blikvaart
+LM71	Zuidervaart
+LM72A	Deinumer Rak
+LM72B	Deinumer Rak
+LM72C	Deinumer Rak
+LM72D	Deinumer Rak
+LM72E	Deinumer Rak
+LM73	Zuidhoekstervaart
+LM74	Oude Rijd
+LM75	Oude Rijd
+LM76	Dongjumervaart
+LM77	Finkumer Vaart
+LM78	Dokkumer Ee
+LM79	Suderie
+LM8	Nieuwe Zwemmer
+LM80	Zuider Ee
+LM81	Zuider Ee
+LM82	Zuider Ee
+LM83	Lauwersmeer
+LM84	Sexbierumervaart
+LM85	Dokkumer Ee
+LM86	Rijperkerkstervaart
+LM87	Lange Suaweg
+LM88	Valomstervaart
+LM89	Valomstervaart
+LM90	Valomstervaart
+LM91	Dokkumer Ee
+LM9A	Bergumer Meer
+LM9B	Bergumer Meer
+LM9C	Bergumer Meer
+LM9D	Bergumer Meer
+LM9E	Bergumer Meer
+LM9F	Bergumer Meer
+LM9G	Bergumer Meer
+LM9H	Bergumer Meer
+LM9I	Bergumer Meer
+MB1	Okse-Poel
+MB10	Tjeukermeer
+MB100	Dokkumer Diep
+MB11	Easter-Ald Wijd
+MB12	Burgummermeer
+MB13	Burgummermeer
+MB14	Witte-Brekken
+MB15	Witte-Brekken
+MB16	Witte-Brekken
+MB17	Heegermermeer
+MB18	Heegermermeer
+MB19	Heegermermeer
+MB2	Site-Buoster 1e
+MB20	Heegermermeer
+MB21	Heegermermeer
+MB22	Langweerder-Wielen
+MB23	Langweerder-Wielen
+MB24	Grutte-Brekken
+MB25	Grutte-Brekken
+MB26	Heegermermeer
+MB27	Fleuzen
+MB28	Fleuzen
+MB29	Fleuzen
+MB3	Site-Buoster 1e
+MB30	Grutte-Gaastmeer
+MB31	Grutte-Gaastmeer
+MB32	San-Mar
+MB33	San-Mar
+MB34	Bon-Brekken
+MB35	Bon-Brekken
+MB36	Okse-Poel
+MB37	Okse-Poel
+MB38	Don-Brekken
+MB39	Slotermeer
+MB4	Site-Buoster 1e
+MB40	Ooster Wjmerts
+MB41	Langweerder-Wielen
+MB42	Tjeukermeer
+MB43	Bleipet
+MB44	Slotermeer
+MB45	Slotermeer
+MB46	Tjeukermeer
+MB47	Sneekermeer
+MB48	Sneekermeer
+MB49	Heegermermeer
+MB5	Slotermeer
+MB50	Tjeukermeer
+MB51	J F Kanaal./De Geeuwen
+MB52	De Morra
+MB53	De Morra
+MB54	De Morra
+MB55	Zandmeer
+MB56	Zandmeer
+MB57	Oudegaasterbrekken
+MB58	Oudegaasterbrekken
+MB59	Oudegaasterbrekken
+MB6	Site-Buoster 1e
+MB60	Ringwiel
+MB61	Ringwiel
+MB62	Oudegaasterbrekken
+MB63	Heegermermeer
+MB64	Heegermermeer
+MB65	De Ie
+MB66	Brandemeer
+MB67	Brandemeer
+MB68	Langweerder-Wielen
+MB69	Langweerder-Wielen
+MB7	Slotermeer
+MB70	Langweerder-Wielen
+MB71	Langweerder-Wielen
+MB72	Langweerder-Wielen
+MB73	Ooster Wijmerts
+MB74	Witte-Brekken
+MB75	Gauwster Hoppen
+MB76	Gauwster Hoppen
+MB77	Gauwster Hoppen
+MB78	Eage Bocht
+MB79	Eage Bocht
+MB8	Slotermeer
+MB80	Eage Bocht
+MB81	Lauwersmeer
+MB82	Lauwersmeer
+MB83	Lauwersmeer
+MB84	Lauwersmeer
+MB85	Lauwersmeer
+MB86	Lauwersmeer
+MB87	Lauwersmeer
+MB88	Lauwersmeer
+MB89	Lauwersmeer
+MB9	Tjeukermeer
+MB90	Lauwersmeer
+MB91	Lauwersmeer
+MB92	Lauwersmeer
+MB93	Lauwersmeer
+MB94	Lauwersmeer
+MB95	Lauwersmeer
+MB96	Lauwersmeer
+MB97	Lauwersmeer
+MB98	Lauwersmeer
+MB99	Lauwersmeer
+PR10A	Prinsendyk
+PR10B	Prinsendyk
+PR11A	Prinsendyk
+PR11B	Prinsendyk
+PR12	Grutte Kritte
+PR13	Grutte Kritte
+PR14	Grutte Kritte
+PR16A	Geeuw
+PR16B	Geeuw
+PR17	Geeuw
+PR18A	Geeuw
+PR18B	Geeuw
+PR19	Graft
+PR20A	Graft
+PR20B	Graft
+PR21A	Rengerspolle
+PR21B	Rengerspolle
+PR22A	Rengerspolle
+PR22B	Rengerspolle
+PR23A	Rengerspolle
+PR23B	Rengerspolle
+PR24A	Rengerspolle
+PR24B	Rengerspolle
+PR25A	Rengerspolle
+PR25B	Rengerspolle
+PR26	Bigge meer
+PR28	Peanster Ee
+PR29	Peanster Ee
+PR3	Lang Deel
+PR31	Wijde Ee
+PR32	Sijtebuurster Ee/Graft
+PR33	Smalle Eersterzanding
+PR34	Monniken Greppel
+PR35	Monniken Ee
+PR36	Grietmansrak/kromme Ee
+PR37	Grietmansrak/kromme Ee
+PR38	Grietmansrak/kromme Ee
+PR39	Kromme Ee
+PR40	Kromme Ee
+PR41	Kromme Ee
+PR42	Kromme Ee
+PR43	Kromme Ee
+PR44	Sijtebuurster Ee
+PR45A	Aegehoek
+PR45B	Aegehoek
+PR45C	Aegehoek
+PR45D	Aegehoek
+PR45E	Aegehoek
+PR45F	Aegehoek
+PR45G	Aegehoek
+PR45H	Aegehoek
+PR45I	Aegehoek
+PR45J	Aegehoek
+PR45K	Aegehoek
+PR45L	Aegehoek
+PR45M	Aegehoek
+PR46A	Aegehoek
+PR46B	Aegehoek
+PR46C	Aegehoek
+PR46D	Aegehoek
+PR46E	Aegehoek
+PR47	Aegehoek
+PR48	Opsterlandse compagnonsvaart
+PR4A	Saiterpetten
+PR4B1	Saiterpetten
+PR4B3	Saiterpetten
+PR4B4	Saiterpetten
+PR4B5	Saiterpetten
+PR4B6	Saiterpetten
+PR4C	Saiterpetten
+PR4D1	Saiterpetten
+PR4D2	Saiterpetten
+PR4D3	Saiterpetten
+PR4E1	Saiterpetten
+PR4E2	Saiterpetten
+PR4F1	Saiterpetten
+PR4F2	Saiterpetten
+PR4H	Holstmar
+PR4I	Holstmar
+PR4J	Holstmar
+PR4K	Holstmar
+PR4L	Holstmar
+PR4M	Holstmar
+PR4N	Holstmar
+PR4O	Holstmar
+PR4P1	Saiterpetten
+PR4P2	Saiterpetten
+PR50	Jansloot
+PR51A	Tijnje
+PR51B	Tijnje
+PR51C	Tijnje
+PR51D	Tijnje
+PR51E	Tijnje
+PR51F	Tijnje
+PR51G	Tijnje
+PR51H	Tijnje
+PR51I	Tijnje
+PR51J	Tijnje
+PR52	Modderige Bol
+PR53A	Modderige Bol
+PR53B	Modderige Bol
+PR54	Peanster Ee
+PR56	Peanster Ee
+PR57	Peanster Ee
+PR58	Koldijksterrak
+PR59	Wargaster Vaart
+PR5A	Hanse Mar
+PR5B	Hanse Mar
+PR5C	Hanse Mar
+PR6	Sane Mar
+PR61	Stoomgemaalvaart
+PR62	Ringvaart
+PR63	Nieuwediep
+PR64	Nieuwevaart/A7
+PR65A	Wijde Ee
+PR65B	Wijde Ee
+PR65C	Wijde Ee
+PR66	Opstrelanske comp.feart
+PR67	Nieuwe Vaart
+PR68A	Lange Sloot
+PR68B	Lange Sloot
+PR69	Smalle Eestersanding
+PR7	Folkertssloot/Raamsloot
+PR70A	Bokkumermeer
+PR70B	Bokkumermeer
+PR71A	Kromme grou
+PR71B	Kromme grou
+PR72A	De Leien
+PR72B	De Leien
+PR72C	De Leien
+PR72D	De Leien
+PR72E	De Leien
+PR73A	De Leien
+PR73B	De Leien
+PR74A	De Leien
+PR74B	De Leien
+PR75	De Leien
+PR76	De Leien
+PR77	De Leien
+PR79	Stoomgemaalvaart
+PR8	Fokkesloot
+PR80	Opstrelanske comp.feart
+PR81	Monnikerak
+PR9	Raamssloot/Kruisdobbe
+SL1	GroteBrekken/Rijnsloot
+SL3A	Brandemeer
+SL3B	Brandemeer
+SL3C	Brandemeer
+SL3D	Brandemeer
+SL3E	Brandemeer
+SL4	Langesloot/Zijroede
+SL6	Slotermeer
+SN1	Boorne/P.M Kanaal
+SN100	Sneeker Trekvaart /Zwette
+SN101	Sneeker Trekvaart /Zwette
+SN102	Boazumervaart
+SN103	Zwette
+SN104	Bozumervaart
+SN106	Franekervaart
+SN107	Franekervaart
+SN108	Franekervaart
+SN109	Zwette
+SN10B	TerhornsterDiep/KoudeMaag
+SN10C	TerhornsterDiep/KoudeMaag
+SN10D	TerhornsterDiep/KoudeMaag
+SN11	Koude Maag
+SN110A	Zwette
+SN110B	Zwette
+SN110C	Zwette
+SN111	Bolswardervaart
+SN115	Greate Griene
+SN116	Greate Griene
+SN118	Greate Griene
+SN119	Greate Griene
+SN120	Greate Griene
+SN121	Greate Griene
+SN122	Sijbrandabuurstervaart
+SN123	Snitser Aldfeart
+SN124	Westerbrekken
+SN125	Dijksgracht
+SN12A	Terkaplester Poelen
+SN12B	Terkaplester Poelen
+SN13	Terkaplester Poelen
+SN14A	Zoute Poel
+SN14B	Zoute Poel
+SN15A	Zoute Poel
+SN15B	Zoute Poel
+SN16	Koude Maag
+SN17A	Wijde Geeuw
+SN17B	Wijde Geeuw
+SN17C	Wijde Geeuw
+SN18A	Houke Sloot
+SN18B	Houke Sloot
+SN18C	Houke Sloot
+SN18D	Houke Sloot
+SN19A	Houke Sloot/Grote Potten
+SN19B	Houke Sloot/Grote Potten
+SN19BX	Houke Sloot/Grote Potten
+SN20A	Grotepotten
+SN20B	Grotepotten
+SN23A	Houke Sloot/Grootschar
+SN23B	Houke Sloot/Grootschar
+SN24B	Grootschar
+SN26A	Lytse Griene
+SN26B	Lytse Griene
+SN26C	Lytse Griene
+SN26D	Lytse Griene
+SN26G	Lytse Griene
+SN26I	Lytse Griene
+SN26J	Lytse Griene
+SN26N	Lytse Griene
+SN27	Sijbe Sloot/Greate Griene
+SN28A	Greate Griene
+SN28C	Greate Griene
+SN28D	Greate Griene
+SN29A	Greate Griene
+SN29B	Greate Griene
+SN29C	Greate Griene
+SN29D	Greate Griene
+SN29E	Greate Griene
+SN29F	Greate Griene
+SN30A	Greate Griene
+SN31A	Greate Griene/Jouster Vaart
+SN31B	Greate Griene/Jouster Vaart
+SN32	Goingarijpster Poelen
+SN33	Goingarijpster Poelen
+SN35	Goingarijpster Poelen
+SN36B	Goingarijpster Poelen
+SN37A	Vrijegrassloot
+SN37B	Vrijegrassloot
+SN38A	Langstaart Poelen
+SN38B	Langstaart Poelen
+SN38C	Langstaart Poelen
+SN38D	Langstaart Poelen
+SN39A	Vr.Sloot/Langstaart Poelen
+SN39B	Vr.Sloot/Langstaart Poelen
+SN39C	Vr.Sloot/Langstaart Poelen
+SN3A	Boorne
+SN3B	Boorne
+SN4	Henshuisterdeel n/o zijde
+SN40A	Langstaart Poelen
+SN40B	Langstaart Poelen
+SN40C	Langstaart Poelen
+SN41	Holle Gracht
+SN42	Holle Gracht
+SN43	Witte Brekken
+SN44A	Zwarte Brekken
+SN44B	Zwarte Brekken
+SN44C	Zwarte Brekken
+SN45A	Zwarte Brekken
+SN45B	Zwarte Brekken
+SN46A	Witte Brekken
+SN46B	Witte Brekken
+SN46C	Witte Brekken
+SN46D	Witte Brekken
+SN46E	Witte Brekken
+SN46F	Witte Brekken
+SN47A	Het Nauw van de Brekken
+SN47B	Het Nauw van de Brekken
+SN48	Het Nauw van de Brekken
+SN49A	Ooster Wijmerts
+SN50A	Ooster Wijmerts
+SN50B	Ooster Wijmerts
+SN52A	Ooster Wijmerts/P.M Kan
+SN52B	Ooster Wijmerts/P.M Kan
+SN52C	Ooster Wijmerts/P.M Kan
+SN52D	Ooster Wijmerts/P.M Kan
+SN53	Witte Brekken
+SN54A	Staten Bocht
+SN54B	Staten Bocht
+SN55	Langweerder Vaart
+SN56	Fammens Rakken
+SN57	Oosterbrug Sloot
+SN58	Kaai
+SN59	Jane Sloot
+SN60	Noorder Oudeweg
+SN61A	Noorder Oudeweg
+SN61B	Noorder Oudeweg
+SN61C	Noorder Oudeweg
+SN62A	Noorder Oudeweg
+SN62B	Noorder Oudeweg
+SN62C	Noorder Oudeweg
+SN62D	Noorder Oudeweg
+SN64A	Noorder Oudeweg
+SN64B	Noorder Oudeweg
+SN64C	Noorder Oudeweg
+SN64D	Noorder Oudeweg
+SN64E	Noorder Oudeweg
+SN64F	Noorder Oudeweg
+SN64G	Noorder Oudeweg
+SN64H	Noorder Oudeweg
+SN64I	Noorder Oudeweg
+SN64J	Noorder Oudeweg
+SN65A	Welle Sloot
+SN65B	Welle Sloot
+SN66	Monnikenrak
+SN68	Gosse Palen
+SN69A	Heeren Zijl
+SN69D	Heeren Zijl
+SN69E	Heeren Zijl
+SN69F	Heeren Zijl
+SN6A	Meinesloot/Geeuw
+SN6B	Meinesloot/Geeuw
+SN6C	Meinesloot/Geeuw
+SN70A	Jentje Meer
+SN70B	Jentje Meer
+SN70C	Jentje Meer
+SN70D	Jentje Meer
+SN70E	Jentje Meer
+SN71	Langstaart Poelen
+SN72	Slinger Rak
+SN73	Wijn Sloot
+SN74	Wijde Wijmerts
+SN75	Akkrumerrak
+SN76A	Akkrumerrak
+SN76B	Akkrumerrak
+SN77	Geeuw
+SN78	Lange Sloot
+SN79	Jane Sloot
+SN7A	Meinesloot/Geeuw
+SN7B	Meinesloot/Geeuw
+SN7C	Meinesloot/Geeuw
+SN8	Meinesloot/Geeuw
+SN80	Oude Zijl Roede
+SN82	Gauwster Hoppen
+SN84A	Goingarijpster Poelen
+SN84B	Goingarijpster Poelen
+SN86A	Noorder Oudeweg
+SN86B	Noorder Oudeweg
+SN87	Fammens Rakken
+SN88	De Brekken
+SN90A	Gauwster Hoppen
+SN90B	Gauwster Hoppen
+SN91A	Fammens Rakken
+SN91B	Fammens Rakken
+SN91C	Fammens Rakken
+SN91D	Fammens Rakken
+SN92	Oosthemmer Meer
+SN93	De Wimerts
+SN94	De Wimerts
+SN95A	Ropsterhorne
+SN95B	Ropsterhorne
+SN95C	Ropsterhorne
+SN96A	Zool Sloot
+SN96B	Zool Sloot
+SN97	Zwarte Brekken
+SN99	Dillesluis
+SN9A	Terhornster Diep
+SN9B	Terhornster Diep
+SN9C	Terhornster Diep
+TJ10A	Linde bij keersluis
+TJ10B	Linde bij keersluis
+TJ11	Linde
+TJ14A	Tjeukermeer
+TJ14B	Tjeukermeer
+TJ14C	Tjeukermeer
+TJ15A	Tjeukermeer
+TJ15B	Tjeukermeer
+TJ15C	Tjeukermeer
+TJ15D	Tjeukermeer
+TJ15E	Tjeukermeer
+TJ15F	Tjeukermeer
+TJ15G	Tjeukermeer
+TJ15H	Tjeukermeer
+TJ15I	Tjeukermeer
+TJ15J	Tjeukermeer
+TJ16	Linde
+TJ17	Tjonger(zuid)
+TJ19	Tjonger
+TJ1A	Zandrak
+TJ1B	Zandrak
+TJ2	Follega
+TJ20	Tjonger
+TJ21	Tjonger
+TJ22	Pier Christiaansloot
+TJ23	Tjonger
+TJ25	Tjonger
+TJ26	Jonkersvaart
+TJ27	Jonkersvaart
+TJ28	Linde
+TJ29	Tjonger
+TJ3	Vierhuistervaart/Tjonger
+TJ4	Tjonger
+TJ5	Tjonger
+TJ6	Tjonger
+TJ8A	Tjeukermeer
+TJ8B	Tjeukermeer
+TJ8C	Tjeukermeer
+TJ9A	Linde
+TJ9B	Linde
+TJ9C	Linde
+TJ9D	Linde
