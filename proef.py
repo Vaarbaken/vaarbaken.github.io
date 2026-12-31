@@ -67,4 +67,11 @@ with tempfile.TemporaryDirectory() as d:
     f = wind.fetch; wind.fetch = lambda now: ({"run": now - 5, "hours": 51}, "x"); assert not run(d, "wind", haal.forecast); k = read(d, "wind")
     wind.fetch = lambda now: ({"run": 1, "hours": 51}, "x"); assert run(d, "wind", haal.forecast, "--nu") and read(d, "wind") == k
     wind.fetch = f; os.environ.pop("KNMI_SLEUTEL", None); assert run(d, "wind", haal.forecast, "--nu") and read(d, "wind") == k and "geen sleutel" in stand(d)["wind"]["fout"]
+# Waarschuwingen: lukt het niet, dan blijft het vorige bestand staan met de oude controletijd, zodat de app ziet dat het niet meer vers is.
+import toets_waarschuwing, waarschuwing
+toets_waarschuwing.check()
+with tempfile.TemporaryDirectory() as d:
+    f = waarschuwing.fetch; waarschuwing.fetch = lambda now: ({"gecontroleerd": now, "gemaakt": 100, "gebieden": []}, "x"); assert not run(d, "waarschuwing", haal.warnings); k = read(d, "waarschuwing")
+    waarschuwing.fetch = lambda now: ({"gecontroleerd": now, "gemaakt": 99, "gebieden": []}, "x"); assert run(d, "waarschuwing", haal.warnings, "--nu") and read(d, "waarschuwing") == k
+    waarschuwing.fetch = f; assert run(d, "waarschuwing", haal.warnings, "--nu") and read(d, "waarschuwing") == k and "geen sleutel" in stand(d)["waarschuwing"]["fout"]
 print("proeven goed")
