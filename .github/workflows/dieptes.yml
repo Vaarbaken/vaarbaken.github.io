@@ -1,0 +1,40 @@
+# Kijkt een keer per dag of Rijkswaterstaat nieuwe dieptemetingen heeft en rekent het dieptebestand dan opnieuw uit. Wordt gestart door gegevens.yml.
+# Ziet de nieuwe uitkomst er vreemd uit, dan blijft het vorige bestand staan en komt er een melding (issue).
+name: dieptes
+on:
+  workflow_dispatch:
+    inputs:
+      toch: { description: "Ik heb de verandering bekeken en keur hem goed", type: boolean, default: false }
+permissions: { contents: read, issues: write }
+concurrency: { group: dieptes, cancel-in-progress: false }
+jobs:
+  bijwerken:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: "pip install --only-binary=:all: numpy==2.6.0 rasterio==1.5.2"
+      - run: python dieptes/proef_controle.py
+      - uses: actions/cache/restore@v4
+        with: { path: dieptes-werk, key: "dieptes-werk-${{ github.run_id }}", restore-keys: dieptes-werk- }
+      - uses: actions/cache/restore@v4
+        with: { path: dieptes-uit, key: "dieptes-uit-${{ github.run_id }}", restore-keys: dieptes-uit- }
+      - id: werk
+        env: { TOCH: "${{ inputs.toch }}" }
+        run: python dieptes/bijwerk.py dieptes-werk dieptes-uit $([ "$TOCH" = true ] && echo --toch)
+      - if: always() && steps.werk.outcome != 'skipped'
+        uses: actions/cache/save@v4
+        with: { path: dieptes-werk, key: "dieptes-werk-${{ github.run_id }}" }
+      - if: steps.werk.outcome == 'success'
+        uses: actions/cache/save@v4
+        with: { path: dieptes-uit, key: "dieptes-uit-${{ github.run_id }}" }
+      # Een melding tegelijk is genoeg; de eigenaar krijgt er bericht van.
+      - if: failure()
+        env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}", ADRES: "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" }
+        run: |
+          T="Dieptes: nieuwe gegevens tegengehouden"
+          [ -n "$(gh issue list --state open --search "\"$T\" in:title" --json number --jq '.[0].number')" ] && exit 0
+          { echo "Het nieuwe dieptebestand is niet geplaatst. Schippers houden de vorige dieptes. Laat dit nakijken."; echo; echo "Reden:"; cat dieptes-uit/bezwaar.txt 2>/dev/null || echo "De taak is gestopt voordat er een reden was."; echo; echo "Verslag: $ADRES"; } > melding.txt
+          gh issue create --title "$T" --body-file melding.txt

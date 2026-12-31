@@ -1,0 +1,27 @@
+{
+ "indeling": "VBD2",
+ "gemaakt": 1798662894595,
+ "sha256": "29ada05d9dd4bf036d8769403d3b7dedcc752776c4ba8bdff68894123a493480",
+ "bytes": 1234509,
+ "punten": 171468,
+ "uitleg": "171468 plekken, 469 dieptes en 0 bodems veranderd",
+ "bronnen": {
+  "MN_noord": 20261225,
+  "MN_zuid": 20261225,
+  "NN_lemmer_delfzijl": 20261225,
+  "NN_waddenzee": 20261225,
+  "ON_noord": 20261225,
+  "ON_oost": 20261225,
+  "ON_zuid": 20261226,
+  "WNN_n": 20261226,
+  "WNZ_noord": 20261226,
+  "WNZ_zuid": 20261226,
+  "ZD_noord": 20261226,
+  "ZD_zuid": 20261226,
+  "ZN_midden": 20261227,
+  "ZN_west": 20261227,
+  "ZN_zuid_oost": 20261228,
+  "nl20": 20260428,
+  "vaarwegen": 20261230
+ }
+}
