@@ -22,6 +22,8 @@ jobs:
       - run: python proef.py
       - id: haal
         continue-on-error: true
+        # De sleutel van het KNMI staat alleen als geheim bij GitHub.
+        env: { KNMI_SLEUTEL: "${{ secrets.KNMI_SLEUTEL }}" }
         run: python haal.py
       - uses: actions/cache/save@v4
         with: { path: publiek, key: "publiek-${{ github.run_id }}" }

@@ -60,4 +60,11 @@ with tempfile.TemporaryDirectory() as d:
     A2 = copy.deepcopy(AT); A2["2"].append({"name": "Tijdelijk buiten gebruik", "value": {"fr": "05/01/2027", "to": "20/02/2027", "re": "onderhoud"}}); feed(PT, A2); assert not run(d, "aanleg", haal.moorings, "--nu"); n = read(d, "aanleg"); assert n.split("\n")[1].endswith("2027-01-05\t2027-02-20\tonderhoud") and aanleg.changes(t, n) == "1 gewijzigd (AB 002)" and aanleg.changes(n, n) == "niets veranderd"
     half = copy.deepcopy(PT); half["1"]["points"] = half["1"]["points"][:420]; feed(half, AT); assert run(d, "aanleg", haal.moorings, "--nu") and read(d, "aanleg") == n and "veel minder" in stand(d)["aanleg"]["fout"]
     s = stand(d); s["aanleg"]["gelukt"] = 0; json.dump(s, open(os.path.join(d, "stand.json"), "w", encoding="utf8")); assert not run(d, "aanleg", boom) and "veel minder" in stand(d)["aanleg"]["fout"], "eerst wachten"
+# Wind: zonder sleutel, of met een oudere berekening, blijft de vorige verwachting staan. Alle soorten berichten staan in toets_wind.py.
+import toets_wind, wind
+toets_wind.check([{"up": False}])
+with tempfile.TemporaryDirectory() as d:
+    f = wind.fetch; wind.fetch = lambda now: ({"run": now - 5, "hours": 51}, "x"); assert not run(d, "wind", haal.forecast); k = read(d, "wind")
+    wind.fetch = lambda now: ({"run": 1, "hours": 51}, "x"); assert run(d, "wind", haal.forecast, "--nu") and read(d, "wind") == k
+    wind.fetch = f; os.environ.pop("KNMI_SLEUTEL", None); assert run(d, "wind", haal.forecast, "--nu") and read(d, "wind") == k and "geen sleutel" in stand(d)["wind"]["fout"]
 print("proeven goed")

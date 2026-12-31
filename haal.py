@@ -14,9 +14,9 @@ RWS = ("https://service.pdok.nl/rws/vaarwegmarkeringen-nederland/wfs/v1_0?servic
 FRL = ("https://geoportaal.fryslan.nl/arcgis/rest/services/ProvinciaalGeoRegister/PGR2/MapServer/7/query?f=json&outSR=4326&resultRecordCount=1000"
        "&outFields=SUBTHEMA,TYPE_OMSCHRIJVING,NAAM,TOPTEKEN,LICHT&orderByFields=OBJECTID&where=1%3D1&resultOffset=")
 # Hoe oud een onderdeel mag worden voordat het opnieuw wordt opgehaald, in minuten.
-AGE = {"getij": 9, "rivier": 29, "stremmingen": 29, "vaarwegen": 12 * 60, "spoorbruggen": 24 * 60, "tonnen": 24 * 60, "aanleg": 24 * 60}
+AGE = {"getij": 9, "rivier": 29, "stremmingen": 29, "vaarwegen": 12 * 60, "spoorbruggen": 24 * 60, "tonnen": 24 * 60, "aanleg": 24 * 60, "wind": 119}
 # Lukt het niet, dan pas na zoveel minuten opnieuw vragen: deze bron is een gewone website, geen dienst voor programma's.
-WAIT = {"aanleg": 6 * 60}
+WAIT = {"aanleg": 6 * 60, "wind": 29}
 FORECAST = 3 * 60; STEP = 600_000
 
 class Bad(Exception): pass
@@ -206,7 +206,14 @@ def moorings(old, now):
     if len(l) < 400 or len(l) < .9 * n: raise Bad(f"ineens veel minder aanlegplekken: {n} naar {len(l)}")
     d = "".join("\t".join(r) + "\n" for r in l); return d, f"{len(l)} aanlegplekken, {aanleg.changes(old, d) if old else 'eerste keer'}"
 
-PARTS = {"getij": tide, "rivier": rivers, "vaarwegen": fairways, "stremmingen": notices, "spoorbruggen": rail, "tonnen": buoys, "aanleg": moorings}
+# ---- windverwachting van het KNMI
+def forecast(old, now):
+    import wind
+    d, name = wind.fetch(now)
+    if old and d["run"] < old["run"]: raise Bad("ouder dan wat we al hebben")
+    return d, f"{name}, {d['hours']} uur, {(now - d['run']) / 3_600_000:.1f} uur oud"
+
+PARTS = {"getij": tide, "rivier": rivers, "vaarwegen": fairways, "stremmingen": notices, "spoorbruggen": rail, "tonnen": buoys, "aanleg": moorings, "wind": forecast}
 
 def write(path, data):
     with open(path + ".nieuw", "wb") as f: f.write(data)
