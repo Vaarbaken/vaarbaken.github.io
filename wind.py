@@ -31,15 +31,19 @@ def grid(m):
     p = m[8:]; n = int.from_bytes(p[:3], "big"); flag = p[7]; dec = sign(p[26:28])
     if not flag & 128: raise ValueError("bericht zonder rooster")
     g = p[n:]; o = n + int.from_bytes(g[:3], "big")
-    if g[5] != 0: raise ValueError("ander soort rooster")
+    # Soort 0 is een gewoon rooster, niet gedraaid: langs het rooster is dan hetzelfde als naar het oosten en noorden. Een gedraaid rooster (10) komt hier niet door.
+    if g[5] != 0: raise ValueError(f"ander soort rooster {g[5]}")
     nx, ny = struct.unpack(">HH", g[6:10]); la1, lo1, la2, lo2 = (sign(g[k:k + 3]) / 1000 for k in (10, 13, 17, 20)); scan = g[27]
-    if g[16] & 8: raise ValueError("wind staat niet op het noorden gericht")
-    if scan & 128 or scan & 32: raise ValueError("onbekende volgorde")
+    if scan & 128 or scan & 32: raise ValueError(f"onbekende volgorde {scan}")
     up = bool(scan & 64)
-    if (la2 > la1) != up or lo2 <= lo1: raise ValueError("volgorde klopt niet met de hoekpunten")
-    if flag & 64: raise ValueError("rooster met gaten")
+    if (la2 > la1) != up or lo2 <= lo1: raise ValueError(f"volgorde {scan} klopt niet met de hoekpunten {la1} {lo1} {la2} {lo2}")
+    if flag & 64:
+        # Een kaart van gaten mag, zolang er geen gat in zit.
+        k = int.from_bytes(p[o:o + 3], "big"); q = p[o + 6:o + 6 + (nx * ny + 7) // 8]
+        if p[o + 4:o + 6] != b"\0\0" or int.from_bytes(q, "big") >> -(nx * ny) % 8 != (1 << nx * ny) - 1: raise ValueError("rooster met gaten")
+        o += k
     d = p[o:]; size = int.from_bytes(d[:3], "big"); kind = d[3] >> 4
-    if kind & 0b1100: raise ValueError("andere inpakking")
+    if kind & 0b1100: raise ValueError(f"andere inpakking {kind}")
     scale = 2.0 ** sign(d[4:6]) / 10.0 ** dec; ref = ibm(d[6:10]) / 10.0 ** dec; bits = d[10]
     if bits and 11 + (nx * ny * bits + 7) // 8 > size: raise ValueError("bericht is te kort")
     def at(j, i):
@@ -61,12 +65,12 @@ def field(b, now):
         if n in got: raise ValueError("dubbele gegevens")
         got[n] = grid(m)
     if run is None: raise ValueError("geen wind in het bestand")
-    if len(got) != 4: raise ValueError("wind of vlagen ontbreken")
+    if len(got) != 4: raise ValueError(f"wind of vlagen ontbreken, wel {sorted(got)}")
     gs = {g for g, _ in got.values()}
     if len(gs) != 1: raise ValueError("roosters verschillen")
     nx, ny, la, lo, dy, dx = gs.pop()
     j0, i0 = math.floor((BOX[0] - la) / dy), math.floor((BOX[2] - lo) / dx); js = range(j0, math.ceil((BOX[1] - la) / dy) + STEP, STEP); is_ = range(i0, math.ceil((BOX[3] - lo) / dx) + STEP, STEP)
-    if j0 < 0 or i0 < 0 or js[-1] >= ny or is_[-1] >= nx: raise ValueError("Nederland valt buiten het rooster")
+    if j0 < 0 or i0 < 0 or js[-1] >= ny or is_[-1] >= nx: raise ValueError(f"Nederland valt buiten het rooster {la} {lo} {dy} {dx} {ny} {nx}")
     u, v, gu, gv = (got[k][1] for k in ("u", "v", "gu", "gv")); s, r, g = bytearray(), bytearray(), bytearray()
     for j in js:
         for i in is_:

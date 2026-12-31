@@ -21,8 +21,9 @@ def grib(code, f, run, hour, tri=0, bits=12, up=True, comp=0, level=10):
     m = pds + gds + bds + b"7777"; return b"GRIB" + (len(m) + 8).to_bytes(3, "big") + b"\1" + m
 H = wind.HOUR; RUN = int(datetime(2026, 12, 31, 6, tzinfo=timezone.utc).timestamp() * 1000); NOW = RUN + 3 * H + 5 * 60_000
 U = lambda la, lo: 3 + (lo - 5) * 2; V = lambda la, lo: 4 + (la - 52) * 3
+def turned(b): k = (32).to_bytes(3, "big") + bytes([0, 255]); return b.replace(k + b"\0", k + b"\x0a")
 def file(h, **k): return b"".join((grib(11, U, RUN, h), grib(33, lambda a, b: 40, RUN, h, level=100), grib(33, U, RUN, h, **k), grib(34, V, RUN, h, **k), grib(162, lambda a, b: 1.5 * U(a, b), RUN, h, 2), grib(163, lambda a, b: 1.5 * V(a, b), RUN, h, 2)))
-def check(kinds=({}, {"up": False}, {"bits": 13}, {"bits": 16})):
+def check(kinds=({}, {"comp": 8}, {"up": False}, {"bits": 13}, {"bits": 16})):
     for k in kinds:
         run, hour, (la, lo, dy, dx, ny, nx), s, r, g = wind.field(file(5, **k), NOW); assert (run, hour) == (RUN, 5) and len(s) == ny * nx == len(r) == len(g) and la <= 50.7 and la + (ny - 1) * dy >= 53.75 and lo <= 3.1 and lo + (nx - 1) * dx >= 7.35
         for j in range(0, ny, 9):
@@ -36,7 +37,7 @@ def check(kinds=({}, {"up": False}, {"bits": 13}, {"bits": 16})):
         try: f()
         except (ValueError, IndexError): return
         assert False, why
-    ok = file(5, comp=0); bad(lambda: wind.field(file(5, comp=8), NOW), "draaiing"); bad(lambda: wind.field(grib(33, U, RUN, 5) + grib(34, V, RUN, 5), NOW), "geen vlagen"); bad(lambda: wind.field(ok[:-9], NOW), "afgebroken"); bad(lambda: wind.field(grib(11, U, RUN, 5), NOW), "geen wind")
+    ok = file(5, comp=0); bad(lambda: wind.field(turned(ok), NOW), "gedraaid rooster"); bad(lambda: wind.field(grib(33, U, RUN, 5) + grib(34, V, RUN, 5), NOW), "geen vlagen"); bad(lambda: wind.field(ok[:-9], NOW), "afgebroken"); bad(lambda: wind.field(grib(11, U, RUN, 5), NOW), "geen wind")
     # Het hele bestand: gaten, een oude berekening en overal dezelfde wind worden geweigerd.
     one = wind.field; fake = lambda run, val=lambda h: 30: (lambda b, now: (run, b, (50.7, 3.1, .036, .058, 2, 2), bytes([val(b), 25, 25, 25]), bytes(4), bytes([40] * 4)))
     try:
