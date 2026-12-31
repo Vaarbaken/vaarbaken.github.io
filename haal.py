@@ -123,7 +123,14 @@ KEEP = {k: v.split() for k, v in {
     "radiocallinpoint": "ParentId VhfChannels Note", "section": "Id StartJunctionId EndJunctionId FairwayId Geometry", "fairway": "Id Name",
     "touristharbour": "Id Name Geometry VinHarbourId LongStayPlaces ShortStayPlaces SuppliesFuel Condition", "vinharbour": "Id City Note"}.items()}
 
+# Getallen in de bron die niet kunnen kloppen: de app toont dan geen getal en waarschuwt. Kloppen ze weer, haal ze dan hier weg.
+# Hoogte: Louis Raemaekersbrug, Nijvelaar, Drieborcht, spoorbrug Den Bosch (Dieze), Poldervaartbrug Wilnis, Oversluisbrug, 't Vonder. Lengte: Grote sluis Vianen, Blaricum, Oudewater, Beurssluis, Blauwediepsluis.
+DOUBT = {"hoogte": [41233, 12784986, 12785028, 41407, 12034, 20095, 5040], "lengte": [45492, 24774128, 15288451, 37804, 21656337]}
+
 def fairways(old, now):
+    d, note = ways(old, now); return {**d, "twijfel": DOUBT}, note
+
+def ways(old, now):
     g = get(FIS + "/geogeneration"); n = g["GeoGeneration"]
     if old and old.get("generation") == n and all(k in old for k in KEEP) and any("Width" in o for o in old["opening"]): return old, f"generatie {n}, niets nieuws"
     out = {"generation": n, "published": g.get("PublicationDate") or ""}; page = lambda t, o: get(f"{FIS}/{n}/{t}?offset={o}&count=500")
