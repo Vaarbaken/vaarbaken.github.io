@@ -117,13 +117,13 @@ def rivers(old, now):
 KEEP = {k: v.split() for k, v in {
     "bridge": "Id Name City Geometry FairwaySectionId FairwayId CanOpen PhoneNumber OperatingTimesId Note IsRemoteControlled Condition MhwReferenceLevel",
     "lock": "Id Name City Geometry FairwaySectionId FairwayId PhoneNumber OperatingTimesId Note IsRemoteControlled Condition", "chamber": "Id ParentId Length GateWidth",
-    "opening": "ParentId Type HeightClosed ClearanceHeightClosed ClearanceHeightOpened", "operatingtimes": "Id Name Note SignInPeriod NormalSchedules HolidaySchedules ExceptionSchedules",
+    "opening": "ParentId Type HeightClosed ClearanceHeightClosed ClearanceHeightOpened Width", "operatingtimes": "Id Name Note SignInPeriod NormalSchedules HolidaySchedules ExceptionSchedules",
     "radiocallinpoint": "ParentId VhfChannels Note", "section": "Id StartJunctionId EndJunctionId FairwayId Geometry", "fairway": "Id Name",
     "touristharbour": "Id Name Geometry VinHarbourId LongStayPlaces ShortStayPlaces SuppliesFuel Condition", "vinharbour": "Id City Note"}.items()}
 
 def fairways(old, now):
     g = get(FIS + "/geogeneration"); n = g["GeoGeneration"]
-    if old and old.get("generation") == n and all(k in old for k in KEEP): return old, f"generatie {n}, niets nieuws"
+    if old and old.get("generation") == n and all(k in old for k in KEEP) and any("Width" in o for o in old["opening"]): return old, f"generatie {n}, niets nieuws"
     out = {"generation": n, "published": g.get("PublicationDate") or ""}; page = lambda t, o: get(f"{FIS}/{n}/{t}?offset={o}&count=500")
     with cf.ThreadPoolExecutor(4) as p:
         for t, first in zip(KEEP, list(p.map(lambda t: page(t, 0), KEEP))):
