@@ -232,7 +232,7 @@ def measured(old, now):
     import gemeten, land
     l, n, bad = gemeten.fetch(get, now)
     if len(l) < n / 2: raise Bad(f"maar {len(l)} van {n} plekken met wind")
-    d = {"opgehaald": now, "bron": "Rijkswaterstaat", "velden": gemeten.FIELDS, "plekken": l, "knmi": []}
+    d = {"opgehaald": now, "bron": "Rijkswaterstaat", "velden": gemeten.FIELDS, "plekken": l, "knmi": [], "temperatuur": gemeten.warm(get, now)}
     # Lukt het KNMI niet, dan gaat het water gewoon door; waarom staat in het bestand.
     try:
         water = {k: v["p"] for k, v in gemeten.course(*gemeten.last[1][:3], now).items()}; rows, note = land.fetch(now, water); got = land.last[1]; more = land.spare(got); d["vlagenproef"] = land.compare(got, water); d["knmivlaag"] = []
@@ -240,6 +240,7 @@ def measured(old, now):
             v, g = more.get(r[0], {}).get(r[3], (None, None))
             if r[6] is None and g is not None and abs(v - r[4]) < .15: r[6] = max(g, r[4]); d["knmivlaag"].append(r[0])
         d["plekken"] = sorted(l + rows, key=lambda r: r[0]); d["knmi"] = [r[0] for r in rows]
+        more, said = land.warm(got, d["temperatuur"]); d["temperatuur"] = sorted(d["temperatuur"] + more, key=lambda r: r[0]); d["temperatuurknmi"] = [r[0] for r in more]; note += "; " + said
     except Exception as e: note = f"land: {type(e).__name__}: {e}"[:200]; d["landfout"] = note; print("gemeten:", note)
     return d, f"{len(l)} van {n} plekken, {bad} vragen mislukt; {note}"
 

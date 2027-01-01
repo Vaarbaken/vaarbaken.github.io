@@ -69,6 +69,22 @@ def ask(get, now, minutes):
     both = lambda l: {"WaarnemingenLijst": [w for o in l if o for w in o.get("WaarnemingenLijst") or []]}
     return both(speed), both(turn), names, bad
 
+# Plekken die ook de luchttemperatuur meten, gecontroleerd op 1-1-2027. Meters boven op een platform (hoogte ingevuld) doen niet mee.
+WARM = ("Ameland, Nes", "Berkhout", "Cadzand", "Den Helder, De Kooy", "Hansweert", "Huibertgat", "Lauwersoog", "Markermeer, midden", "Marknesse", "Nieuw Beerta", "Rotterdam, luchthaven", "Stavoren", "Terschelling, Hoorn", "Terschelling, Noordzee", "Vlissingen", "Wierumergronden", "Wilhelminadorp")
+
+def warm(get, now):
+    """Luchttemperatuur in graden Celsius: [naam, lat, lon, tijd, temperatuur]. Een mislukte vraag is een plek minder."""
+    f = lambda m: datetime.fromtimestamp(now / 1000 + m * 60, timezone(timedelta(hours=1))).isoformat(timespec="milliseconds")
+    def one(w):
+        try: o = get(URL, {"Locatie": {"Code": w[0]}, "AquoPlusWaarnemingMetadata": {"AquoMetadata": {"Compartiment": {"Code": "LT"}, "Grootheid": {"Code": "T"}, "ProcesType": "meting"}}, "Periode": {"Begindatumtijd": f(-RECENT), "Einddatumtijd": f(10)}}, 2) or {}
+        except Exception: return None
+        l = [(t, x, p) for p, _, h, t, x in rows(o) if 0 <= h <= 200 and now - RECENT * MINUTE <= t <= now + 10 * MINUTE and -35 <= x <= 45]
+        # Twee verschillende waarden op hetzelfde moment: dan is niet te zeggen welke goed is.
+        if not l: return None
+        t = max(l, key=lambda r: r[0])[0]; v = [r for r in l if r[0] == t]
+        return [w[1], round(v[0][2]["Lat"], 4), round(v[0][2]["Lon"], 4), t, round(v[0][1], 1)] if max(r[1] for r in v) - min(r[1] for r in v) <= .5 else None
+    with cf.ThreadPoolExecutor(6) as p: return [r for r in p.map(one, [w for w in places().items() if w[1] in WARM]) if r]
+
 last = None  # (moment, antwoord) van de vorige vraag in deze ronde: het verloop hoeft dan niet hetzelfde nog eens te vragen.
 
 def fetch(get, now):

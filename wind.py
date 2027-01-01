@@ -1,13 +1,14 @@
 """Windverwachting van het KNMI (HARMONIE-AROME Cy43, P1), CC BY 4.0. Bron vermelden: KNMI, door ons bewerkt.
 Het KNMI geeft een tar met per uur een GRIB-bestand (editie 1). Hieruit: wind (33, 34) en vlagen (162, 163) op 10 m hoogte, voor Nederland, elk tweede roosterpunt (ongeveer 4 km).
 Uitvoer: drie blokken bytes [uur][zuid naar noord][west naar oost]: snelheid en vlagen in stappen van 0,2 m/s, daartussen de richting waar de wind vandaan komt in 1/256 cirkel; 255 is onbekend.
+Daarnaast "t": de temperatuur op 2 m in halve graden vanaf -50 °C, zelfde volgorde. Die mag ontbreken: dan gaat de wind gewoon door.
 Alles wat niet klopt met de verwachte indeling is een fout: dan blijft de vorige verwachting staan."""
 import base64, json, math, os, struct, tarfile, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 BASE = "https://api.dataplatform.knmi.nl/open-data/v1/datasets/harmonie_arome_cy43_p1/versions/1.0/files"
 BOX = (50.7, 53.75, 3.1, 7.35); STEP = 2; HOUR = 3_600_000; AHEAD = 51; LEAST = 40
-WANT = {(33, 105, 10): "u", (34, 105, 10): "v", (162, 105, 10): "gu", (163, 105, 10): "gv"}
+WANT = {(33, 105, 10): "u", (34, 105, 10): "v", (162, 105, 10): "gu", (163, 105, 10): "gv"}; WARM = (11, 105, 2)
 
 def ibm(b):
     a = struct.unpack(">I", b)[0]; return (-1 if a >> 31 else 1) * (a & 0xFFFFFF) / 16777216 * 16.0 ** ((a >> 24 & 127) - 64)
@@ -56,19 +57,25 @@ def field(b, now):
     """Een uur: (begin, uur, rooster, snelheid, richting, vlagen), of None als dat uur niet nodig is."""
     got = {}; run = hour = None
     for m in messages(b):
-        k, r, h = head(m); n = WANT.get(k)
+        k, r, h = head(m); n = WANT.get(k) or ("t" if k == WARM else None)
         if not n: continue
         if run is None:
             run, hour = r, h; t = run + hour * HOUR
             if t < now - HOUR or t > now + AHEAD * HOUR: return None
         if (r, h) != (run, hour): raise ValueError("tijden in een bestand verschillen")
+        if n == "t":
+            # Twee keer temperatuur: dan is niet te zeggen welke goed is.
+            try: got[n] = None if n in got else grid(m)
+            except (ValueError, IndexError, struct.error): got[n] = None
+            continue
         if n in got: raise ValueError("dubbele gegevens")
         got[n] = grid(m)
+    warm = got.pop("t", None)
     if run is None: raise ValueError("geen wind in het bestand")
     if len(got) != 4: raise ValueError(f"wind of vlagen ontbreken, wel {sorted(got)}")
     gs = {g for g, _ in got.values()}
     if len(gs) != 1: raise ValueError("roosters verschillen")
-    nx, ny, la, lo, dy, dx = gs.pop()
+    shape = gs.pop(); nx, ny, la, lo, dy, dx = shape
     j0, i0 = math.floor((BOX[0] - la) / dy), math.floor((BOX[2] - lo) / dx); js = range(j0, math.ceil((BOX[1] - la) / dy) + STEP, STEP); is_ = range(i0, math.ceil((BOX[3] - lo) / dx) + STEP, STEP)
     if j0 < 0 or i0 < 0 or js[-1] >= ny or is_[-1] >= nx: raise ValueError(f"Nederland valt buiten het rooster {la} {lo} {dy} {dx} {ny} {nx}")
     u, v, gu, gv = (got[k][1] for k in ("u", "v", "gu", "gv")); s, r, g = bytearray(), bytearray(), bytearray()
@@ -77,7 +84,10 @@ def field(b, now):
             a, b_ = u(j, i), v(j, i); f = math.hypot(a, b_); w = math.hypot(gu(j, i), gv(j, i))
             if f > 50 or w > 90: raise ValueError("onmogelijke wind")
             s.append(round(f * 5)); g.append(min(254, round(max(w, f) * 5))); r.append(round((math.degrees(math.atan2(a, b_)) + 180) % 360 / 360 * 256) & 255)
-    return run, hour, (round(la + j0 * dy, 5), round(lo + i0 * dx, 5), round(dy * STEP, 6), round(dx * STEP, 6), len(js), len(is_)), bytes(s), bytes(r), bytes(g)
+    c = None
+    if warm and warm[0] == shape:
+        c = [warm[1](j, i) - 273.15 for j in js for i in is_]; c = bytes(round((x + 50) * 2) for x in c) if -40 <= min(c) and max(c) <= 48 and max(c) > min(c) else None
+    return run, hour, (round(la + j0 * dy, 5), round(lo + i0 * dx, 5), round(dy * STEP, 6), round(dx * STEP, 6), len(js), len(is_)), bytes(s), bytes(r), bytes(g), c
 
 def make(files, now):
     h = {}; run = shape = None
@@ -92,7 +102,7 @@ def make(files, now):
     k = sorted(h); raw = b"".join(h[x][p] for p in range(3) for x in k); sp = sorted(raw[:len(raw) // 3])
     # Overal bijna windstil of overal precies gelijk is geen verwachting maar een fout.
     if sp[-1] == sp[0] or sp[-1] < 5: raise ValueError("wind is overal gelijk")
-    return {"run": run, "start": run + k[0] * HOUR, "hours": len(k), "lat": shape[0], "lon": shape[1], "dlat": shape[2], "dlon": shape[3], "ny": shape[4], "nx": shape[5], "bron": "KNMI HARMONIE-AROME Cy43, CC BY 4.0, bewerkt", "b": base64.b64encode(raw).decode()}
+    return {"run": run, "start": run + k[0] * HOUR, "hours": len(k), "lat": shape[0], "lon": shape[1], "dlat": shape[2], "dlon": shape[3], "ny": shape[4], "nx": shape[5], "bron": "KNMI HARMONIE-AROME Cy43, CC BY 4.0, bewerkt", "b": base64.b64encode(raw).decode(), **({"t": base64.b64encode(b"".join(h[x][3] for x in k)).decode()} if all(h[x][3] for x in k) else {})}
 
 def ask(url, key):
     # De sleutel gaat alleen naar het KNMI en komt nooit in een melding of bestand.

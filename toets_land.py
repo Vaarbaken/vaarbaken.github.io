@@ -21,12 +21,17 @@ def proef():
     p = L.places(); assert p[370].startswith("Eindhoven") and sum(n[0] not in "=+" for n in p.values()) == 21 and len(set(p.values())) == len(p)
     import gemeten; assert {n[1:] for n in p.values() if n[0] in "=+"} <= set(gemeten.places().values()) and not {n for n in p.values()} & set(gemeten.places().values())
     assert L.number("0-20000-0-06370") == L.number("06370") == L.number("6370") == 370 and L.number("78990") is None and L.stamp(L.called(END)) == END
-    name = L.called(END); t, s = L.read(file(END), name); assert t == END and s[370] == (51.45, 5.4, 7.0, 180, 10.0, (10.0, None)) and len(s) == 6
+    name = L.called(END); t, s = L.read(file(END), name); assert t == END and s[370] == (51.45, 5.4, 7.0, 180, 10.0, (10.0, None), None) and len(s) == 6
     # Ontbrekend, NaN, onmogelijk, windstil zonder richting of wisselende richting (990): dat station niet. Vlaag onder het gemiddelde: geen vlaag.
     for k in (dict(v=-9999.0), dict(v=float("nan")), dict(v=61.0), dict(d=990.0), dict(d=float("nan"))): assert L.read(file(END, **k), name)[1] == {}, k
     assert L.read(file(END, g=5.0), name)[1][370][4] is None and L.read(file(END, d=360.0), name)[1][370][3] == 0
     # Van de twee soorten vlagen de hoogste; fx in een andere eenheid is ook fout.
     fx = lambda x, u="m s-1": D([[x]] * 6, units=u, _FillValue=-9999.0); assert [L.read(file(END, fx=fx(x)), name)[1][370][4] for x in (12.0, 9.0, -9999.0)] == [12.0, 10.0, 10.0]; bad(L.read, file(END, fx=fx(12.0, "km/h")), name)
+    # Temperatuur: alleen in graden Celsius; klopt ze niet, dan blijft de wind.
+    ta = lambda x, u="degrees Celsius", n=6: D([[x]] * n, units=u, _FillValue=-9999.0); assert [L.read(file(END, ta=k), name)[1][370][2::4] for k in (ta(4.1), ta(-9999.0), ta(60.0), ta(277.0, "K"), ta(4.1, n=5))] == [(7.0, 4.1)] + [(7.0, None)] * 4
+    def two(x): return {END: L.read(file(END, ta=ta(x)), name)[1]}
+    rws = [[n, 52, 5, END, 4.0] for n in ("Berkhout", "Marknesse", "Wijdenes")]; o, said = L.warm(two(4.1), rws); assert [r[0] for r in o] == ["Eindhoven, luchthaven", "Den Helder, De Kooy", "Rotterdam, luchthaven"] and o[0] == ["Eindhoven, luchthaven", 51.45, 5.4, END, 4.1] and "3 van 3" in said, o
+    assert L.warm(two(5.0), rws)[0] == [] and L.warm(two(4.1), rws[:2])[0] == []
     # Andere eenheid, tijd die niet bij de naam past, ontbrekende grootheid of verkeerde lengte: het hele bestand niet.
     for k in (dict(ff=D([[7.0]] * 6, units="knots")), dict(ff=D([[7.0]] * 6)), dict(dd=D([[7.0]] * 5)), dict(time=D([0.0], units="seconds since 1950-01-01 00:00:00")), dict(time=D([0.0], units="iets"))): bad(L.read, file(END, **k), name)
     f = file(END); del f["gff"]; bad(L.read, f, name); assert L.read(file(END + L.STEP), name)[0] == END + L.STEP; bad(L.read, file(END + 2 * L.STEP), name); bad(L.read, file(END - L.STEP), name)
@@ -42,7 +47,7 @@ def proef():
         assert rows == [["Eindhoven, luchthaven", 51.45, 5.4, END, sp(END), dr(END), 20.0, 0]] and "10 van 10" in note, (shift, rows, note)
         inland, more, _ = L.history(NOW, {"Berkhout": {"mast": 0, "p": {1: (1, 1, None)}}, "Ell": {"mast": 0, "p": {END - 3 * L.STEP: (4, 4, 5)}}}, get); e = inland["Eindhoven, luchthaven"]["p"]
         assert set(inland) == {"Eindhoven, luchthaven", "Ell"} and len(e) == 2 + L.MORE and END - 3 * L.STEP not in e and all(v == (sp(t), dr(t), 20.0) for t, v in e.items()) and len(calls) == len(set(calls)) == 2 + L.MORE, (shift, len(e), len(calls))
-        assert more["Berkhout"][END] == (sp(END), 20.0) and L.compare({END: {249: (0, 0, 7, 1, 12, (10.0, 12.0))}}, {"Berkhout": {END: (7, 1, 12.0)}}) == {"n": 1, "gff": 0, "fx": 1}
+        assert more["Berkhout"][END] == (sp(END), 20.0) and L.compare({END: {249: (0, 0, 7, 1, 12, (10.0, 12.0), None)}}, {"Berkhout": {END: (7, 1, 12.0)}}) == {"n": 1, "gff": 0, "fx": 1}
         # Klopt de tijd in het bestand niet, of de wind niet, dan doet niets mee.
         for g in (source(shift, L.STEP), source(shift, -L.STEP), source(shift, v=14.0), source(shift, d=90.0)):
             bad(L.fetch, NOW, water, g, top); assert L.last is None and L.history(NOW, {"Ell": inland["Ell"]}, get)[0] == {"Ell": inland["Ell"]}

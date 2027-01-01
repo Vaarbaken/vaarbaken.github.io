@@ -27,7 +27,7 @@ def number(s):
     m = re.fullmatch(r"(?:0-20000-0-)?0?6(\d{3})", s.strip("\0 ")); return int(m[1]) if m else None
 
 def read(f, name):
-    """Geeft (tijd, {nummer: (lat, lon, snelheid, richting, vlaag, (gff, fx))}). De tijd is het einde van de tien minuten, zoals bij Rijkswaterstaat."""
+    """Geeft (tijd, {nummer: (lat, lon, snelheid, richting, vlaag, (gff, fx), temperatuur)}). De tijd is het einde van de tien minuten, zoals bij Rijkswaterstaat."""
     need = [x for x in ("station", "lat", "lon", "time", "ff", "dd", "gff") if x not in f]
     if need: raise ValueError(f"{', '.join(need)} ontbreekt; erin zit {', '.join(list(f)[:30])}")
     for x, u in [("ff", "m s-1"), ("gff", "m s-1")] + [("fx", "m s-1")] * ("fx" in f):
@@ -38,9 +38,11 @@ def read(f, name):
     # Volgens het KNMI staat in de naam het begin en in het bestand het einde; het echte bestand week daarvan af. De tijd in het bestand telt, en check() stelt vast of die klopt.
     if t - stamp(name) not in (0, STEP): raise ValueError(f"de tijd in {name} is {(t - stamp(name)) / MINUTE:.0f} minuten later dan de naam")
     ids = [number(text(x)) for x in f["station"][()]]; n = len(ids); q = [line(f[x], n) for x in ("lat", "lon", "ff", "dd", "gff")] + [line(f["fx"], n) if "fx" in f else [None] * n]; out = {}
-    for i, la, lo, v, d, *both in zip(ids, *q):
+    # De temperatuur is een extraatje: klopt daar iets niet aan, dan gaat de wind gewoon door.
+    unit = re.sub(r"[^a-z]", "", text(f["ta"].attrs.get("units", "")).lower()) if "ta" in f else ""; ta = line(f["ta"], n) if unit in ("degreescelsius", "degreecelsius", "celsius", "degc", "c") and f["ta"].size == n else [None] * n
+    for i, a, la, lo, v, d, *both in zip(ids, ta, *q):
         if i is None or None in (la, lo, v, d) or not (50.5 <= la <= 56 and 2 <= lo <= 7.5) or not 0 <= v <= 60 or not 0 <= d <= 360: continue
-        out[i] = (round(la, 4), round(lo, 4), round(v, 1), round(d) % 360, max((round(g, 1) for g in both if g is not None and v - .05 <= g <= 90), default=None), tuple(both))
+        out[i] = (round(la, 4), round(lo, 4), round(v, 1), round(d) % 360, max((round(g, 1) for g in both if g is not None and v - .05 <= g <= 90), default=None), tuple(both), round(a, 1) if a is not None and -35 <= a <= 45 else None)
     return t, out
 
 def stamp(name): return int(datetime.strptime(PAT.fullmatch(name)[1], "%Y%m%d%H%M").replace(tzinfo=timezone.utc).timestamp() * 1000)
@@ -90,6 +92,16 @@ def compare(got, water):
     """Ter controle: hoe vaak is de vlaag van Rijkswaterstaat gelijk aan gff, en hoe vaak aan fx?"""
     a = [(g, *s[i][5]) for t, s in got.items() for i, n in places().items() if n[0] == "=" and i in s for g in [water.get(n[1:], {}).get(t, (0, 0, None))[2]] if g is not None]
     return {"n": len(a), "gff": sum(x[1] is not None and abs(x[0] - x[1]) < .15 for x in a), "fx": sum(x[2] is not None and abs(x[0] - x[2]) < .15 for x in a)}
+
+def warm(got, water):
+    """Temperatuur op land, en op plekken van Rijkswaterstaat die daar ontbreken. water: wat Rijkswaterstaat zelf geeft; waar beide meten moet het op hetzelfde moment gelijk zijn, anders doet de temperatuur van het KNMI niet mee."""
+    p = places(); have = {r[0]: r for r in water}; pair = [(s[i][6], r[4]) for i, n in p.items() if n[0] == "=" and (r := have.get(n[1:])) and (s := got.get(r[3], {})).get(i) and s[i][6] is not None]; same = sum(abs(a - b) < .35 for a, b in pair)
+    if len(pair) < 3 or same < .8 * len(pair): return [], f"temperatuur KNMI: {same} van {len(pair)} gelijk, doet niet mee"
+    out = []
+    for i, n in p.items():
+        t = max((t for t, s in got.items() if i in s and s[i][6] is not None), default=None); n = n.lstrip("=")
+        if t and n[0] != "+" and n not in have: x = got[t][i]; out.append([n, x[0], x[1], t, x[6]])
+    return out, f"temperatuur KNMI: {same} van {len(pair)} gelijk"
 
 last = None  # (moment, metingen, verschil tussen naam en tijd) als de controle in deze ronde goed was.
 

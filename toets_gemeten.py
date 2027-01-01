@@ -50,6 +50,10 @@ def verloop():
     o2 = G.pack(c, NOW, 1); del o2["plekken"]["A"]["g"]; assert G.unpack(o2) == c
     # Vlagen van het KNMI alleen waar ze ontbreken en de wind gelijk is.
     w2 = {"A": {"mast": 0, "p": {1: (8, 1, None), 2: (8, 1, 10), 3: (8, 1, None)}}}; assert G.gusts(w2, {"A": {1: (8.1, 12), 2: (8, 13), 3: (9, 14), 4: (8, 15)}}) == {"A"} and [w2["A"]["p"][k][2] for k in (1, 2, 3)] == [12, 10, None]
+    # Temperatuur: het nieuwste; een meter boven op een platform, een onmogelijk getal en twee verschillende getallen tegelijk doen niet mee.
+    def air(*l): return lambda u, b, n: {"WaarnemingenLijst": [{"Locatie": {"Code": b["Locatie"]["Code"], "Lat": 53.43, "Lon": 5.76}, "AquoMetadata": {"ProcesType": "meting", "WaardeBepalingsMethode": {"Code": "x"}}, "MetingenLijst": [{"Tijdstip": datetime.fromtimestamp((NOW - m * 60000) / 1000, timezone.utc).isoformat(), "Meetwaarde": {"Waarde_Numeriek": x}, "WaarnemingMetadata": {"Kwaliteitswaardecode": "00", "Bemonsteringshoogte": h}} for m, x, h in l]}]}
+    hot = G.warm(air((30, 3.0, "0"), (20, 4.04, "0"), (10, 9.0, "2440"), (10, 99.0, "0")), NOW); assert len(hot) == len(G.WARM) and hot[0] == ["Ameland, Nes", 53.43, 5.76, NOW - 20 * 60000, 4.0], hot[0]
+    assert G.warm(air((20, 4.0, "0"), (20, 6.0, "0")), NOW) == [] == G.warm(air((100, 4.0, "0")), NOW) and set(G.WARM) <= set(G.places().values())
     # Wanneer alles opnieuw: eerste keer, na een storing van de server, en om de zes uur. Anders het antwoord van net.
     real, keep = G.ask, G.last; seen = []; empty = {"WaarnemingenLijst": []}; fail = [0]
     def ask(get, now, m): seen.append(m); return empty, empty, n, fail[0]
