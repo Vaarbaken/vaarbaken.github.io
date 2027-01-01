@@ -119,7 +119,7 @@ def rivers(old, now):
 KEEP = {k: v.split() for k, v in {
     "bridge": "Id Name City Geometry FairwaySectionId FairwayId CanOpen PhoneNumber OperatingTimesId Note IsRemoteControlled Condition MhwReferenceLevel",
     "lock": "Id Name City Geometry FairwaySectionId FairwayId PhoneNumber OperatingTimesId Note IsRemoteControlled Condition", "chamber": "Id ParentId Length GateWidth",
-    "opening": "ParentId Type HeightClosed ClearanceHeightClosed ClearanceHeightOpened Width", "operatingtimes": "Id Name Note SignInPeriod NormalSchedules HolidaySchedules ExceptionSchedules",
+    "opening": "Id ParentId Type HeightClosed ClearanceHeightClosed ClearanceHeightOpened Width", "operatingtimes": "Id Name Note SignInPeriod NormalSchedules HolidaySchedules ExceptionSchedules",
     "radiocallinpoint": "ParentId VhfChannels Note", "section": "Id StartJunctionId EndJunctionId FairwayId Geometry", "fairway": "Id Name",
     "touristharbour": "Id Name Geometry VinHarbourId LongStayPlaces ShortStayPlaces SuppliesFuel Condition", "vinharbour": "Id City Note"}.items()}
 
@@ -132,7 +132,7 @@ def fairways(old, now):
 
 def ways(old, now):
     g = get(FIS + "/geogeneration"); n = g["GeoGeneration"]
-    if old and old.get("generation") == n and all(k in old for k in KEEP) and any("Width" in o for o in old["opening"]): return old, f"generatie {n}, niets nieuws"
+    if old and old.get("generation") == n and all(k in old for k in KEEP) and any("Width" in o for o in old["opening"]) and any("Id" in o for o in old["opening"]): return old, f"generatie {n}, niets nieuws"
     out = {"generation": n, "published": g.get("PublicationDate") or ""}; page = lambda t, o: get(f"{FIS}/{n}/{t}?offset={o}&count=500")
     with cf.ThreadPoolExecutor(4) as p:
         for t, first in zip(KEEP, list(p.map(lambda t: page(t, 0), KEEP))):
@@ -142,11 +142,19 @@ def ways(old, now):
             out[t] = [{k: r[k] for k in KEEP[t] if k in r} for r in rows]
     return out, f"generatie {n}, {sum(len(out[t]) for t in KEEP)} onderdelen"
 
+AHEAD = 120  # dagen vooruit, zodat de app ook voor een latere vertrekdag weet wat er dicht is
+
 def notices(old, now):
-    r = get(f"{NTS}?validFrom={now}&validUntil={now + 14 * 86_400_000}&ntsTypes=FTM&limitationGroup=ALL")
+    r = get(f"{NTS}?validFrom={now}&validUntil={now + AHEAD * 86_400_000}&ntsTypes=FTM&limitationGroup=ALL")
     if not isinstance(r, list): raise Bad("geen lijst met berichten")
     if old and len(old) > 40 and len(r) < len(old) / 4: raise Bad(f"ineens veel minder berichten: {len(old)} naar {len(r)}")
-    return r, f"{len(r)} berichten"
+    import stremming
+    try: ways = json.loads(gzip.decompress(open(os.path.join(MAP, "vaarwegen.json.gz"), "rb").read()))
+    except Exception: ways = None
+    # De uren zijn een aanvulling: lukt dat niet, dan gaan de berichten zelf gewoon door.
+    try: note = stremming.add(r, old, ways, get)
+    except Exception as e: note = f"zonder uren, {type(e).__name__}: {e}"
+    return r, f"{len(r)} berichten, {note}"
 
 # ---- spoorbruggen
 def shift(counts):
@@ -267,9 +275,12 @@ def write(path, data):
     with open(path + ".nieuw", "wb") as f: f.write(data)
     os.replace(path + ".nieuw", path)
 
+MAP = os.path.join(HERE, "publiek")
+
 def main():
+    global MAP
     a = argparse.ArgumentParser(); a.add_argument("--map", default=os.path.join(HERE, "publiek")); a.add_argument("--alleen", default=""); a.add_argument("--nu", action="store_true"); o = a.parse_args()
-    os.makedirs(o.map, exist_ok=True); sp = os.path.join(o.map, "stand.json"); state = json.load(open(sp, encoding="utf8")) if os.path.exists(sp) else {}
+    os.makedirs(o.map, exist_ok=True); MAP = o.map; sp = os.path.join(o.map, "stand.json"); state = json.load(open(sp, encoding="utf8")) if os.path.exists(sp) else {}
     names = o.alleen.split(",") if o.alleen else list(PARTS); failed = False
     for n in names:
         now = int(time.time() * 1000); s = state.setdefault(n, {}); p = os.path.join(o.map, n + ".json.gz")

@@ -68,6 +68,8 @@ with tempfile.TemporaryDirectory() as d:
     wind.fetch = lambda now: ({"run": 1, "hours": 51}, "x"); assert run(d, "wind", haal.forecast, "--nu") and read(d, "wind") == k
     wind.fetch = f; os.environ.pop("KNMI_SLEUTEL", None); assert run(d, "wind", haal.forecast, "--nu") and read(d, "wind") == k and "geen sleutel" in stand(d)["wind"]["fout"]
 # Waarschuwingen: lukt het niet, dan blijft het vorige bestand staan met de oude controletijd, zodat de app ziet dat het niet meer vers is.
+import toets_stremming
+toets_stremming.proef()
 import toets_regen, regen
 toets_regen.proef()
 import toets_gemeten
