@@ -227,19 +227,24 @@ def warnings(old, now):
     if old and d["gemaakt"] < old["gemaakt"]: raise Bad("ouder dan wat we al hebben")
     return d, f"{name}, {sum(len(a['waarschuwingen']) for a in d['gebieden'])} waarschuwingen, {(now - d['gemaakt']) / 3_600_000:.1f} uur oud"
 
-# ---- gemeten wind van Rijkswaterstaat
+# ---- gemeten wind: op en langs het water van Rijkswaterstaat, in het binnenland van het KNMI
 def measured(old, now):
-    import gemeten
+    import gemeten, land
     l, n, bad = gemeten.fetch(get, now)
     if len(l) < n / 2: raise Bad(f"maar {len(l)} van {n} plekken met wind")
-    return {"opgehaald": now, "bron": "Rijkswaterstaat", "velden": gemeten.FIELDS, "plekken": l}, f"{len(l)} van {n} plekken, {bad} vragen mislukt"
+    d = {"opgehaald": now, "bron": "Rijkswaterstaat", "velden": gemeten.FIELDS, "plekken": l, "knmi": []}
+    # Lukt het KNMI niet, dan gaat het water gewoon door; waarom staat in het bestand.
+    try: rows, note = land.fetch(now, {k: v["p"] for k, v in gemeten.course(*gemeten.last[1][:3], now).items()}); d["plekken"] = sorted(l + rows, key=lambda r: r[0]); d["knmi"] = [r[0] for r in rows]
+    except Exception as e: note = f"land: {type(e).__name__}: {e}"[:200]; d["landfout"] = note; print("gemeten:", note)
+    return d, f"{len(l)} van {n} plekken, {bad} vragen mislukt; {note}"
 
 # ---- verloop van de gemeten wind, afgelopen 24 uur
 def course(old, now):
-    import gemeten
-    d, full = gemeten.history(get, old, now); n = len(gemeten.places())
-    if len(d["plekken"]) < n / 2: raise Bad(f"maar {len(d['plekken'])} van {n} plekken met wind")
-    return d, f"{len(d['plekken'])} van {n} plekken, {'alles opnieuw' if full else 'aangevuld'}"
+    import gemeten, land
+    d, full = gemeten.history(get, old, now); all = gemeten.unpack(d); water = {k: v for k, v in all.items() if k in set(gemeten.places().values())}; n = len(gemeten.places())
+    if len(water) < n / 2: raise Bad(f"maar {len(water)} van {n} plekken met wind")
+    inland, note = land.history(now, gemeten.unpack(old) if old else {})
+    return gemeten.pack({**inland, **water}, now, d["volledig"]), f"{len(water)} van {n} plekken, {'alles opnieuw' if full else 'aangevuld'}; {note}"
 
 # ---- regen voor de komende 2 uur, in tegels; het overzicht komt in regen.json.gz
 def rain(old, now):

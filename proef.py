@@ -72,6 +72,8 @@ import toets_regen, regen
 toets_regen.proef()
 import toets_gemeten
 toets_gemeten.proef()
+import toets_land
+toets_land.proef()
 import toets_waarschuwing, waarschuwing
 toets_waarschuwing.check()
 with tempfile.TemporaryDirectory() as d:
