@@ -1,5 +1,5 @@
 """Gemeten wind op de stations van het KNMI in het binnenland (10-minute-in-situ-meteorological-observations 1.0), CC BY 4.0. Bron vermelden: KNMI.
-Gebruikt worden ff (gemiddelde over 10 minuten, op 10 m), dd (richting) en gff (hoogste vlaag). Het KNMI beschrijft de grootheden wel, maar niet hoe het bestand is ingedeeld. Daarom:
+Gebruikt worden ff (gemiddelde over 10 minuten, op 10 m), dd (richting) en de hoogste van gff en fx (vlagen): gff vergeet alles van voor een plotselinge omslag in de wind, en een te lage vlaag is erger dan een te hoge. Het KNMI beschrijft de grootheden wel, maar niet hoe het bestand is ingedeeld. Daarom:
 de namen en maten worden uit het bestand gelezen, en de stations die ook bij Rijkswaterstaat staan moeten op hetzelfde moment hetzelfde aangeven. Klopt dat niet, dan doet niets uit het bestand mee."""
 import io, json, os, re, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -27,20 +27,20 @@ def number(s):
     m = re.fullmatch(r"(?:0-20000-0-)?0?6(\d{3})", s.strip("\0 ")); return int(m[1]) if m else None
 
 def read(f, name):
-    """Geeft (tijd, {nummer: (lat, lon, snelheid, richting, vlaag)}). De tijd is het einde van de tien minuten, zoals bij Rijkswaterstaat."""
+    """Geeft (tijd, {nummer: (lat, lon, snelheid, richting, vlaag, (gff, fx))}). De tijd is het einde van de tien minuten, zoals bij Rijkswaterstaat."""
     need = [x for x in ("station", "lat", "lon", "time", "ff", "dd", "gff") if x not in f]
     if need: raise ValueError(f"{', '.join(need)} ontbreekt; erin zit {', '.join(list(f)[:30])}")
-    for x, u in (("ff", "m s-1"), ("gff", "m s-1")):
+    for x, u in [("ff", "m s-1"), ("gff", "m s-1")] + [("fx", "m s-1")] * ("fx" in f):
         if re.sub(r"[^a-z0-9-]", "", text(f[x].attrs.get("units", "")).lower()) not in ("ms-1", "ms"): raise ValueError(f"{x} staat in {text(f[x].attrs.get('units', 'onbekend'))[:20]}, niet in {u}")
     m = re.fullmatch(r"\s*(seconds|minutes|hours|days) since (\d{4})-(\d\d)-(\d\d)(?:[ T](\d\d):(\d\d)(?::(\d\d)(?:\.\d+)?)?)?.*", text(f["time"].attrs["units"]))
     if not m or f["time"].size != 1: raise ValueError("tijd niet te lezen")
     t = int(datetime(*(int(x or 0) for x in m.groups()[1:]), tzinfo=timezone.utc).timestamp() * 1000 + float(list(f["time"][()].flat)[0]) * {"seconds": 1000, "minutes": MINUTE, "hours": 60 * MINUTE, "days": DAY}[m[1]])
     # Volgens het KNMI staat in de naam het begin en in het bestand het einde; het echte bestand week daarvan af. De tijd in het bestand telt, en check() stelt vast of die klopt.
     if t - stamp(name) not in (0, STEP): raise ValueError(f"de tijd in {name} is {(t - stamp(name)) / MINUTE:.0f} minuten later dan de naam")
-    ids = [number(text(x)) for x in f["station"][()]]; n = len(ids); q = [line(f[x], n) for x in ("lat", "lon", "ff", "dd", "gff")]; out = {}
-    for i, la, lo, v, d, g in zip(ids, *q):
+    ids = [number(text(x)) for x in f["station"][()]]; n = len(ids); q = [line(f[x], n) for x in ("lat", "lon", "ff", "dd", "gff")] + [line(f["fx"], n) if "fx" in f else [None] * n]; out = {}
+    for i, la, lo, v, d, *both in zip(ids, *q):
         if i is None or None in (la, lo, v, d) or not (50.5 <= la <= 56 and 2 <= lo <= 7.5) or not 0 <= v <= 60 or not 0 <= d <= 360: continue
-        out[i] = (round(la, 4), round(lo, 4), round(v, 1), round(d) % 360, None if g is None or not v - .05 <= g <= 90 else round(g, 1))
+        out[i] = (round(la, 4), round(lo, 4), round(v, 1), round(d) % 360, max((round(g, 1) for g in both if g is not None and v - .05 <= g <= 90), default=None), tuple(both))
     return t, out
 
 def stamp(name): return int(datetime.strptime(PAT.fullmatch(name)[1], "%Y%m%d%H%M").replace(tzinfo=timezone.utc).timestamp() * 1000)
@@ -80,7 +80,16 @@ def collect(want, key, get):
 
 def series(got):
     """Per plek op land het verloop, in dezelfde vorm als bij Rijkswaterstaat."""
-    return {n: {"mast": 0, "p": p} for i, n in places().items() if n[0] != "=" and (p := {t: (s[i][2], s[i][3]) for t, s in got.items() if i in s})}
+    return {n: {"mast": 0, "p": p} for i, n in places().items() if n[0] not in "=+" and (p := {t: s[i][2:5] for t, s in got.items() if i in s})}
+
+def spare(got):
+    """Vlagen op de plekken die ook bij Rijkswaterstaat staan: {naam: {tijd: (snelheid, vlaag)}}."""
+    return {n[1:]: {t: (s[i][2], s[i][4]) for t, s in got.items() if i in s} for i, n in places().items() if n[0] in "=+"}
+
+def compare(got, water):
+    """Ter controle: hoe vaak is de vlaag van Rijkswaterstaat gelijk aan gff, en hoe vaak aan fx?"""
+    a = [(g, *s[i][5]) for t, s in got.items() for i, n in places().items() if n[0] == "=" and i in s for g in [water.get(n[1:], {}).get(t, (0, 0, None))[2]] if g is not None]
+    return {"n": len(a), "gff": sum(x[1] is not None and abs(x[0] - x[1]) < .15 for x in a), "fx": sum(x[2] is not None and abs(x[0] - x[2]) < .15 for x in a)}
 
 last = None  # (moment, metingen, verschil tussen naam en tijd) als de controle in deze ronde goed was.
 
@@ -97,16 +106,16 @@ def fetch(now, water, get=download, top=newest):
     got, shift = collect([end - i * STEP for i in range(FRESH)], key, get); n, good = check(got, water, places()); rows = []
     for i, name in places().items():
         t = max((t for t, s in got.items() if i in s), default=None)
-        if name[0] != "=" and t: x = got[t][i]; rows.append([name, x[0], x[1], t, x[2], x[3], x[4], 0])
+        if name[0] not in "=+" and t: x = got[t][i]; rows.append([name, x[0], x[1], t, x[2], x[3], x[4], 0])
     last = (now, got, shift); return rows, f"{len(rows)} op land, {good} van {n} gelijk aan Rijkswaterstaat"
 
 def history(now, old, get=download):
     """Het verloop op land: wat er al was, het nieuwste, en elke ronde een paar bestanden van eerder tot het etmaal compleet is. Zonder geslaagde controle komt er niets bij."""
     names = set(places().values()); keep = {k: v for k, v in old.items() if k in names}
-    if not last or not 0 <= now - last[0] < 5 * MINUTE: return keep, "land niet aangevuld"
-    got = dict(last[1]); have = {t for v in keep.values() for t in v["p"]} | set(got); end = max(got)
+    if not last or not 0 <= now - last[0] < 5 * MINUTE: return keep, {}, "land niet aangevuld"
+    got = dict(last[1]); have = {t for v in keep.values() for t, x in v["p"].items() if x[2] is not None} | set(got); end = max(got)
     shift = last[2]; want = [t - shift for t in range(end - STEP, now - DAY, -STEP) if t not in have][:MORE]
     try: more, _ = collect(want, key_(), get)
     except (OSError, ValueError, KeyError): more = {}
     import gemeten
-    return gemeten.join(keep, series({**more, **got})), f"land {len(more) + len(got)} bestanden"
+    got = {**more, **got}; return gemeten.join(keep, series(got)), spare(got), f"land {len(got)} bestanden"

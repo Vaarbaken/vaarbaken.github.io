@@ -234,7 +234,12 @@ def measured(old, now):
     if len(l) < n / 2: raise Bad(f"maar {len(l)} van {n} plekken met wind")
     d = {"opgehaald": now, "bron": "Rijkswaterstaat", "velden": gemeten.FIELDS, "plekken": l, "knmi": []}
     # Lukt het KNMI niet, dan gaat het water gewoon door; waarom staat in het bestand.
-    try: rows, note = land.fetch(now, {k: v["p"] for k, v in gemeten.course(*gemeten.last[1][:3], now).items()}); d["plekken"] = sorted(l + rows, key=lambda r: r[0]); d["knmi"] = [r[0] for r in rows]
+    try:
+        water = {k: v["p"] for k, v in gemeten.course(*gemeten.last[1][:3], now).items()}; rows, note = land.fetch(now, water); got = land.last[1]; more = land.spare(got); d["vlagenproef"] = land.compare(got, water); d["knmivlaag"] = []
+        for r in l:
+            v, g = more.get(r[0], {}).get(r[3], (None, None))
+            if r[6] is None and g is not None and abs(v - r[4]) < .15: r[6] = max(g, r[4]); d["knmivlaag"].append(r[0])
+        d["plekken"] = sorted(l + rows, key=lambda r: r[0]); d["knmi"] = [r[0] for r in rows]
     except Exception as e: note = f"land: {type(e).__name__}: {e}"[:200]; d["landfout"] = note; print("gemeten:", note)
     return d, f"{len(l)} van {n} plekken, {bad} vragen mislukt; {note}"
 
@@ -243,7 +248,9 @@ def course(old, now):
     import gemeten, land
     d, full = gemeten.history(get, old, now); all = gemeten.unpack(d); water = {k: v for k, v in all.items() if k in set(gemeten.places().values())}; n = len(gemeten.places())
     if len(water) < n / 2: raise Bad(f"maar {len(water)} van {n} plekken met wind")
-    inland, note = land.history(now, gemeten.unpack(old) if old else {})
+    before = gemeten.unpack(old) if old else {}; inland, more, note = land.history(now, before)
+    # Ook de aangevulde vlagen van eerder: die geeft Rijkswaterstaat niet, dus die zijn weg als alles opnieuw is opgehaald.
+    gemeten.gusts(water, more); gemeten.gusts(water, {k: {t: (x[0], x[2]) for t, x in o["p"].items()} for k, o in before.items()})
     return gemeten.pack({**inland, **water}, now, d["volledig"]), f"{len(water)} van {n} plekken, {'alles opnieuw' if full else 'aangevuld'}; {note}"
 
 # ---- regen voor de komende 2 uur, in tegels; het overzicht komt in regen.json.gz

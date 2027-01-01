@@ -81,7 +81,7 @@ def fetch(get, now):
 STEP = 10 * MINUTE; DAY = 1440 * MINUTE; RECENT = 90; FULL = 6 * 60 * MINUTE
 
 def course(speed, turn, names, now):
-    """Per plek {"mast", "p": {tijd: (snelheid, richting)}}, met dezelfde regels als de meting van nu. Een reeks gebruikt altijd een en dezelfde bepalingsmethode."""
+    """Per plek {"mast", "p": {tijd: (snelheid, richting, vlaag of None)}}, met dezelfde regels als de meting van nu. Een reeks gebruikt altijd een en dezelfde bepalingsmethode."""
     v, d = {}, {}
     for l, c, h, t, x in rows(speed):
         if l["Code"] not in names or t % STEP or not now - DAY <= t <= now + 10 * MINUTE or not 0 <= x <= 60: continue
@@ -91,15 +91,16 @@ def course(speed, turn, names, now):
         if c == DIR and 0 <= x <= 360: d.setdefault(l["Code"], {})[t] = round(x) % 360
     out = {}
     for c, q in v.items():
-        kind = next((k for k in (MEAN10, MEAN) if q.get(k)), None); p = {t: (round(x, 1), d[c][t]) for t, x in q[kind].items() if t in d.get(c, {})} if kind else {}
+        kind = next((k for k in (MEAN10, MEAN) if q.get(k)), None); g = [q.get(k, {}) for k in ((GUST10, GUST) if kind == MEAN10 else (GUST, GUST10))]
+        p = {t: (round(x, 1), d[c][t], next((round(y[t], 1) for y in g if t in y and y[t] >= x), None)) for t, x in q[kind].items() if t in d.get(c, {})} if kind else {}
         if p: out[names[c]] = {"mast": int(kind == MEAN), "p": p}
     return out
 
 def pack(l, now, full):
     start = now // STEP * STEP - DAY; n = DAY // STEP + 2; grid = [start + i * STEP for i in range(n)]
-    return {"opgehaald": now, "volledig": full, "bron": "Rijkswaterstaat", "start": start, "stap": STEP, "plekken": {k: {"mast": o["mast"], "v": [round(o["p"][t][0] * 10) if t in o["p"] else None for t in grid], "r": [o["p"][t][1] if t in o["p"] else None for t in grid]} for k, o in sorted(l.items()) if any(t in o["p"] for t in grid)}}
+    return {"opgehaald": now, "volledig": full, "bron": "Rijkswaterstaat", "start": start, "stap": STEP, "plekken": {k: {"mast": o["mast"], "v": [round(o["p"][t][0] * 10) if t in o["p"] else None for t in grid], "r": [o["p"][t][1] if t in o["p"] else None for t in grid], "g": [round(o["p"][t][2] * 10) if t in o["p"] and o["p"][t][2] is not None else None for t in grid]} for k, o in sorted(l.items()) if any(t in o["p"] for t in grid)}}
 
-def unpack(d): return {k: {"mast": o["mast"], "p": {d["start"] + i * d["stap"]: (v / 10, r) for i, (v, r) in enumerate(zip(o["v"], o["r"])) if v is not None}} for k, o in d["plekken"].items()}
+def unpack(d): return {k: {"mast": o["mast"], "p": {d["start"] + i * d["stap"]: (v / 10, r, None if g is None else g / 10) for i, (v, r, g) in enumerate(zip(o["v"], o["r"], o.get("g") or [None] * len(o["v"]))) if v is not None}} for k, o in d["plekken"].items()}
 
 def history(get, old, now):
     """Meestal alleen het laatste anderhalve uur erbij; een paar keer per dag alles opnieuw, zodat metingen die later binnenkwamen er ook in komen."""
@@ -111,5 +112,22 @@ def history(get, old, now):
     return pack(join(unpack(old), course(*a[:3], now)), now, old["volledig"]), False
 
 def join(a, b):
-    """Nieuw gaat voor. Meet een plek nu op een andere hoogte, dan horen de oude getallen er niet bij."""
-    return {k: b[k] if k in b and k in a and a[k]["mast"] != b[k]["mast"] else {"mast": (b.get(k) or a[k])["mast"], "p": {**a.get(k, {"p": {}})["p"], **b.get(k, {"p": {}})["p"]}} for k in {**a, **b}}
+    """Nieuw gaat voor. Meet een plek nu op een andere hoogte, dan horen de oude getallen er niet bij. Een vlaag die er al was blijft staan als de meting verder hetzelfde is."""
+    out = {}
+    for k in {**a, **b}:
+        x, y = a.get(k), b.get(k)
+        if not x or not y: out[k] = x or y; continue
+        if x["mast"] != y["mast"]: out[k] = y; continue
+        p = dict(x["p"])
+        for t, n in y["p"].items(): o = p.get(t); p[t] = (*n[:2], o[2]) if n[2] is None and o and o[0] == n[0] else n
+        out[k] = {"mast": y["mast"], "p": p}
+    return out
+
+def gusts(water, other):
+    """Rijkswaterstaat geeft niet overal vlagen; het KNMI meet op een deel van die plekken met dezelfde meter. other: {naam: {tijd: (snelheid, vlaag)}}. Alleen als de snelheid ook gelijk is. Geeft de namen waar dat gebeurde."""
+    seen = set()
+    for k, o in water.items():
+        for t, (v, g) in other.get(k, {}).items():
+            n = o["p"].get(t)
+            if n and n[2] is None and g is not None and abs(n[0] - v) < .15: o["p"][t] = (*n[:2], max(g, n[0])); seen.add(k)
+    return seen

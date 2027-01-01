@@ -38,13 +38,18 @@ def verloop():
     C = lambda s, d: G.course({"WaarnemingenLijst": s}, {"WaarnemingenLijst": d}, n, NOW); off = NOW - now
     at = lambda a: now - a * M; W = lambda c, code, v, **k: w(c, code, [(a + off / M, x) for a, x in v], **k)
     # Een gat blijft een gat, zonder richting geen getal, en een reeks mengt geen hoogtes.
-    c = C([W("a", G.MEAN10, [(20, 8), (30, 7), (50, 6)]), W("a", G.MEAN, [(40, 12)])], [W("a", G.DIR, [(20, 360), (30, 90), (40, 90)])]); assert c == {"A": {"mast": 0, "p": {at(20): (8, 0), at(30): (7, 90)}}}, c
+    c = C([W("a", G.MEAN10, [(20, 8), (30, 7), (50, 6)]), W("a", G.MEAN, [(40, 12)])], [W("a", G.DIR, [(20, 360), (30, 90), (40, 90)])]); assert c == {"A": {"mast": 0, "p": {at(20): (8, 0, None), at(30): (7, 90, None)}}}, c
     d = G.pack(c, NOW, 1); i = lambda a: (at(a) - d["start"]) // G.STEP; o = d["plekken"]["A"]; assert (o["v"][i(20)], o["r"][i(20)], o["v"][i(40)], o["r"][i(40)]) == (80, 0, None, None) and len(o["v"]) == 146 and G.unpack(d) == c
     # Ouder dan een etmaal, afgekeurd of niet op een heel tienminutenmoment: weg.
     assert C([W("a", G.MEAN10, [(1450, 8), (25, 8)]), W("b", G.MEAN10, [(20, 8)], k="99")], [W(x, G.DIR, [(1450, 1), (25, 1), (20, 1)]) for x in "ab"]) == {}
     # Aanvullen: nieuw gaat voor, oud blijft; andere hoogte: alleen het nieuwe.
-    a, b = {"A": {"mast": 0, "p": {1: (1, 1), 2: (2, 2)}}, "B": {"mast": 0, "p": {1: (5, 5)}}}, {"A": {"mast": 0, "p": {2: (3, 3)}}, "B": {"mast": 1, "p": {2: (9, 9)}}}
-    assert G.join(a, b) == {"A": {"mast": 0, "p": {1: (1, 1), 2: (3, 3)}}, "B": {"mast": 1, "p": {2: (9, 9)}}} and G.join(a, {}) == a
+    a, b = {"A": {"mast": 0, "p": {1: (1, 1, 4), 2: (2, 2, 5), 3: (3, 3, 6)}}, "B": {"mast": 0, "p": {1: (5, 5, None)}}}, {"A": {"mast": 0, "p": {2: (3, 3, None), 3: (3, 4, None)}}, "B": {"mast": 1, "p": {2: (9, 9, None)}}}
+    assert G.join(a, b) == {"A": {"mast": 0, "p": {1: (1, 1, 4), 2: (3, 3, None), 3: (3, 4, 6)}}, "B": {"mast": 1, "p": {2: (9, 9, None)}}} and G.join(a, {}) == a
+    # Vlagen: van hetzelfde moment, nooit lager dan de wind. Een bestand van voor de vlagen blijft leesbaar.
+    c2 = C([W("a", G.MEAN10, [(20, 8), (30, 7), (40, 9)]), W("a", G.GUST10, [(20, 11), (40, 8)]), W("a", G.GUST, [(30, 12)])], [W("a", G.DIR, [(20, 1), (30, 1), (40, 1)])]); assert [c2["A"]["p"][at(k)][2] for k in (20, 30, 40)] == [11, 12, None] and G.unpack(G.pack(c2, NOW, 1)) == c2
+    o2 = G.pack(c, NOW, 1); del o2["plekken"]["A"]["g"]; assert G.unpack(o2) == c
+    # Vlagen van het KNMI alleen waar ze ontbreken en de wind gelijk is.
+    w2 = {"A": {"mast": 0, "p": {1: (8, 1, None), 2: (8, 1, 10), 3: (8, 1, None)}}}; assert G.gusts(w2, {"A": {1: (8.1, 12), 2: (8, 13), 3: (9, 14), 4: (8, 15)}}) == {"A"} and [w2["A"]["p"][k][2] for k in (1, 2, 3)] == [12, 10, None]
     # Wanneer alles opnieuw: eerste keer, na een storing van de server, en om de zes uur. Anders het antwoord van net.
     real, keep = G.ask, G.last; seen = []; empty = {"WaarnemingenLijst": []}; fail = [0]
     def ask(get, now, m): seen.append(m); return empty, empty, n, fail[0]

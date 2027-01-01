@@ -1,4 +1,4 @@
-# Nummer bij het KNMI | naam in de app. Alleen stations waar Rijkswaterstaat zelf geen wind meet. Een = ervoor: staat ook bij Rijkswaterstaat, onder die naam, en dient alleen ter controle.
+# Nummer bij het KNMI | naam in de app. Alleen stations waar Rijkswaterstaat zelf geen wind meet. Een = ervoor: staat ook bij Rijkswaterstaat, onder die naam, en dient ter controle en voor de vlagen. Een + ervoor: alleen voor de vlagen, en alleen als de windsnelheid gelijk is.
 260|De Bilt
 269|Lelystad, luchthaven
 270|Leeuwarden, vliegbasis
@@ -32,3 +32,12 @@
 286|=Nieuw Beerta
 310|=Vlissingen
 344|=Rotterdam, luchthaven
+203|+Platform P11
+204|+Platform K14
+207|+Platform L9
+208|+Ameland, Westgat
+211|+Platform J6
+239|+Platform F3
+258|+Houtribdijk
+323|+Wilhelminadorp
+343|+Botlek, Geulhaven
