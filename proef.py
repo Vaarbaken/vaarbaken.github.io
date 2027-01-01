@@ -68,10 +68,22 @@ with tempfile.TemporaryDirectory() as d:
     wind.fetch = lambda now: ({"run": 1, "hours": 51}, "x"); assert run(d, "wind", haal.forecast, "--nu") and read(d, "wind") == k
     wind.fetch = f; os.environ.pop("KNMI_SLEUTEL", None); assert run(d, "wind", haal.forecast, "--nu") and read(d, "wind") == k and "geen sleutel" in stand(d)["wind"]["fout"]
 # Waarschuwingen: lukt het niet, dan blijft het vorige bestand staan met de oude controletijd, zodat de app ziet dat het niet meer vers is.
+import toets_stremming
+toets_stremming.proef()
+import toets_regen, regen
+toets_regen.proef()
+import toets_gemeten
+toets_gemeten.proef()
+import toets_land
+toets_land.proef()
 import toets_waarschuwing, waarschuwing
 toets_waarschuwing.check()
 with tempfile.TemporaryDirectory() as d:
     f = waarschuwing.fetch; waarschuwing.fetch = lambda now: ({"gecontroleerd": now, "gemaakt": 100, "gebieden": []}, "x"); assert not run(d, "waarschuwing", haal.warnings); k = read(d, "waarschuwing")
     waarschuwing.fetch = lambda now: ({"gecontroleerd": now, "gemaakt": 99, "gebieden": []}, "x"); assert run(d, "waarschuwing", haal.warnings, "--nu") and read(d, "waarschuwing") == k
     waarschuwing.fetch = f; assert run(d, "waarschuwing", haal.warnings, "--nu") and read(d, "waarschuwing") == k and "geen sleutel" in stand(d)["waarschuwing"]["fout"]
+with tempfile.TemporaryDirectory() as d:
+    f = regen.fetch; regen.fetch = lambda now: ({"start": 100}, {"regen-0-0": {"start": 100}}, "x"); assert not run(d, "regen", haal.rain) and read(d, "regen") == {"start": 100} and read(d, "regen-0-0") == {"start": 100}
+    regen.fetch = lambda now: ({"start": 99}, {"regen-0-0": {"start": 99}}, "x"); assert run(d, "regen", haal.rain, "--nu") and read(d, "regen-0-0") == {"start": 100}
+    regen.fetch = f
 print("proeven goed")

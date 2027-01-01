@@ -1,0 +1,43 @@
+# Nummer bij het KNMI | naam in de app. Alleen stations waar Rijkswaterstaat zelf geen wind meet. Een = ervoor: staat ook bij Rijkswaterstaat, onder die naam, en dient ter controle en voor de vlagen. Een + ervoor: alleen voor de vlagen, en alleen als de windsnelheid gelijk is.
+260|De Bilt
+269|Lelystad, luchthaven
+270|Leeuwarden, vliegbasis
+275|Arnhem, Deelen
+278|Heino
+279|Hoogeveen
+280|Groningen, luchthaven
+283|Groenlo, Hupsel
+290|Twente, luchthaven
+215|Voorschoten
+240|Schiphol
+319|Westdorpe
+340|Woensdrecht, vliegbasis
+348|Lopik, Cabauw
+350|Gilze-Rijen, vliegbasis
+356|Herwijnen
+370|Eindhoven, luchthaven
+375|Volkel, vliegbasis
+377|Ell
+380|Maastricht, luchthaven
+392|Horst
+225|=IJmuiden, buitenhaven
+229|=Texel, Hors
+235|=Den Helder, De Kooy
+248|=Wijdenes
+249|=Berkhout
+251|=Terschelling, Hoorn
+267|=Stavoren
+273|=Marknesse
+277|=Lauwersoog
+286|=Nieuw Beerta
+310|=Vlissingen
+344|=Rotterdam, luchthaven
+203|+Platform P11
+204|+Platform K14
+207|+Platform L9
+208|+Ameland, Westgat
+211|+Platform J6
+239|+Platform F3
+258|+Houtribdijk
+323|+Wilhelminadorp
+343|+Botlek, Geulhaven

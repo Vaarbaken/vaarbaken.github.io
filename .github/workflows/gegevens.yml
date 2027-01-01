@@ -19,6 +19,9 @@ jobs:
       # De vorige goede bestanden: mislukt er een bron, dan blijven die staan.
       - uses: actions/cache/restore@v4
         with: { path: publiek, key: "publiek-${{ github.run_id }}", restore-keys: publiek- }
+      # Alleen de regen heeft dit nodig. Lukt het niet, dan gaat al het andere gewoon door.
+      - continue-on-error: true
+        run: "pip install --only-binary=:all: numpy==2.6.0 h5py==3.16.0"
       - run: python proef.py
       - id: haal
         continue-on-error: true

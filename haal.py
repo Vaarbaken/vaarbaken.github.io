@@ -14,7 +14,7 @@ RWS = ("https://service.pdok.nl/rws/vaarwegmarkeringen-nederland/wfs/v1_0?servic
 FRL = ("https://geoportaal.fryslan.nl/arcgis/rest/services/ProvinciaalGeoRegister/PGR2/MapServer/7/query?f=json&outSR=4326&resultRecordCount=1000"
        "&outFields=SUBTHEMA,TYPE_OMSCHRIJVING,NAAM,TOPTEKEN,LICHT&orderByFields=OBJECTID&where=1%3D1&resultOffset=")
 # Hoe oud een onderdeel mag worden voordat het opnieuw wordt opgehaald, in minuten.
-AGE = {"getij": 9, "rivier": 29, "stremmingen": 29, "vaarwegen": 12 * 60, "spoorbruggen": 24 * 60, "tonnen": 24 * 60, "aanleg": 24 * 60, "wind": 119, "waarschuwing": 9}
+AGE = {"getij": 9, "rivier": 29, "stremmingen": 29, "vaarwegen": 12 * 60, "spoorbruggen": 24 * 60, "tonnen": 24 * 60, "aanleg": 24 * 60, "wind": 119, "waarschuwing": 9, "gemeten": 9, "windverloop": 9, "regen": 9}
 # Lukt het niet, dan pas na zoveel minuten opnieuw vragen: deze bron is een gewone website, geen dienst voor programma's.
 WAIT = {"aanleg": 6 * 60, "wind": 29}
 FORECAST = 3 * 60; STEP = 600_000
@@ -119,7 +119,7 @@ def rivers(old, now):
 KEEP = {k: v.split() for k, v in {
     "bridge": "Id Name City Geometry FairwaySectionId FairwayId CanOpen PhoneNumber OperatingTimesId Note IsRemoteControlled Condition MhwReferenceLevel",
     "lock": "Id Name City Geometry FairwaySectionId FairwayId PhoneNumber OperatingTimesId Note IsRemoteControlled Condition", "chamber": "Id ParentId Length GateWidth",
-    "opening": "ParentId Type HeightClosed ClearanceHeightClosed ClearanceHeightOpened Width", "operatingtimes": "Id Name Note SignInPeriod NormalSchedules HolidaySchedules ExceptionSchedules",
+    "opening": "Id ParentId Type HeightClosed ClearanceHeightClosed ClearanceHeightOpened Width", "operatingtimes": "Id Name Note SignInPeriod NormalSchedules HolidaySchedules ExceptionSchedules",
     "radiocallinpoint": "ParentId VhfChannels Note", "section": "Id StartJunctionId EndJunctionId FairwayId Geometry", "fairway": "Id Name",
     "touristharbour": "Id Name Geometry VinHarbourId LongStayPlaces ShortStayPlaces SuppliesFuel Condition", "vinharbour": "Id City Note"}.items()}
 
@@ -132,7 +132,7 @@ def fairways(old, now):
 
 def ways(old, now):
     g = get(FIS + "/geogeneration"); n = g["GeoGeneration"]
-    if old and old.get("generation") == n and all(k in old for k in KEEP) and any("Width" in o for o in old["opening"]): return old, f"generatie {n}, niets nieuws"
+    if old and old.get("generation") == n and all(k in old for k in KEEP) and any("Width" in o for o in old["opening"]) and any("Id" in o for o in old["opening"]): return old, f"generatie {n}, niets nieuws"
     out = {"generation": n, "published": g.get("PublicationDate") or ""}; page = lambda t, o: get(f"{FIS}/{n}/{t}?offset={o}&count=500")
     with cf.ThreadPoolExecutor(4) as p:
         for t, first in zip(KEEP, list(p.map(lambda t: page(t, 0), KEEP))):
@@ -142,11 +142,19 @@ def ways(old, now):
             out[t] = [{k: r[k] for k in KEEP[t] if k in r} for r in rows]
     return out, f"generatie {n}, {sum(len(out[t]) for t in KEEP)} onderdelen"
 
+AHEAD = 120  # dagen vooruit, zodat de app ook voor een latere vertrekdag weet wat er dicht is
+
 def notices(old, now):
-    r = get(f"{NTS}?validFrom={now}&validUntil={now + 14 * 86_400_000}&ntsTypes=FTM&limitationGroup=ALL")
+    r = get(f"{NTS}?validFrom={now}&validUntil={now + AHEAD * 86_400_000}&ntsTypes=FTM&limitationGroup=ALL")
     if not isinstance(r, list): raise Bad("geen lijst met berichten")
     if old and len(old) > 40 and len(r) < len(old) / 4: raise Bad(f"ineens veel minder berichten: {len(old)} naar {len(r)}")
-    return r, f"{len(r)} berichten"
+    import stremming
+    try: ways = json.loads(gzip.decompress(open(os.path.join(MAP, "vaarwegen.json.gz"), "rb").read()))
+    except Exception: ways = None
+    # De uren zijn een aanvulling: lukt dat niet, dan gaan de berichten zelf gewoon door.
+    try: note = stremming.add(r, old, ways, get)
+    except Exception as e: note = f"zonder uren, {type(e).__name__}: {e}"
+    return r, f"{len(r)} berichten, {note}"
 
 # ---- spoorbruggen
 def shift(counts):
@@ -227,15 +235,52 @@ def warnings(old, now):
     if old and d["gemaakt"] < old["gemaakt"]: raise Bad("ouder dan wat we al hebben")
     return d, f"{name}, {sum(len(a['waarschuwingen']) for a in d['gebieden'])} waarschuwingen, {(now - d['gemaakt']) / 3_600_000:.1f} uur oud"
 
-PARTS = {"getij": tide, "rivier": rivers, "vaarwegen": fairways, "stremmingen": notices, "spoorbruggen": rail, "tonnen": buoys, "aanleg": moorings, "wind": forecast, "waarschuwing": warnings}
+# ---- gemeten wind: op en langs het water van Rijkswaterstaat, in het binnenland van het KNMI
+def measured(old, now):
+    import gemeten, land
+    l, n, bad = gemeten.fetch(get, now)
+    if len(l) < n / 2: raise Bad(f"maar {len(l)} van {n} plekken met wind")
+    d = {"opgehaald": now, "bron": "Rijkswaterstaat", "velden": gemeten.FIELDS, "plekken": l, "knmi": [], "temperatuur": gemeten.warm(get, now)}
+    # Lukt het KNMI niet, dan gaat het water gewoon door; waarom staat in het bestand.
+    try:
+        water = {k: v["p"] for k, v in gemeten.course(*gemeten.last[1][:3], now).items()}; rows, note = land.fetch(now, water); got = land.last[1]; more = land.spare(got); d["vlagenproef"] = land.compare(got, water); d["knmivlaag"] = []
+        for r in l:
+            v, g = more.get(r[0], {}).get(r[3], (None, None))
+            if r[6] is None and g is not None and abs(v - r[4]) < .15: r[6] = max(g, r[4]); d["knmivlaag"].append(r[0])
+        d["plekken"] = sorted(l + rows, key=lambda r: r[0]); d["knmi"] = [r[0] for r in rows]
+        more, said = land.warm(got, d["temperatuur"]); d["temperatuur"] = sorted(d["temperatuur"] + more, key=lambda r: r[0]); d["temperatuurknmi"] = [r[0] for r in more]; note += "; " + said
+    except Exception as e: note = f"land: {type(e).__name__}: {e}"[:200]; d["landfout"] = note; print("gemeten:", note)
+    return d, f"{len(l)} van {n} plekken, {bad} vragen mislukt; {note}"
+
+# ---- verloop van de gemeten wind, afgelopen 24 uur
+def course(old, now):
+    import gemeten, land
+    d, full = gemeten.history(get, old, now); all = gemeten.unpack(d); water = {k: v for k, v in all.items() if k in set(gemeten.places().values())}; n = len(gemeten.places())
+    if len(water) < n / 2: raise Bad(f"maar {len(water)} van {n} plekken met wind")
+    before = gemeten.unpack(old) if old else {}; inland, more, note = land.history(now, before)
+    # Ook de aangevulde vlagen van eerder: die geeft Rijkswaterstaat niet, dus die zijn weg als alles opnieuw is opgehaald.
+    gemeten.gusts(water, more); gemeten.gusts(water, {k: {t: (x[0], x[2]) for t, x in o["p"].items()} for k, o in before.items()})
+    return gemeten.pack({**inland, **water}, now, d["volledig"]), f"{len(water)} van {n} plekken, {'alles opnieuw' if full else 'aangevuld'}; {note}"
+
+# ---- regen voor de komende 2 uur, in tegels; het overzicht komt in regen.json.gz
+def rain(old, now):
+    import regen
+    d, tiles, name = regen.fetch(now)
+    if old and d["start"] < old["start"]: raise Bad("ouder dan wat we al hebben")
+    return (d, tiles), f"{name}, {(now - d['start']) / 60_000:.0f} minuten oud"
+
+PARTS = {"getij": tide, "rivier": rivers, "vaarwegen": fairways, "stremmingen": notices, "spoorbruggen": rail, "tonnen": buoys, "aanleg": moorings, "wind": forecast, "waarschuwing": warnings, "gemeten": measured, "windverloop": course, "regen": rain}
 
 def write(path, data):
     with open(path + ".nieuw", "wb") as f: f.write(data)
     os.replace(path + ".nieuw", path)
 
+MAP = os.path.join(HERE, "publiek")
+
 def main():
+    global MAP
     a = argparse.ArgumentParser(); a.add_argument("--map", default=os.path.join(HERE, "publiek")); a.add_argument("--alleen", default=""); a.add_argument("--nu", action="store_true"); o = a.parse_args()
-    os.makedirs(o.map, exist_ok=True); sp = os.path.join(o.map, "stand.json"); state = json.load(open(sp, encoding="utf8")) if os.path.exists(sp) else {}
+    os.makedirs(o.map, exist_ok=True); MAP = o.map; sp = os.path.join(o.map, "stand.json"); state = json.load(open(sp, encoding="utf8")) if os.path.exists(sp) else {}
     names = o.alleen.split(",") if o.alleen else list(PARTS); failed = False
     for n in names:
         now = int(time.time() * 1000); s = state.setdefault(n, {}); p = os.path.join(o.map, n + ".json.gz")
@@ -245,7 +290,12 @@ def main():
         except Exception: old = None
         t = time.time(); s["geprobeerd"] = now
         try:
-            d, note = PARTS[n](old, now); raw = json.dumps(d, ensure_ascii=False, separators=(",", ":")).encode(); h = hashlib.sha256(raw).hexdigest()[:16]
+            d, note = PARTS[n](old, now)
+            # Losse stukken eerst: het overzicht wijst nooit naar iets wat er nog niet is.
+            if isinstance(d, tuple):
+                d, more = d
+                for k, v in more.items(): write(os.path.join(o.map, k + ".json.gz"), gzip.compress(json.dumps(v, separators=(",", ":")).encode(), 9, mtime=0))
+            raw = json.dumps(d, ensure_ascii=False, separators=(",", ":")).encode(); h = hashlib.sha256(raw).hexdigest()[:16]
             if h != s.get("kenmerk") or not os.path.exists(p): z = gzip.compress(raw, 9, mtime=0); write(p, z); s.update(kenmerk=h, veranderd=now, bytes=len(z))
             s.update(gelukt=now, fout=None); print(f"{n}: {note}, {s['bytes'] // 1024} KB, {time.time() - t:.0f} s")
         except Exception as e: failed = True; s["fout"] = f"{type(e).__name__}: {e}"[:200]; print(f"{n}: MISLUKT {s['fout']}")

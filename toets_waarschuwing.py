@@ -12,6 +12,7 @@ def check():
     l = w.make(doc([warn(1), warn(3), warn(2, status="cancelled")]), NOW)["gebieden"][1]["waarschuwingen"]
     assert [x["code"] for x in l] == [3, 1] and l[0] == {"code": 3, "vanaf": NOW + 100 * 60_000, "tekst": "Zuidwest 6", "uitgegeven": NOW - 250 * 60_000}, l
     own = w.make(doc([warn(area=box(4.3, 52)), warn(area=box(4.3, 53))]), NOW)["gebieden"][1]["waarschuwingen"]; assert ["vlak" in x for x in own] == [False, True]
+    turned = box(4.3, 52); turned["coordinates"][0] = [[x + .0001, y] for x, y in turned["coordinates"][0][1:4] + turned["coordinates"][0][:2]]; assert "vlak" not in w.make(doc([warn(area=turned)]), NOW)["gebieden"][1]["waarschuwingen"][0]
     multi = doc(); g = multi["areas"][0]["geometry"]; multi["areas"][0]["geometry"] = {"type": "MultiPolygon", "coordinates": [g["coordinates"], box(6, 53)["coordinates"]]}; assert len(w.make(multi, NOW)["gebieden"][0]["vlak"]) == 2
     def bad(d, why, now=NOW):
         try: w.make(d, now)

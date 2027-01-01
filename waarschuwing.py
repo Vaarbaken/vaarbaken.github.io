@@ -33,6 +33,12 @@ def rings(g):
     if not out: raise ValueError("gebied zonder vlak")
     return out
 
+def same(a, b):
+    """Hetzelfde vlak, los van volgorde en afronding: elke hoek ligt binnen 0,0003 graad van een hoek van het andere."""
+    pa, pb = ([(r[i], r[i + 1]) for p in v for r in p for i in range(0, len(r), 2)] for v in (a, b))
+    near = lambda l, m: all(any(abs(x - u) <= 3 and abs(y - v) <= 3 for u, v in m) for x, y in l)
+    return len(a) == len(b) and near(pa, pb) and near(pb, pa)
+
 def make(o, now):
     if o["domain"] != "maritime" or o["spatial_mode"] != "fixed-areas": raise ValueError("ander soort bestand")
     made = when(o["metadata"]["generated"])
@@ -47,7 +53,7 @@ def make(o, now):
             n += 1; x = {"code": w["level"], "vanaf": when(w["onset"]), "tekst": (w.get("description_nl") or "").strip()}
             if w.get("version_dt"): x["uitgegeven"] = when(w["version_dt"])
             # Een waarschuwing kan voor een ander vlak gelden dan het hele gebied.
-            if w.get("area") and (s := rings(w["area"])) != shape: x["vlak"] = s
+            if w.get("area") and not same(s := rings(w["area"]), shape): x["vlak"] = s
             l.append(x)
         out.append({"id": a["id"], "naam": a["name_nl"].strip(), "soort": a["area_category"] or "", "vlak": shape, "waarschuwingen": sorted(l, key=lambda x: (-x["code"], x["vanaf"]))})
     if n != o["num_warnings"]: raise ValueError(f"{n} waarschuwingen, maar het KNMI telt er {o['num_warnings']}")
