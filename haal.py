@@ -14,7 +14,7 @@ RWS = ("https://service.pdok.nl/rws/vaarwegmarkeringen-nederland/wfs/v1_0?servic
 FRL = ("https://geoportaal.fryslan.nl/arcgis/rest/services/ProvinciaalGeoRegister/PGR2/MapServer/7/query?f=json&outSR=4326&resultRecordCount=1000"
        "&outFields=SUBTHEMA,TYPE_OMSCHRIJVING,NAAM,TOPTEKEN,LICHT&orderByFields=OBJECTID&where=1%3D1&resultOffset=")
 # Hoe oud een onderdeel mag worden voordat het opnieuw wordt opgehaald, in minuten.
-AGE = {"getij": 9, "rivier": 29, "stremmingen": 29, "vaarwegen": 12 * 60, "spoorbruggen": 24 * 60, "tonnen": 24 * 60, "aanleg": 24 * 60, "wind": 119, "waarschuwing": 9, "gemeten": 9, "regen": 9}
+AGE = {"getij": 9, "rivier": 29, "stremmingen": 29, "vaarwegen": 12 * 60, "spoorbruggen": 24 * 60, "tonnen": 24 * 60, "aanleg": 24 * 60, "wind": 119, "waarschuwing": 9, "gemeten": 9, "windverloop": 9, "regen": 9}
 # Lukt het niet, dan pas na zoveel minuten opnieuw vragen: deze bron is een gewone website, geen dienst voor programma's.
 WAIT = {"aanleg": 6 * 60, "wind": 29}
 FORECAST = 3 * 60; STEP = 600_000
@@ -234,6 +234,13 @@ def measured(old, now):
     if len(l) < n / 2: raise Bad(f"maar {len(l)} van {n} plekken met wind")
     return {"opgehaald": now, "bron": "Rijkswaterstaat", "velden": gemeten.FIELDS, "plekken": l}, f"{len(l)} van {n} plekken, {bad} vragen mislukt"
 
+# ---- verloop van de gemeten wind, afgelopen 24 uur
+def course(old, now):
+    import gemeten
+    d, full = gemeten.history(get, old, now); n = len(gemeten.places())
+    if len(d["plekken"]) < n / 2: raise Bad(f"maar {len(d['plekken'])} van {n} plekken met wind")
+    return d, f"{len(d['plekken'])} van {n} plekken, {'alles opnieuw' if full else 'aangevuld'}"
+
 # ---- regen voor de komende 2 uur, in tegels; het overzicht komt in regen.json.gz
 def rain(old, now):
     import regen
@@ -241,7 +248,7 @@ def rain(old, now):
     if old and d["start"] < old["start"]: raise Bad("ouder dan wat we al hebben")
     return (d, tiles), f"{name}, {(now - d['start']) / 60_000:.0f} minuten oud"
 
-PARTS = {"getij": tide, "rivier": rivers, "vaarwegen": fairways, "stremmingen": notices, "spoorbruggen": rail, "tonnen": buoys, "aanleg": moorings, "wind": forecast, "waarschuwing": warnings, "gemeten": measured, "regen": rain}
+PARTS = {"getij": tide, "rivier": rivers, "vaarwegen": fairways, "stremmingen": notices, "spoorbruggen": rail, "tonnen": buoys, "aanleg": moorings, "wind": forecast, "waarschuwing": warnings, "gemeten": measured, "windverloop": course, "regen": rain}
 
 def write(path, data):
     with open(path + ".nieuw", "wb") as f: f.write(data)

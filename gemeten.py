@@ -57,14 +57,59 @@ def calm(l):
         keep.append(r)
     return keep
 
-def fetch(get, now):
-    """Het laatste anderhalve uur: snelheid, richting en vlagen komen niet altijd tegelijk binnen, en zo is er toch een moment waarop alles er is."""
+def ask(get, now, minutes):
+    """Snelheid en richting van alle plekken over de laatste [minutes] minuten; None waar de vraag mislukte."""
     names = places(); f = lambda m: datetime.fromtimestamp(now / 1000 + m * 60, timezone(timedelta(hours=1))).isoformat(timespec="milliseconds")
-    def ask(w):
-        try: return get(URL, {"Locatie": {"Code": w[0]}, "AquoPlusWaarnemingMetadata": {"AquoMetadata": {"Grootheid": {"Code": w[1]}, "ProcesType": "meting"}}, "Periode": {"Begindatumtijd": f(-90), "Einddatumtijd": f(10)}}, 2) or {}
+    def one(w):
+        try: return get(URL, {"Locatie": {"Code": w[0]}, "AquoPlusWaarnemingMetadata": {"AquoMetadata": {"Grootheid": {"Code": w[1]}, "ProcesType": "meting"}}, "Periode": {"Begindatumtijd": f(-minutes), "Einddatumtijd": f(10)}}, 2) or {}
         except Exception: return None
-    with cf.ThreadPoolExecutor(6) as p: speed, turn = (list(p.map(ask, [(c, g) for c in names])) for g in ("WINDSHD", "WINDRTG"))
+    with cf.ThreadPoolExecutor(6) as p: speed, turn = (list(p.map(one, [(c, g) for c in names])) for g in ("WINDSHD", "WINDRTG"))
     bad = sum(x is None for x in speed + turn)
     if bad > len(names) / 2: raise ValueError(f"{bad} van {2 * len(names)} vragen over de wind mislukt")
     both = lambda l: {"WaarnemingenLijst": [w for o in l if o for w in o.get("WaarnemingenLijst") or []]}
-    return make(both(speed), both(turn), names, now), len(names), bad
+    return both(speed), both(turn), names, bad
+
+last = None  # (moment, antwoord) van de vorige vraag in deze ronde: het verloop hoeft dan niet hetzelfde nog eens te vragen.
+
+def fetch(get, now):
+    """Het laatste anderhalve uur: snelheid, richting en vlagen komen niet altijd tegelijk binnen, en zo is er toch een moment waarop alles er is."""
+    global last
+    speed, turn, names, bad = a = ask(get, now, RECENT); last = (now, a)
+    return make(speed, turn, names, now), len(names), bad
+
+# ---- verloop over de afgelopen 24 uur
+STEP = 10 * MINUTE; DAY = 1440 * MINUTE; RECENT = 90; FULL = 6 * 60 * MINUTE
+
+def course(speed, turn, names, now):
+    """Per plek {"mast", "p": {tijd: (snelheid, richting)}}, met dezelfde regels als de meting van nu. Een reeks gebruikt altijd een en dezelfde bepalingsmethode."""
+    v, d = {}, {}
+    for l, c, h, t, x in rows(speed):
+        if l["Code"] not in names or t % STEP or not now - DAY <= t <= now + 10 * MINUTE or not 0 <= x <= 60: continue
+        if c == MEAN and h == TEN: c = MEAN10
+        q = v.setdefault(l["Code"], {}).setdefault(c, {}); q[t] = max(x, q.get(t, 0))
+    for l, c, h, t, x in rows(turn):
+        if c == DIR and 0 <= x <= 360: d.setdefault(l["Code"], {})[t] = round(x) % 360
+    out = {}
+    for c, q in v.items():
+        kind = next((k for k in (MEAN10, MEAN) if q.get(k)), None); p = {t: (round(x, 1), d[c][t]) for t, x in q[kind].items() if t in d.get(c, {})} if kind else {}
+        if p: out[names[c]] = {"mast": int(kind == MEAN), "p": p}
+    return out
+
+def pack(l, now, full):
+    start = now // STEP * STEP - DAY; n = DAY // STEP + 2; grid = [start + i * STEP for i in range(n)]
+    return {"opgehaald": now, "volledig": full, "bron": "Rijkswaterstaat", "start": start, "stap": STEP, "plekken": {k: {"mast": o["mast"], "v": [round(o["p"][t][0] * 10) if t in o["p"] else None for t in grid], "r": [o["p"][t][1] if t in o["p"] else None for t in grid]} for k, o in sorted(l.items()) if any(t in o["p"] for t in grid)}}
+
+def unpack(d): return {k: {"mast": o["mast"], "p": {d["start"] + i * d["stap"]: (v / 10, r) for i, (v, r) in enumerate(zip(o["v"], o["r"])) if v is not None}} for k, o in d["plekken"].items()}
+
+def history(get, old, now):
+    """Meestal alleen het laatste anderhalve uur erbij; een paar keer per dag alles opnieuw, zodat metingen die later binnenkwamen er ook in komen."""
+    if not old or now - old["opgehaald"] > (RECENT - 30) * MINUTE or now - old["volledig"] > FULL:
+        speed, turn, names, bad = ask(get, now, 1440)
+        # Mislukte vragen zijn geen gaten: wat we al hadden blijft staan, en straks opnieuw alles vragen.
+        return pack(join(unpack(old) if old and bad else {}, course(speed, turn, names, now)), now, old["volledig"] if old and bad else 0 if bad else now), True
+    a = last[1] if last and now - last[0] < 5 * MINUTE else ask(get, now, RECENT)
+    return pack(join(unpack(old), course(*a[:3], now)), now, old["volledig"]), False
+
+def join(a, b):
+    """Nieuw gaat voor. Meet een plek nu op een andere hoogte, dan horen de oude getallen er niet bij."""
+    return {k: b[k] if k in b and k in a and a[k]["mast"] != b[k]["mast"] else {"mast": (b.get(k) or a[k])["mast"], "p": {**a.get(k, {"p": {}})["p"], **b.get(k, {"p": {}})["p"]}} for k in {**a, **b}}
