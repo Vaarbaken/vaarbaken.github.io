@@ -20,23 +20,31 @@ def bad(f, *a):
 def proef():
     p = L.places(); assert p[370].startswith("Eindhoven") and sum(n[0] != "=" for n in p.values()) == 21 and len(set(p.values())) == len(p)
     import gemeten; assert {n[1:] for n in p.values() if n[0] == "="} <= set(gemeten.places().values()) and not {n for n in p.values()} & set(gemeten.places().values())
-    assert L.number("0-20000-0-06370") == L.number("06370") == L.number("6370") == 370 and L.number("78990") is None and L.stamp(L.called(END)) == END - L.STEP
+    assert L.number("0-20000-0-06370") == L.number("06370") == L.number("6370") == 370 and L.number("78990") is None and L.stamp(L.called(END)) == END
     name = L.called(END); t, s = L.read(file(END), name); assert t == END and s[370] == (51.45, 5.4, 7.0, 180, 10.0) and len(s) == 6
     # Ontbrekend, NaN, onmogelijk, windstil zonder richting of wisselende richting (990): dat station niet. Vlaag onder het gemiddelde: geen vlaag.
     for k in (dict(v=-9999.0), dict(v=float("nan")), dict(v=61.0), dict(d=990.0), dict(d=float("nan"))): assert L.read(file(END, **k), name)[1] == {}, k
     assert L.read(file(END, g=5.0), name)[1][370][4] is None and L.read(file(END, d=360.0), name)[1][370][3] == 0
     # Andere eenheid, tijd die niet bij de naam past, ontbrekende grootheid of verkeerde lengte: het hele bestand niet.
     for k in (dict(ff=D([[7.0]] * 6, units="knots")), dict(ff=D([[7.0]] * 6)), dict(dd=D([[7.0]] * 5)), dict(time=D([0.0], units="seconds since 1950-01-01 00:00:00")), dict(time=D([0.0], units="iets"))): bad(L.read, file(END, **k), name)
-    f = file(END); del f["gff"]; bad(L.read, f, name); bad(L.read, file(END + L.STEP), name)
+    f = file(END); del f["gff"]; bad(L.read, f, name); assert L.read(file(END + L.STEP), name)[0] == END + L.STEP; bad(L.read, file(END + 2 * L.STEP), name); bad(L.read, file(END - L.STEP), name)
     # De controle met Rijkswaterstaat.
-    water = {n[1:]: {END: (7.2, 185), END - L.STEP: (7.2, 185)} for n in p.values() if n[0] == "="}; calls = []
-    def get(n, key, **k): calls.append(n); return L.read(file(L.stamp(n) + L.STEP, **k), n)
-    os.environ["KNMI_SLEUTEL"] = "x"; top = lambda key: END
-    rows, note = L.fetch(NOW, water, get, top); assert rows == [["Eindhoven, luchthaven", 51.45, 5.4, END, 7.0, 180, 10.0, 0]] and "10 van 10" in note, (rows, note)
-    inland, _ = L.history(NOW, {"Berkhout": {"mast": 0, "p": {1: (1, 1)}}, "Ell": {"mast": 0, "p": {END - 3 * L.STEP: (4, 4)}}}, get); e = inland["Eindhoven, luchthaven"]["p"]
-    assert set(inland) == {"Eindhoven, luchthaven", "Ell"} and len(e) == 2 + L.MORE and END - 3 * L.STEP not in e and len(calls) == 2 + L.MORE, (inland.keys(), len(e))
-    for k in (dict(v=14.0), dict(d=90.0)):
-        bad(L.fetch, NOW, water, lambda n, key: get(n, key, **k), top); assert L.last is None and L.history(NOW, {"Ell": inland["Ell"]}, get)[0] == {"Ell": inland["Ell"]}
+    # Wind die elke tien minuten anders is, zodat een verkeerde tijd opvalt.
+    sp = lambda t: 6 + (t // L.STEP * 7 % 5) / 2; dr = lambda t: 180 + t // L.STEP * 7 % 5 * 3
+    water = {n[1:]: {END + k * L.STEP: (sp(END + k * L.STEP), dr(END + k * L.STEP)) for k in range(-8, 3)} for n in p.values() if n[0] == "="}; calls = []; os.environ["KNMI_SLEUTEL"] = "x"
+    def source(shift, wrong=0, **k):
+        def get(n, key): calls.append(n); t = L.stamp(n) + shift; return L.read(file(t, **{"v": sp(t + wrong), "d": float(dr(t + wrong)), "g": 20.0, **k}), n)
+        return get
+    for shift in (0, L.STEP):
+        get = source(shift); top = lambda key: END - shift; calls.clear(); rows, note = L.fetch(NOW, water, get, top)
+        assert rows == [["Eindhoven, luchthaven", 51.45, 5.4, END, sp(END), dr(END), 20.0, 0]] and "10 van 10" in note, (shift, rows, note)
+        inland, _ = L.history(NOW, {"Berkhout": {"mast": 0, "p": {1: (1, 1)}}, "Ell": {"mast": 0, "p": {END - 3 * L.STEP: (4, 4)}}}, get); e = inland["Eindhoven, luchthaven"]["p"]
+        assert set(inland) == {"Eindhoven, luchthaven", "Ell"} and len(e) == 2 + L.MORE and END - 3 * L.STEP not in e and all(v == (sp(t), dr(t)) for t, v in e.items()) and len(calls) == len(set(calls)) == 2 + L.MORE, (shift, len(e), len(calls))
+        # Klopt de tijd in het bestand niet, of de wind niet, dan doet niets mee.
+        for g in (source(shift, L.STEP), source(shift, -L.STEP), source(shift, v=14.0), source(shift, d=90.0)):
+            bad(L.fetch, NOW, water, g, top); assert L.last is None and L.history(NOW, {"Ell": inland["Ell"]}, get)[0] == {"Ell": inland["Ell"]}
+    # Wind die uren gelijk blijft zegt niets over de tijd: liever geen meting dan een verkeerde.
+    bad(L.fetch, NOW, {k: {t: (7.0, 180) for t in v} for k, v in water.items()}, source(shift, v=7.0, d=180.0), top)
     bad(L.fetch, NOW, {}, get, top); bad(L.fetch, NOW, water, get, lambda key: NOW - 121 * M)
     def gone(*a): raise OSError("weg")
     bad(L.fetch, NOW, water, gone, top); L.fetch(NOW, water, get, top); assert len(L.history(NOW, {}, gone)[0]["Eindhoven, luchthaven"]["p"]) == 2

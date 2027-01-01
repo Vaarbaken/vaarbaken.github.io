@@ -35,8 +35,8 @@ def read(f, name):
     m = re.fullmatch(r"\s*(seconds|minutes|hours|days) since (\d{4})-(\d\d)-(\d\d)(?:[ T](\d\d):(\d\d)(?::(\d\d)(?:\.\d+)?)?)?.*", text(f["time"].attrs["units"]))
     if not m or f["time"].size != 1: raise ValueError("tijd niet te lezen")
     t = int(datetime(*(int(x or 0) for x in m.groups()[1:]), tzinfo=timezone.utc).timestamp() * 1000 + float(list(f["time"][()].flat)[0]) * {"seconds": 1000, "minutes": MINUTE, "hours": 60 * MINUTE, "days": DAY}[m[1]])
-    # In de naam staat het begin, in het bestand het einde.
-    if t != stamp(name) + STEP: raise ValueError(f"de tijd in {name} klopt niet met de naam")
+    # Volgens het KNMI staat in de naam het begin en in het bestand het einde; het echte bestand week daarvan af. De tijd in het bestand telt, en check() stelt vast of die klopt.
+    if t - stamp(name) not in (0, STEP): raise ValueError(f"de tijd in {name} is {(t - stamp(name)) / MINUTE:.0f} minuten later dan de naam")
     ids = [number(text(x)) for x in f["station"][()]]; n = len(ids); q = [line(f[x], n) for x in ("lat", "lon", "ff", "dd", "gff")]; out = {}
     for i, la, lo, v, d, g in zip(ids, *q):
         if i is None or None in (la, lo, v, d) or not (50.5 <= la <= 56 and 2 <= lo <= 7.5) or not 0 <= v <= 60 or not 0 <= d <= 360: continue
@@ -44,15 +44,17 @@ def read(f, name):
     return t, out
 
 def stamp(name): return int(datetime.strptime(PAT.fullmatch(name)[1], "%Y%m%d%H%M").replace(tzinfo=timezone.utc).timestamp() * 1000)
-def called(t): return f"KMDS__OPER_P___10M_OBS_L2_{datetime.fromtimestamp((t - STEP) / 1000, timezone.utc):%Y%m%d%H%M}.nc"
+def called(t): return f"KMDS__OPER_P___10M_OBS_L2_{datetime.fromtimestamp(t / 1000, timezone.utc):%Y%m%d%H%M}.nc"
 
 def check(got, water, names):
-    """De stations uit beide bronnen naast elkaar, alleen op dezelfde momenten. water: {naam: {tijd: (snelheid, richting)}}."""
-    a = [(abs(s[i][2] - water[n[1:]][t][0]), abs((s[i][3] - water[n[1:]][t][1] + 540) % 360 - 180), s[i][2]) for t, s in got.items() for i, n in names.items() if n[0] == "=" and i in s and t in water.get(n[1:], {})]
+    """De stations uit beide bronnen naast elkaar. water: {naam: {tijd: (snelheid, richting)}}. Het zijn dezelfde meters, dus op het juiste moment zijn de getallen gelijk;
+    zijn ze dat tien minuten eerder of later vaker, dan klopt de tijd niet."""
+    def pairs(d): return [(abs(s[i][2] - water[n[1:]][t + d][0]), abs((s[i][3] - water[n[1:]][t + d][1] + 540) % 360 - 180), s[i][2]) for t, s in got.items() for i, n in names.items() if n[0] == "=" and i in s and t + d in water.get(n[1:], {})]
+    same = lambda a: sum(x[0] < .15 and (x[1] <= 2 or x[2] < 1) for x in a); a = pairs(0)
     if len(a) < LEAST: raise ValueError(f"maar {len(a)} metingen om mee te vergelijken")
-    bad = [x for x in a if x[0] > 1 or x[1] > 20 and x[2] >= 3]
-    if len(bad) > len(a) / 4: raise ValueError(f"{len(bad)} van {len(a)} metingen wijken af van Rijkswaterstaat")
-    return len(a), len(bad)
+    bad = [x for x in a if x[0] > 1 or x[1] > 20 and x[2] >= 3]; n = same(a); near = {d // MINUTE: (same(p), len(p)) for d in (-2 * STEP, -STEP, STEP, 2 * STEP) for p in [pairs(d)]}
+    if len(bad) > len(a) / 4 or 2 * n < len(a) or any(2 * k >= m and k * len(a) >= n * m for k, m in near.values() if m >= LEAST): raise ValueError(f"{n} van {len(a)} metingen gelijk aan Rijkswaterstaat, {len(bad)} ver ernaast; bij andere minuten {near}")
+    return len(a), n
 
 def download(name, key):
     from waarschuwing import ask
@@ -64,21 +66,23 @@ def newest(key):
     from waarschuwing import ask
     l = sorted((f["filename"] for f in ask(BASE + "?maxKeys=20&orderBy=lastModified&sorting=desc", key)["files"] if PAT.fullmatch(f["filename"])), reverse=True)
     if not l: raise ValueError("geen metingen bij het KNMI")
-    return stamp(l[0]) + STEP
+    return stamp(l[0])
 
 def collect(want, key, get):
-    got = {}; miss = []
+    """want: de tijden in de namen van de bestanden. Geeft de metingen op de tijd uit het bestand."""
+    got = {}; miss = []; shift = set()
     for t in want:
-        try: k, v = get(called(t), key); got[k] = v
+        try: k, v = get(called(t), key); got[k] = v; shift.add(k - t)
         except (OSError, ValueError, KeyError) as e: miss.append(e)
     if want and not got: raise miss[0]
-    return got, miss
+    if len(shift) > 1: raise ValueError("de tijd in de bestanden verschilt niet steeds evenveel van de naam")
+    return got, shift.pop() if shift else 0
 
 def series(got):
     """Per plek op land het verloop, in dezelfde vorm als bij Rijkswaterstaat."""
     return {n: {"mast": 0, "p": p} for i, n in places().items() if n[0] != "=" and (p := {t: (s[i][2], s[i][3]) for t, s in got.items() if i in s})}
 
-last = None  # (moment, metingen) als de controle in deze ronde goed was.
+last = None  # (moment, metingen, verschil tussen naam en tijd) als de controle in deze ronde goed was.
 
 def key_():
     k = os.environ.get("KNMI_SLEUTEL", "").strip()
@@ -90,18 +94,18 @@ def fetch(now, water, get=download, top=newest):
     global last
     last = None; key = key_(); end = top(key)
     if not now - 120 * MINUTE <= end <= now + 10 * MINUTE: raise ValueError(f"de nieuwste meting is {(now - end) / MINUTE:.0f} minuten oud")
-    got, miss = collect([end - i * STEP for i in range(FRESH)], key, get); n, bad = check(got, water, places()); rows = []
+    got, shift = collect([end - i * STEP for i in range(FRESH)], key, get); n, good = check(got, water, places()); rows = []
     for i, name in places().items():
         t = max((t for t, s in got.items() if i in s), default=None)
         if name[0] != "=" and t: x = got[t][i]; rows.append([name, x[0], x[1], t, x[2], x[3], x[4], 0])
-    last = (now, got); return rows, f"{len(rows)} op land, {n - bad} van {n} gelijk aan Rijkswaterstaat"
+    last = (now, got, shift); return rows, f"{len(rows)} op land, {good} van {n} gelijk aan Rijkswaterstaat"
 
 def history(now, old, get=download):
     """Het verloop op land: wat er al was, het nieuwste, en elke ronde een paar bestanden van eerder tot het etmaal compleet is. Zonder geslaagde controle komt er niets bij."""
     names = set(places().values()); keep = {k: v for k, v in old.items() if k in names}
     if not last or not 0 <= now - last[0] < 5 * MINUTE: return keep, "land niet aangevuld"
     got = dict(last[1]); have = {t for v in keep.values() for t in v["p"]} | set(got); end = max(got)
-    want = [t for t in range(end - STEP, now - DAY, -STEP) if t not in have][:MORE]
+    shift = last[2]; want = [t - shift for t in range(end - STEP, now - DAY, -STEP) if t not in have][:MORE]
     try: more, _ = collect(want, key_(), get)
     except (OSError, ValueError, KeyError): more = {}
     import gemeten
