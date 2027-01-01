@@ -1,0 +1,51 @@
+# Code bij Rijkswaterstaat | naam in de app. Nagekeken op 1-1-2027: deze plekken geven automatisch elke 10 minuten wind.
+ameland.nes|Ameland, Nes
+ameland.westgat|Ameland, Westgat
+berkhout|Berkhout
+botlek.geulhaven|Botlek, Geulhaven
+brouwersdam.brouwershavensegat.2|Brouwershavense Gat
+bruinisse.grevelingensluis|Bruinisse, Grevelingensluis
+cadzand.1|Cadzand
+denhelder.dekooy|Den Helder, De Kooy
+eemshaven.waddenzee|Eemshaven
+europlatform|Europlatform
+f3|Platform F3
+goeree.lichteiland|Lichteiland Goeree
+hansweert|Hansweert
+hoekvanholland.lagelicht|Hoek van Holland
+hoekvanholland.maeslantkering|Maeslantkering
+hollandsekust.noord.alpha|Windpark Hollandse Kust Noord
+hollandsekust.zuid.alpha.1|Windpark Hollandse Kust Zuid
+houtribdijk.ijsselmeer|Houtribdijk
+huibertgat|Huibertgat
+ijmuiden.buitenhaven|IJmuiden, buitenhaven
+ijmuiden.havenhoofd.zuid|IJmuiden, zuidpier
+j6|Platform J6
+k14|Platform K14
+kats.zandkreeksluis.buiten|Kats, Zandkreeksluis
+l9|Platform L9
+lauwersoog.waddenzee|Lauwersoog
+markermeer.midden|Markermeer, midden
+markermeer.trintelzand|Markermeer, Trintelzand
+marknesse|Marknesse
+marollegat|Marollegat
+nieuwbeerta|Nieuw Beerta
+oosterschelde.4|Oosterschelde, Roompot
+p11|Platform P11
+rotterdam.luchthaven|Rotterdam, luchthaven
+rotterdamsehoek.ijsselmeer|Rotterdamse Hoek, Urk
+stavenisse|Stavenisse
+stavoren.ijsselmeer|Stavoren
+stellendam.haringvlietsluizen.schuif1|Haringvlietsluizen
+terneuzen.westsluis|Terneuzen
+terschelling.hoorn|Terschelling, Hoorn
+terschelling.noordzee|Terschelling, Noordzee
+texel.hors|Texel, Hors
+tholen.bergsediepsluis|Tholen, Bergsediepsluis
+uithuizerwad|Uithuizerwad
+vlaktevanderaan|Vlakte van de Raan
+vlissingen|Vlissingen
+wierumergronden|Wierumergronden
+wijdenes|Wijdenes
+wilhelminadorp|Wilhelminadorp
+zierikzee.zeelandbrug|Zeelandbrug

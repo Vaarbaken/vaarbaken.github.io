@@ -1,6 +1,6 @@
 # Vaarbaken
 
-Website van Vaarbaken en het programma dat de open gegevens voor de app ophaalt: getij, waterstanden op de rivieren, stremmingen, vaarwegen, spoorbruggen, tonnen, wind en windwaarschuwingen.
+Website van Vaarbaken en het programma dat de open gegevens voor de app ophaalt: getij, waterstanden op de rivieren, stremmingen, vaarwegen, spoorbruggen, tonnen, windverwachting, gemeten wind, windwaarschuwingen en regen voor de komende 2 uur.
 
 - `haal.py` haalt de gegevens op en controleert ze. Lukt een bron niet, dan blijven de vorige goede gegevens staan.
 - `proef.py` controleert dat zonder internet.

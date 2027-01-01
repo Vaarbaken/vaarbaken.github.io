@@ -14,7 +14,7 @@ RWS = ("https://service.pdok.nl/rws/vaarwegmarkeringen-nederland/wfs/v1_0?servic
 FRL = ("https://geoportaal.fryslan.nl/arcgis/rest/services/ProvinciaalGeoRegister/PGR2/MapServer/7/query?f=json&outSR=4326&resultRecordCount=1000"
        "&outFields=SUBTHEMA,TYPE_OMSCHRIJVING,NAAM,TOPTEKEN,LICHT&orderByFields=OBJECTID&where=1%3D1&resultOffset=")
 # Hoe oud een onderdeel mag worden voordat het opnieuw wordt opgehaald, in minuten.
-AGE = {"getij": 9, "rivier": 29, "stremmingen": 29, "vaarwegen": 12 * 60, "spoorbruggen": 24 * 60, "tonnen": 24 * 60, "aanleg": 24 * 60, "wind": 119, "waarschuwing": 9}
+AGE = {"getij": 9, "rivier": 29, "stremmingen": 29, "vaarwegen": 12 * 60, "spoorbruggen": 24 * 60, "tonnen": 24 * 60, "aanleg": 24 * 60, "wind": 119, "waarschuwing": 9, "gemeten": 9, "regen": 9}
 # Lukt het niet, dan pas na zoveel minuten opnieuw vragen: deze bron is een gewone website, geen dienst voor programma's.
 WAIT = {"aanleg": 6 * 60, "wind": 29}
 FORECAST = 3 * 60; STEP = 600_000
@@ -227,7 +227,21 @@ def warnings(old, now):
     if old and d["gemaakt"] < old["gemaakt"]: raise Bad("ouder dan wat we al hebben")
     return d, f"{name}, {sum(len(a['waarschuwingen']) for a in d['gebieden'])} waarschuwingen, {(now - d['gemaakt']) / 3_600_000:.1f} uur oud"
 
-PARTS = {"getij": tide, "rivier": rivers, "vaarwegen": fairways, "stremmingen": notices, "spoorbruggen": rail, "tonnen": buoys, "aanleg": moorings, "wind": forecast, "waarschuwing": warnings}
+# ---- gemeten wind van Rijkswaterstaat
+def measured(old, now):
+    import gemeten
+    l, n, bad = gemeten.fetch(get, now)
+    if len(l) < n / 2: raise Bad(f"maar {len(l)} van {n} plekken met wind")
+    return {"opgehaald": now, "bron": "Rijkswaterstaat", "velden": gemeten.FIELDS, "plekken": l}, f"{len(l)} van {n} plekken, {bad} vragen mislukt"
+
+# ---- regen voor de komende 2 uur, in tegels; het overzicht komt in regen.json.gz
+def rain(old, now):
+    import regen
+    d, tiles, name = regen.fetch(now)
+    if old and d["start"] < old["start"]: raise Bad("ouder dan wat we al hebben")
+    return (d, tiles), f"{name}, {(now - d['start']) / 60_000:.0f} minuten oud"
+
+PARTS = {"getij": tide, "rivier": rivers, "vaarwegen": fairways, "stremmingen": notices, "spoorbruggen": rail, "tonnen": buoys, "aanleg": moorings, "wind": forecast, "waarschuwing": warnings, "gemeten": measured, "regen": rain}
 
 def write(path, data):
     with open(path + ".nieuw", "wb") as f: f.write(data)
@@ -245,7 +259,12 @@ def main():
         except Exception: old = None
         t = time.time(); s["geprobeerd"] = now
         try:
-            d, note = PARTS[n](old, now); raw = json.dumps(d, ensure_ascii=False, separators=(",", ":")).encode(); h = hashlib.sha256(raw).hexdigest()[:16]
+            d, note = PARTS[n](old, now)
+            # Losse stukken eerst: het overzicht wijst nooit naar iets wat er nog niet is.
+            if isinstance(d, tuple):
+                d, more = d
+                for k, v in more.items(): write(os.path.join(o.map, k + ".json.gz"), gzip.compress(json.dumps(v, separators=(",", ":")).encode(), 9, mtime=0))
+            raw = json.dumps(d, ensure_ascii=False, separators=(",", ":")).encode(); h = hashlib.sha256(raw).hexdigest()[:16]
             if h != s.get("kenmerk") or not os.path.exists(p): z = gzip.compress(raw, 9, mtime=0); write(p, z); s.update(kenmerk=h, veranderd=now, bytes=len(z))
             s.update(gelukt=now, fout=None); print(f"{n}: {note}, {s['bytes'] // 1024} KB, {time.time() - t:.0f} s")
         except Exception as e: failed = True; s["fout"] = f"{type(e).__name__}: {e}"[:200]; print(f"{n}: MISLUKT {s['fout']}")
