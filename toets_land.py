@@ -44,18 +44,20 @@ def proef():
         return get
     for shift in (0, L.STEP):
         get = source(shift); top = lambda key: END - shift; calls.clear(); rows, note = L.fetch(NOW, water, get, top)
-        assert rows == [["Eindhoven, luchthaven", 51.45, 5.4, END, sp(END), dr(END), 20.0, 0]] and "10 van 10" in note, (shift, rows, note)
-        inland, more, _ = L.history(NOW, {"Berkhout": {"mast": 0, "p": {1: (1, 1, None)}}, "Ell": {"mast": 0, "p": {END - 3 * L.STEP: (4, 4, 5)}}}, get); e = inland["Eindhoven, luchthaven"]["p"]
-        assert set(inland) == {"Eindhoven, luchthaven", "Ell"} and len(e) == 2 + L.MORE and END - 3 * L.STEP not in e and all(v == (sp(t), dr(t), 20.0) for t, v in e.items()) and len(calls) == len(set(calls)) == 2 + L.MORE, (shift, len(e), len(calls))
+        assert rows == [["Eindhoven, luchthaven", 51.45, 5.4, END, sp(END), dr(END), 20.0, 0]] and "20 van 20" in note, (shift, rows, note)
+        inland, more, _ = L.history(NOW, {"Berkhout": {"mast": 0, "p": {1: (1, 1, None)}}, "Ell": {"mast": 0, "p": {END - 6 * L.STEP: (4, 4, 5)}}}, get); e = inland["Eindhoven, luchthaven"]["p"]
+        assert set(inland) == {"Eindhoven, luchthaven", "Ell"} and len(e) == L.FRESH + L.MORE and END - 6 * L.STEP not in e and all(v == (sp(t), dr(t), 20.0) for t, v in e.items()) and len(calls) == len(set(calls)) == L.FRESH + L.MORE, (shift, len(e), len(calls))
         assert more["Berkhout"][END] == (sp(END), 20.0) and L.compare({END: {249: (0, 0, 7, 1, 12, (10.0, 12.0), None)}}, {"Berkhout": {END: (7, 1, 12.0)}}) == {"n": 1, "gff": 0, "fx": 1}
         # Klopt de tijd in het bestand niet, of de wind niet, dan doet niets mee.
         for g in (source(shift, L.STEP), source(shift, -L.STEP), source(shift, v=14.0), source(shift, d=90.0)):
             bad(L.fetch, NOW, water, g, top); assert L.last is None and L.history(NOW, {"Ell": inland["Ell"]}, get)[0] == {"Ell": inland["Ell"]}
+    # Rijkswaterstaat loopt twee metingen achter: er blijft genoeg over om te vergelijken, en de nieuwste meting van het land komt mee.
+    late = {k: {t: x for t, x in v.items() if t <= END - 2 * L.STEP} for k, v in water.items()}; assert L.fetch(NOW, late, source(0), lambda key: END)[0][0][3] == END
     # Wind die uren gelijk blijft zegt niets over de tijd: liever geen meting dan een verkeerde.
     bad(L.fetch, NOW, {k: {t: (7.0, 180, None) for t in v} for k, v in water.items()}, source(shift, v=7.0, d=180.0), top)
     bad(L.fetch, NOW, {}, get, top); bad(L.fetch, NOW, water, get, lambda key: NOW - 121 * M)
     def gone(*a): raise OSError("weg")
-    bad(L.fetch, NOW, water, gone, top); L.fetch(NOW, water, get, top); assert len(L.history(NOW, {}, gone)[0]["Eindhoven, luchthaven"]["p"]) == 2
+    bad(L.fetch, NOW, water, gone, top); L.fetch(NOW, water, get, top); assert len(L.history(NOW, {}, gone)[0]["Eindhoven, luchthaven"]["p"]) == L.FRESH
     del os.environ["KNMI_SLEUTEL"]; bad(L.fetch, NOW, water, get, top); L.last = None
     try: import h5py, numpy as np
     except ImportError: return "zonder h5py"

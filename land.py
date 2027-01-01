@@ -5,7 +5,7 @@ import io, json, os, re, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
 BASE = "https://api.dataplatform.knmi.nl/open-data/v1/datasets/10-minute-in-situ-meteorological-observations/versions/1.0/files"
-MINUTE = 60_000; STEP = 10 * MINUTE; DAY = 1440 * MINUTE; FRESH = 2; MORE = 14; LEAST = 5; PAT = re.compile(r"KMDS__OPER_P___10M_OBS_L2_(\d{12})\.nc")
+MINUTE = 60_000; STEP = 10 * MINUTE; DAY = 1440 * MINUTE; FRESH = 4; MORE = 14; LEAST = 5; PAT = re.compile(r"KMDS__OPER_P___10M_OBS_L2_(\d{12})\.nc")
 
 def places():
     with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "landplekken.txt"), encoding="utf8") as f: return {int(a): b for a, b in (l.rstrip("\n").split("|") for l in f if l.strip() and l[0] != "#")}
@@ -111,7 +111,7 @@ def key_():
     return k
 
 def fetch(now, water, get=download, top=newest):
-    """De nieuwste metingen op land; de twee nieuwste bestanden, want een station kan een keer te laat zijn."""
+    """De nieuwste metingen op land; de vier nieuwste bestanden, want een station kan een keer te laat zijn en Rijkswaterstaat loopt soms een half uur achter; zonder gedeeld moment is er niets te vergelijken."""
     global last
     last = None; key = key_(); end = top(key)
     if not now - 120 * MINUTE <= end <= now + 10 * MINUTE: raise ValueError(f"de nieuwste meting is {(now - end) / MINUTE:.0f} minuten oud")
