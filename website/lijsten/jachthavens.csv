@@ -1,0 +1,1389 @@
+﻿nummer;naam;andere naam;plaats;breedtegraad;lengtegraad;vaste ligplaatsen;passantenplaatsen;opmerking;telefoon;website;e-mail;marifoon;voorzieningen;bron
+r1599;Jachthaven Lisse;;Lisse;52.25072;4.56760;50;0;;;;;;;Rijkswaterstaat
+r1613;Jachthaven Monnickendam;;Monnickendam;52.46223;5.04206;450;0;Diepte: MP-2,30m.;;;;;brandstof;Rijkswaterstaat
+r1773;Jachthaven Hooghiemstra Workum;;Workum;52.98327;5.45530;125;0;Diepte: KP-2,00m/KP-1,60m.;;;;;brandstof;Rijkswaterstaat
+r2049;Jachthaven achtwerf Kosik Harlingen;;Harlingen;53.17585;5.44614;18;0;Diepte: KP-3,0m/KP-2,7m.;;https://www.koningshaven.frl/;info@kosikjachtwerf.nl;;;Rijkswaterstaat en OpenStreetMap
+r2111;Jachthaven Ketelmeer;;Ketelhaven;52.58023;5.76239;300;0;Diepte: MP-2,40/MP-1,80.;;https://www.jachthavenketelmeer.nl/;info@jachthavenketelmeer.nl;;;Rijkswaterstaat en OpenStreetMap
+r2122;Jachthaven WSV De Greft Woerden;;Woerden;52.09122;4.86171;120;0;Twee invaarten.;;https://www.degreft.nl;;;toilet;Rijkswaterstaat en OpenStreetMap
+r2134;Jachthaven Nieuwe Meer;;Amsterdam;52.33516;4.84658;151;10;Twee invaarten.;;;;;;Rijkswaterstaat
+r2159;Jachthaven Ryptsjerk;;Ryptsjerk;53.22239;5.90689;17;0;;;;;;;Rijkswaterstaat
+r2187;Jachthaven De Goudenham;;;51.82343;5.54711;400;0;;0487562364;https://www.wsvdegoudenham.nl;;;;Rijkswaterstaat en OpenStreetMap
+r2266;Jachthaven Valkenburg Arnhem;;Arnhem;51.97078;5.92974;75;0;Steigers en boxen.;0263615200;;;;;Rijkswaterstaat en OpenStreetMap
+r2273;Jachthaven Zevenhuizen;;Zevenhuizen;52.00170;4.55330;4;0;Diepte: BP-0,80m/BP-0,50m.;;;;;;Rijkswaterstaat
+r2333;Jachthaven Sneekermeer;;Sneek;53.03022;5.73212;170;40;;;http://www.jachthaven-sneekermeer.nl;;;;Rijkswaterstaat en OpenStreetMap
+r2434;Jachthaven Veluwe Randmeren;Jachthaven Rivièra Beach;Biddinghuizen;52.44565;5.80506;300;0;;0643394438;https://www.jachthavenriviera.nl/;;;brandstof,toilet;Rijkswaterstaat en OpenStreetMap
+r2489;Jachthaven Nieuwe Haven Walsoorden;;;51.38375;4.03985;10;5;;;;;;;Rijkswaterstaat
+r2621;Jachthaven Haarlemse Zeilvereniging Spaarnwoude;;Spaarnwoude;52.40002;4.67485;80;0;Diepte: KP-1,50m.;;;;;;Rijkswaterstaat
+r2654;Jachthaven Hindeloopen;;Hindeloopen;52.94473;5.40264;550;0;;;;;;brandstof;Rijkswaterstaat
+r2698;Jachthaven passantenhaven Sneek;;;53.02969;5.67215;0;100;;0621941100;https://sudwestfryslan.nl/onderwerp/haven-sneek/;havensneek@sudwestfryslan.nl;;;Rijkswaterstaat en OpenStreetMap
+r2775;Jachthaven De Ketting Genemuiden;;Genemuiden;52.63529;6.02989;0;20;Vluchthaven voor jachten. Boxen. Diepte: MP-1,10m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r2789;Jachthaven De Eemkruisers;;Amersfoort;52.16611;5.37390;87;0;;0654111768;https://www.eemkruisers.nl;;;;Rijkswaterstaat en OpenStreetMap
+r2915;Jachthaven Kortgene;;Kortgene;51.55393;3.80618;65;0;Diepte: MP-3,3m/Mp-1,9m;;;;;;Rijkswaterstaat
+r3020;Jachthaven Camping It Soal Workum;;Workum;52.96300;5.41537;80;0;Diepte: MP-0,80m.;0515542937;https://www.itsoal.nl;marina@itsoal.com;;;Rijkswaterstaat en OpenStreetMap
+r3097;Jachthaven Fort St.-Marie Kallo;;Kallo;51.26205;4.30049;50;0;Sluisje bij invaart.;;;;;;Rijkswaterstaat
+r3102;Jachthaven Prins Hendrikdok Middelburg;;Middelburg;51.50129;3.62065;46;0;Brug (vast) over invaart (Beatrixbrug). Wijdte 15,3m, hoogte gesloten KP+3,34m.;;;;;;Rijkswaterstaat
+r3153;Jachthaven De Gors Arkel;;Arkel;51.86053;4.99854;108;7;;;https://www.wsvdegors.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r3231;Jachthaven De Otter Steendam;;Steendam;53.27232;6.83155;120;0;Steigers en boxen.;;;;;;Rijkswaterstaat
+r3330;Jachthaven Groninger Motorbootclub Groningen;Motorboot Club Groningen;Groningen;53.22221;6.59609;57;20;Steiger en boxen.;0503141728;https://www.groningermotorbootclub.nl/;;31;stroom,vuilwater;Rijkswaterstaat en OpenStreetMap
+r3356;Jachthaven Smelne Yachtcenter Drachten;Nieuweaanlegede haven te Drachten;Drachten;53.11546;6.05208;90;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r3460;Jachthaven De Turfvaart Etten-Leur;;Etten-Leur;51.59494;4.65573;100;0;;0765037067;https://www.turfvaart.nl;;;helling,stroom;Rijkswaterstaat en OpenStreetMap
+r3632;Jachthaven WSV De Harder;;Biddinghuizen;52.38694;5.64757;70;0;Diepte:MP-1,70 / MP-1,30m.;;https://www.wsvdeharder.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r3658;Jachthaven AWS Eendracht Akkrum;;Akkrum;53.04998;5.82646;30;5;;;;;;;Rijkswaterstaat en OpenStreetMap
+r3728;Jachthaven Het Anker Geertruidenberg;;Geertruidenberg;51.70580;4.86525;20;0;Diepte: NAP-1,85m.Steigers.;;;;;;Rijkswaterstaat
+r3835;Jachthaven zeilvereniging de Lek Nieuwegein;;Nieuwegein;52.00243;5.08717;47;10;Steigers en boxen.;0306062970;https://www.zvdelek.nl/;;;stroom,brandstof;Rijkswaterstaat en OpenStreetMap
+r3899;Jachthaven De Cleypoel Rijpwetering;;Rijpwetering;52.19999;4.57957;50;0;;;;;;;Rijkswaterstaat
+r3986;Jachthaven KZV Neptunus Delfzijl;;Delfzijl;53.32862;6.93011;100;50;Diepte: NAP-9,10m. Steigers (drijvend) en boxen.;0596616560;http://www.mbv-abeltasman.nl/index.php/nl/;secretaris@mbv-abeltasman.nl;;;Rijkswaterstaat en OpenStreetMap
+r4154;Jachthaven WSV De Wiel Heukelum;;Heukelum;51.87400;5.07344;45;0;;;;;;;Rijkswaterstaat
+r4338;Jachthaven Terheijden;;Terheijden;51.64212;4.74657;130;20;Steigers (drijvend) en boxen.;;;;;;Rijkswaterstaat
+r4373;Jachthaven WSV Heusden;;Heusden;51.73594;5.13497;0;10;Zie: bijzonderheden algemeen. Diepte: NAP-3,50m/NAP-1,50m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r4456;Jachthaven De Eemhof Zeewolde;;Zeewolde;52.25787;5.39435;300;0;Diepte:MP-2,80m tot MP-2,60m.;0365228521;https://www.centerparcs.nl/nl-nl/nederland/fp_EH_vakantiepark-de-eemhof;;;;Rijkswaterstaat en OpenStreetMap
+r4609;Jachthaven West-Knollendam;;West-Knollendam;52.51321;4.78882;25;0;Alleen leden. Hijskraan aanwezig.;;;;;;Rijkswaterstaat
+r4622;Jachthaven De Kooihaven Leiden;;Leiden;52.15972;4.51455;50;10;Diepte: KP-2,50m.;;https://www.kooihaven.nl;;;;Rijkswaterstaat en OpenStreetMap
+r4700;Jachthaven Veghel;;;51.61359;5.52230;0;25;;;;;;;Rijkswaterstaat
+r4772;Jachthaven Beaufort Woudsend;;Woudsend;52.94406;5.64143;60;0;;;;;;;Rijkswaterstaat
+r4776;Jachthaven Doeshaven Leiderdorp;;Leiderdorp;52.14752;4.54000;684;80;Diepte: KP-1,80m.;;;;;brandstof,helling;Rijkswaterstaat en OpenStreetMap
+r4798;Jachthaven Krabbeplaat Brielle;;Brielle;51.90905;4.17763;86;2;Diepte: MP-1,5m/MP-1,2m.;;;;;;Rijkswaterstaat
+r4942;Jachthaven Oosterhaven Groningen;;;53.21678;6.57916;0;50;;0611343202;https://www.jachthavenoosterhaven.nl;;;;Rijkswaterstaat en OpenStreetMap
+r5009;Jachthaven Buijshaven Enkhuizen;;Enkhuizen;52.69710;5.28637;60;0;;;https://www.buyshaven.nl/;;31;;Rijkswaterstaat en OpenStreetMap
+r5149;Jachthaven Watersport Vereniging Goeree Ouddorp;;Ouddorp;51.79602;3.93574;67;10;Melden bij havenmeester. Maximum diepgang 1m. Diepte: MP-2,3m/MP-1,4m.;;;;;;Rijkswaterstaat
+r5168;Jachthaven Heerenveense Watersport Vereniging Heerenveen;;Heerenveen;52.97919;5.89481;190;0;;;;;;;Rijkswaterstaat
+r5207;Jachthaven Bruine Kilhaven Werkendam;;Werkendam;51.80273;4.87657;536;25;Steigers en boxen. Maximum snelheid: 9 km/u.;;;;;;Rijkswaterstaat en OpenStreetMap
+r5220;Jachthaven WSV Sevenwolden Lemmer;Stoeten Motorjachten Lemmer;Lemmer;52.84726;5.69827;70;0;Steigers en boxen. Diepte: KP-1,8m;0514561493;https://stoeten.com/;info@stoeten.com;;;Rijkswaterstaat en OpenStreetMap
+r5359;Jachthaven minicamping It String Nijhuzum;;Nijhuzum;52.97607;5.49586;15;0;;;;;;;Rijkswaterstaat
+r5444;Jachthaven WSV De Lek Krimpen aan de Lek;;Krimpen aan de Lek;51.89237;4.63698;80;5;Steigers.;;;;;;Rijkswaterstaat
+r5447;Jachthaven Zeil- & motorboot vereniging Deventer;;Deventer;52.26548;6.12741;200;20;Diepte: NAP-1,0m. Steigers en boxen.;;;;;restaurant;Rijkswaterstaat en OpenStreetMap
+r5500;Jachthaven Heeg;;;52.96886;5.61687;40;0;;;;;;;Rijkswaterstaat
+r5514;Jachthaven Kuikhorne;'t Eibertsnest;Kuikhorne;53.24216;6.01995;243;45;;0511472775;https://jachthavenkuikhorne.nl/;;;brandstof,helling;Rijkswaterstaat en OpenStreetMap
+r5550;Jachthaven passantenhaven IJsselmuiden;WSV Kampen IJsselmuiden;IJsselmuiden;52.55917;5.91965;0;30;Diepte: NAP-1,5m/NAP-3,0m. Steigers en boxen.;;https://wsvijsselmuiden.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r5563;Jachthaven van Wijk Leiden;;;52.14432;4.48468;10;0;;;;;;;Rijkswaterstaat
+r5751;Jachthaven passantenhaven Vollenhove;;Vollenhove;52.68268;5.94628;0;96;Diepte: MP-3,50m/MP-1,50m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r5795;Jachthaven Marina Molkwerum;Marina Friesland;Molkwerum;52.88792;5.41795;220;0;Diepte: KP-2,50m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r5850;Jachthaven Middelburg;;;51.50003;3.62400;30;8;;0118627180;https://www.wvarne.nl/over-arne/onze-havens/haven-middelburg/;;;;Rijkswaterstaat en OpenStreetMap
+r5904;Jachthaven It Ges Sneek;;Sneek;53.02336;5.69669;80;20;Diepte: KP-2,00m. Tevens diverse jachtweven.;;;;;brandstof;Rijkswaterstaat
+r6002;Jachthaven Kamperland;;Kamperland;51.55787;3.69063;20;0;;;;;;;Rijkswaterstaat
+r6030;Jachthaven Paal;Jachthaven Paal;Paal;51.35300;4.11108;150;10;Zie: bijzonderheden waterstanden.;0610028174;https://www.wv-saeftinghe.nl;pietverras@zeelandnet.nl;;douche,helling,stroom,toilet,vuilwater,water;Rijkswaterstaat en OpenStreetMap
+r6052;Jachthaven Arnemuiden;;Arnemuiden;51.49866;3.67435;15;0;Steigers en boxen.;;;;;;Rijkswaterstaat
+r6063;Jachthaven Marina Port Zélande Ouddorp;;Ouddorp;51.76233;3.86119;495;150;Diepte: MP-4m/MP-3m. Maximum snelheid 5 km/u.;0111671920;https://www.mpz.nl;haven@mpz.nl;;brandstof,douche,helling,kraan,restaurant,stroom,toilet,vuilwater,wasmachine,water,wifi,winkel;Rijkswaterstaat en OpenStreetMap
+r6192;Jachthaven Terwolde;Jachthaven Terwolde;Terwolde;52.30001;6.10198;80;45;Diepte: NAP-2,50m. Maximum diepgang 2m. Steigers en boxen.;0850704777;https://www.succesholidayparcs.nl/de-scherpenhof;;;;Rijkswaterstaat en OpenStreetMap
+r6265;Jachthaven Seaport Marina IJmuiden;;IJmuiden;52.46504;4.56097;230;420;Havenkantoor. Steigers (drijvend) en boxen. Diepte haven: NAP-5,40m/NAP-2,00m.;;;;;brandstof;Rijkswaterstaat
+r6271;Jachthaven Enschedesche WV De Helling bv Enschede;Jachthaven Enschede;Enschede;52.22106;6.85721;7;0;Diepte: KP-2,00m.;;;;;helling;Rijkswaterstaat en OpenStreetMap
+r6327;Jachthaven recreatiepark Idskenhuizen;;Idskenhuizen;52.92990;5.70800;187;20;;0513431846;https://www.rp-idskenhuizen.nl/2-Jachthaven.html;info@rp-idskenhuizen.nl;;brandstof;Rijkswaterstaat en OpenStreetMap
+r6544;Jachthaven De Stormvogel Aalsmeer;;Aalsmeer;52.24836;4.70640;150;10;;0297325497;https://www.wsvderesidentie.nl/index.php/wsv-dee-residentie/contact;;;;Rijkswaterstaat en OpenStreetMap
+r6549;Jachthaven Eernewoude;;;53.12874;5.92988;17;0;;;;;;;Rijkswaterstaat
+r6670;Jachthaven De Noorderhem Roelofarendsveen;;Roelofarendsveen;52.19433;4.64472;250;0;;;;;;;Rijkswaterstaat
+r6672;Jachthaven Fingulf Yachts Workum;;Workum;52.97054;5.43092;44;0;Diepte: MP-2,10m.;;;;;;Rijkswaterstaat
+r6825;Jachthaven Hunzegat Zoutkamp;;Zoutkamp;53.33967;6.29202;200;15;Diepte MP-2,10m/MP-1,50m. Steigers en boxen.;0595402875;https://www.hunzegat.nl/;info@hunzegat.nl;;brandstof,helling;Rijkswaterstaat en OpenStreetMap
+r6947;Jachthaven De Boeier Aalsmeer;;Aalsmeer;52.26220;4.72423;50;0;;;;;;;Rijkswaterstaat
+r7031;Jachthaven WSV 't Haventje Batenburg;;Batenburg;51.82124;5.63264;15;12;Diepte haven: SP-3m=NAP+2m. Steigers. Tevens passantenhaven.;;https://www.haventjebatenburg.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r7055;Jachthaven Uitgeest;;Uitgeest;52.52980;4.72389;14;0;Diepte: KP-2,50/KP-1,50.;;;;;helling;Rijkswaterstaat
+r7057;Jachthaven WV Papendrecht;WSV Papendrecht;Papendrecht;51.82327;4.68483;151;0;Diepte: NAP-2,65m. Steigers.;;http://www.watersportvereniging-papendrecht.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r7365;Jachthaven Aduarderdijk Groningen;Jachthaven Aduarderzijl;Aduarderzijl;53.31763;6.46951;30;0;;0594621836;https://www.aduarderzijl.com/?page_id=14;camping@aduarderzijl.com;;;Rijkswaterstaat en OpenStreetMap
+r7369;Jachthaven Nautisch Kwartier Stavoren;Stavoren Binnenhaven;Stavoren;52.88604;5.35947;45;0;Diepte: KP-2,00 meter.;;;;;water;Rijkswaterstaat en OpenStreetMap
+r7402;Jachthaven Zwanengat;;Warmond;52.18498;4.49118;95;20;Diepte: KP-1,80m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r7482;Jachthaven Vereniging voor Watertoerisme Schelde Vlissingen;;Vlissingen;51.44772;3.58718;80;25;Melden bij havenmeester. Diepte: KP-3,5m. Boxen. Aanlegplaats Watertaxi;0118465912;https://vvwschelde.nl/;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r7519;Jachthaven Lauwersgat Lauwersoog;;Lauwersoog;53.39594;6.21497;92;0;Steigers en boxen.;;;;;;Rijkswaterstaat en OpenStreetMap
+r7571;Jachthaven 't Dok Delfzijl;;Delfzijl;53.32495;6.92295;92;30;Diepte: KP-4,00m. Steigers en boxen.;;;secretaris-zv@kzrvneptunus.nl;;;Rijkswaterstaat en OpenStreetMap
+r7638;Jachthaven Zijlzicht Leiderdorp;;Leiden;52.17181;4.51606;135;0;Diepte: KP-3,00m.;;https://www.zijlzichtvlet.nl;;;;Rijkswaterstaat en OpenStreetMap
+r7648;Jachthaven De Nieuwe Haven Woubrugge;;;52.17209;4.63701;40;0;;;;;;brandstof;Rijkswaterstaat
+r7683;Jachthaven Veerhaven Numansdorp;;;51.72092;4.41908;200;0;;;http://marina-numansdorp.nl/;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r7810;Jachthaven WSV De Nieuwe Haven Schiedam;;;51.90993;4.40349;82;15;;;;;;;Rijkswaterstaat
+r7834;Jachthaven De Rietpol Spaarndam;;Spaarndam;52.41128;4.67873;80;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r7860;Jachthaven De Piet Oud-Sabbinge;;Oud-Sabbinge;51.52485;3.72785;0;10;Diepte: MP-3,30m/MP-2,90m.;;;;;;Rijkswaterstaat
+r7892;Jachthaven Hengelsportvereniging Hoop of Geluk Nijkerk;;Nijkerk;52.25551;5.46573;40;0;;;;;;;Rijkswaterstaat
+r7979;Jachthaven WV 't Koggeschip Kampen;;;52.57087;5.91726;107;5;;;;;;brandstof;Rijkswaterstaat
+r8009;Jachthaven passantenhaven Steenwijk;;Steenwijk;52.78757;6.10019;0;60;Diepte: KP-1,60m. Steigers. Drs H.W. Schippersbrug over haven, hoogte 3,30 m.;;;;;;Rijkswaterstaat
+r8068;Jachthaven Zwolle;;Zwolle;52.51469;6.08906;0;46;Diepte: MP-2,00m. Steigers.;;;;;;Rijkswaterstaat
+r8179;Jachthaven WV Roggebot Kampen;;Kampen;52.53396;5.85586;15;0;Diepte: MP-1,50m/MP-0,90m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r8180;Jachthaven Marina Monnickendam;;Monnickendam;52.46128;5.03986;550;0;Diepte: MP-2,20m.;;;;;brandstof;Rijkswaterstaat
+r8213;Jachthaven passantenhaven De Rijp;W.S.V. Eilandspolder;De Rijp;52.55779;4.85543;50;40;;0619407111;http://www.wsveilandspolder.nl;;;;Rijkswaterstaat en OpenStreetMap
+r8247;Jachthaven Fort H. Muiden;;Muiden;52.32704;5.06572;20;0;;;;;;;Rijkswaterstaat
+r8259;Jachthaven Houtribhaven Lelystad;;Lelystad;52.53486;5.43680;400;50;"Diepte haven MP-3,30m/MP-2,20m.; WV Lelystad en Deko Marine";;;;;;Rijkswaterstaat en OpenStreetMap
+r8266;Jachthaven Marina Kats;Jachthaven/-werf Kats;Kats;51.57315;3.89106;108;6;Diepte: NAP-5,70m./NAP-2,2m.;0113600270;https://www.vdrest.nl/topmenu/jachthaven-werf-kats.htm;nautic@vdrest.nl;;;Rijkswaterstaat en OpenStreetMap
+r8313;Jachthaven landbouwhaven Kortgene;;Kortgene;51.55197;3.80830;30;0;Diepte: MP-3,3m/Mp-1,9m;;;;;;Rijkswaterstaat
+r8459;Jachthaven WV Onrust Den Helder;;Den Helder;52.94960;4.78133;110;4;Diepte: KP-1,5m/KP-3,0m.;;https://www.wsvonrust.nl;;;;Rijkswaterstaat en OpenStreetMap
+r8491;Jachthaven watertorenhaven Rotterdam;;Rotterdam;51.91116;4.51618;10;0;Diepte: NAP-2,40m/NAP-1,30m.;;;;;;Rijkswaterstaat
+r8542;Jachthaven passantenhaven Mounehiem;;Birdaard;53.29573;5.88193;0;18;;0519332342;https://campinghavenburdaard.nl/;tollenaarmolenmeel@ziggo.nl;;wifi;Rijkswaterstaat en OpenStreetMap
+r8629;Jachthaven Watersportbedrijf Scharloo Waspik;;Waspik;51.69420;4.94505;175;25;Boxen.;;;;;;Rijkswaterstaat
+r8674;Jachthaven WSV Heinenoord;Watersportvereniging Heinenoord;Heinenoord;51.83055;4.47186;21;0;Diepte: NAP-0,85m.;0186603676;;;;;Rijkswaterstaat en OpenStreetMap
+r8710;Jachthaven WV Blesserbrug De Blesse;;De Blesse;52.85750;6.02167;40;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r8714;Jachthaven Jonkman Sassenheim;;Sassenheim;52.22017;4.54364;450;10;Diepte: KP-1,60m.;0252211583;https://www.jachthavenjonkman.nl;info@jachthavenjonkman.nl;;;Rijkswaterstaat en OpenStreetMap
+r8770;Jachthaven Watersportbedrijf De Graaff Dordrecht;;Dordrecht;51.81706;4.69063;175;0;Diepte: NAP-1,50m. Steigers.;;;;;;Rijkswaterstaat
+r8778;Jachthaven WSV Goeree Ouddorp;;Ouddorp;51.79591;3.93309;119;10;Diepte: MP-2,0m/MP-1,9m.;;;;;;Rijkswaterstaat
+r8827;Jachthaven Moerman Brielle;;Brielle;51.90707;4.17093;12;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r8851;Jachthaven Het Realeneiland Amsterdam;;Amsterdam;52.38816;4.89091;80;1;Steigers.;;;;;;Rijkswaterstaat
+r8913;Jachthaven Twellegea Amsterdam;Het Jacht;Amsterdam;52.38952;4.93948;70;10;Steigers (drijvend) en boxen.;0643125667;https://hetjacht.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r8972;Jachthaven Jacobswoude Woubrugge;;Woubrugge;52.16296;4.64107;50;5;;;;;;;Rijkswaterstaat
+r9060;Jachthaven Klein Zwitserland Burgum;;Burgum;53.19182;6.04092;0;25;;;;;;;Rijkswaterstaat
+r9065;Jachthaven De Driesprong Munnekeburen;;Munnekeburen;52.86357;5.85228;100;0;;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r9106;Jachthaven Wommels;Jachthaven de Appelhof;Wommels;53.10997;5.58651;0;20;;;;;;toilet,vuilwater;Rijkswaterstaat en OpenStreetMap
+r9128;Jachthaven Koninklijke Yacht Club Gent;;Gent (B);51.11943;3.75626;76;8;Brug (dr) over haven, hoogte KP+4,5m, wijdte 15,39m. Diepte: KP-4,5m/KP-2,5m.;;;;;;Rijkswaterstaat
+r9150;Jachthaven Kreeksehaven Rotterdam;;Rotterdam;51.89893;4.53956;104;0;;;;;;;Rijkswaterstaat
+r9226;Jachthaven WSV Gelre Zutphen;;Zutphen;52.13819;6.19104;75;40;Steigers en boxen.;0575519580;https://jachthavenzutphen.nl;havenmeester@jachthavenzutphen.nl;;;Rijkswaterstaat en OpenStreetMap
+r9237;Jachthaven Beau Rivage Zevenhoven;;;52.18308;4.83875;15;0;;;;;;;Rijkswaterstaat
+r9385;Jachthaven ZV De Onderlinge Zaanse Schans;;Zaanse Schans;52.46934;4.82022;160;0;;;https://www.zvdeonderlinge.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r9455;Jachthaven Vistlust Oijen;;Oijen;51.82346;5.50951;25;0;Steigers.;;;;;;Rijkswaterstaat
+r9619;Jachthaven De Beer Hasselt;;;52.58681;6.09396;0;20;;;;;;;Rijkswaterstaat
+r9729;Jachthaven Waterscouting Beatrix Hatenboer;;Hatenboer;51.19131;5.96847;10;0;Diepte: SP-3,00m=NAP+13,85m. Steigers.;;;;;;Rijkswaterstaat
+r9829;Jachthaven Marina Kamperland;Uithaven Marina;Kamperland;51.56550;3.69931;150;0;Diepte: MP-1,8m/MP-1,5m. Steiger.;0113371051;https://www.uithaven-kamperland.nl;info@uithaven-marina.nl;;;Rijkswaterstaat en OpenStreetMap
+r9842;Jachthaven WV Sliedrecht;;Sliedrecht;51.82041;4.80894;40;0;Diepte: NAP-2,00m. Boxen.;;;;;;Rijkswaterstaat
+r9895;Jachthaven Rheden;WSV De Engel;;52.01475;6.05196;200;0;;0623821329;https://www.wsvdeengel.nl;;;helling;Rijkswaterstaat en OpenStreetMap
+r9952;Jachthaven recreatiecentrum Mijnden;;Mijnden;52.20024;5.02912;350;15;;;;;;;Rijkswaterstaat
+r9972;Jachthaven 't Hoorntje Akersloot;;Akersloot;52.56337;4.74411;40;0;;;;;;;Rijkswaterstaat
+r9995;Jachthaven Olympia charters Warmond;;Warmond;52.19120;4.50295;30;0;;;;;;;Rijkswaterstaat
+r10038;Jachthaven Kaagdorp Kaag;Jachthaven De Kaag;Kaag;52.21809;4.56453;356;4;Diepte: KP-1,85m.;;https://www.jachthavenkaagdorp.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r10057;Jachthaven passantenhaven 2 Sneek;;Sneek;53.02958;5.67280;0;40;;;;;;;Rijkswaterstaat
+r10201;Jachthaven WSV Het Oude Maasje Waspik;;;51.70656;4.94399;300;20;;0416312850;https://jachthaven-oudemaasje.nl/;info@toudemaasje.nl;;helling;Rijkswaterstaat en OpenStreetMap
+r10247;Jachthaven 't Verloren Eind Spijkerboor;;;52.53968;4.83461;14;0;;;https://www.verloreneind.nl/;;;stroom;Rijkswaterstaat en OpenStreetMap
+r10273;Jachthaven Rimare Sneek;;Sneek;53.02513;5.68489;20;0;Diepte: KP-2,00m/KP-0,30m.;;;;;;Rijkswaterstaat
+r10309;Jachthaven Eemnessersluis Eemnes;;Eemnes;52.24745;5.30402;37;0;Uitsluitend voor bewoners Eemnes;;;;;;Rijkswaterstaat en OpenStreetMap
+r10366;Jachthaven WV Hellevoetsluis;;Hellevoetsluis;51.82388;4.12878;140;0;Diepte: NAP-3,5m. Melden bij havenmeester. Steigers en boxen.;;;;;;Rijkswaterstaat
+r10393;Jachthaven Hoekstra bv Eernewoude;;Eernewoude;53.13287;5.94915;60;0;;;;;;;Rijkswaterstaat
+r10438;Jachthaven Eembrugge;;Eembrugge;52.21987;5.30727;160;0;;;;;;;Rijkswaterstaat
+r10545;Jachthaven Tiel;;;51.88402;5.44495;40;0;;;;;;;Rijkswaterstaat
+r10556;Jachthaven WSV De Schie Schiedam;;Schiedam;51.93471;4.40863;126;10;Diepte: KP-1,80m.;0681085577;https://deschiewsv.nl/;;;wifi;Rijkswaterstaat en OpenStreetMap
+r10692;Jachthaven Zaandam;;Zaandam;52.43689;4.82766;150;0;In haven Williampontbrug. Beweegbaar met automatische bediening. Toegang naar jachthaven Dukra.;;;;;;Rijkswaterstaat
+r10747;Jachthaven verkoophaven Prinsenland Dinteloord;;Dinteloord;51.64602;4.38702;40;0;;;;;;;Rijkswaterstaat
+r10760;Jachthaven Karperkuil Hoorn;;Hoorn;52.63962;5.06662;50;0;;;;;;helling;Rijkswaterstaat en OpenStreetMap
+r10863;Jachthaven De Meerkoet Echtenerbrug;;Echtenerbrug;52.87567;5.81643;60;0;;;;;;;Rijkswaterstaat
+r10879;Jachthaven Hillegom;;Hillegom;52.28945;4.58206;15;10;;;;;;;Rijkswaterstaat
+r11076;Jachthaven Hedel;;;51.74245;5.26660;55;0;;;;;;;Rijkswaterstaat
+r11113;JachthavenFluessenhaven Galamadammen;;Galamadammen;52.90048;5.46572;50;0;Diepte: KP-2,00m.;;;;;;Rijkswaterstaat
+r11199;Jachthaven De Landtong Stroobos;;Stroobos;53.23903;6.22378;5;40;Diepte: KP-2,00m/KP-1,00m.;;;;;brandstof;Rijkswaterstaat
+r11211;Jachthaven Marina Rijnsburg;;;52.19696;4.43257;130;0;;0714079682;https://marinarijnsburg.nl/;info@marinarijnsburg.nl;;;Rijkswaterstaat en OpenStreetMap
+r11436;Jachthaven havenaccomodatie Mallegat Oldemarkt;;Oldemarkt;52.82473;5.96932;30;40;Diepte: KP-1,8m.;;;;;;Rijkswaterstaat
+r11528;Jachthaven 't Hooge Holt Gramsbergen;;Gramsbergen;52.60726;6.67641;0;30;Diepte: KP-2,50m. Maximum ligtijd 90x24 uur.;;;;;;Rijkswaterstaat en OpenStreetMap
+r11569;Jachthaven WSV De Brug Almelo;;;52.36881;6.63903;52;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r11589;Jachthaven WSV Den Osse Brouwershaven;;Brouwershaven;51.74144;3.89194;475;20;Diepte: MP-2,80m/MP-5,0m. Steiger (drijvend).;0111691457;https://www.wsvdenosse.nl;havenkantoor@wsvdenosse.nl;31;toilet;Rijkswaterstaat en OpenStreetMap
+r11742;Jachthaven Gemeentelijke Buitenjachthaven Lemmer;;Lemmer;52.84168;5.70957;69;10;Diepte: KP-1,8m.;;;;;;Rijkswaterstaat
+r11756;Jachthaven Scheemda 1;;;53.17671;6.96808;9;0;;;https://www.jachthavenscheemda.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r11763;Jachthaven Watertuin;Watertuin;Watertuin;52.18689;4.54062;70;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r11770;Jachthaven Watersport Anja Grouw;;Grouw;53.09463;5.84674;20;0;;;;;;brandstof;Rijkswaterstaat
+r11776;Jachthaven WSV Almelo;Jachthaven AWV;Almelo;52.34951;6.61854;100;0;Diepte: KP-1,40m.;0546571455;https://www.awvalmelo.nl;info@awvalmelo.nl;;brandstof;Rijkswaterstaat en OpenStreetMap
+r11778;Jachthaven WV IJmond Velsen-Zuid;;Velsen-Zuid;52.42917;4.71375;243;10;Diepte: KP-1,20m.;;;;;brandstof,helling;Rijkswaterstaat en OpenStreetMap
+r11868;Jachthaven De Haaf Wolvega;Hulzinga Watersport;Wolvega;52.88318;5.99143;18;5;Jachtwerf, Diepte: KP-1,5m;;;;;;Rijkswaterstaat en OpenStreetMap
+r11872;Jachthaven Geysman Oostvoorne;;Oostvoorne;51.92928;4.10810;350;10;Diepte: MP-2,1m/MP-1,5m.;;;;;;Rijkswaterstaat
+r11900;Jachthaven Industriehavens 's-Hertogenbosch;;;51.70701;5.28190;87;7;;;;;;;Rijkswaterstaat
+r11946;Jachthaven Cnossen Leekstermeer;;Roden;53.18041;6.42313;200;10;;;;;;stroom,vuilwater;Rijkswaterstaat en OpenStreetMap
+r11964;Jachthaven Unie van Watertoeristen Zevenhuizen;;Zevenhuizen;52.00580;4.55975;30;0;Diepte: BP-1,80m. Uitsluitend voor leden Unie van Watertoeristen.;;;;;;Rijkswaterstaat
+r12081;Jachthaven Yacht Charter Urk;;Urk;52.65760;5.62802;18;0;;;;;;;Rijkswaterstaat
+r12123;Jachthaven De Rietschoof Aalst;;Aalst;51.77545;5.12698;60;10;Diepte: NAP-1,80m.;;;;;;Rijkswaterstaat
+r12131;Jachthaven passantenhaven Ouderkerk aan de Amstel;;Ouderkerk aan de Amstel;52.29680;4.90131;0;10;Diepte: KP-0,50m. Max. 72 uur.;;;;;;Rijkswaterstaat
+r12152;Jachthaven Nautilus Maritiem Sneek;;Sneek;53.02573;5.68355;15;0;Diepte: KP-2,00m/KP-1,00m.;;;;;;Rijkswaterstaat
+r12167;Jachthaven WSV De Gouden Ham Maasbommel;;;51.82098;5.54533;150;10;;0487562364;https://www.wsvdegoudenham.nl;;;;Rijkswaterstaat en OpenStreetMap
+r12313;Jachthaven Hoek bv Giethoorn;;Giethoorn;52.72184;6.07719;55;0;Diepte: KP-1,50m/KP-1,40m. Steigers en boxen.;0521362022;https://www.jachthavenhoek.nl;;;;Rijkswaterstaat en OpenStreetMap
+r12418;Jachthaven Zuiderspuihaven Gemeente Voorne aan Zee;;;51.90626;4.16798;50;0;;;;;;;Rijkswaterstaat
+r12434;Jachthaven Zwartkruis Noardburgum;;Noardburgum;53.22204;6.03267;250;10;;0511465170;https://www.zwartkruis.nl;info@zwartkruis.nl;;helling,brandstof;Rijkswaterstaat en OpenStreetMap
+r12498;Jachthaven WSV Bru Bruinisse;;Bruinisse;51.66837;4.08952;156;0;Diepte: MP-4,0m/MP-1,0m. Steigers en boxen.;0646140228;https://www.wsvbru.nl/;;;helling;Rijkswaterstaat en OpenStreetMap
+r12642;Jachthaven De Rensel Winschoten;;Winschoten;53.14281;7.04692;40;60;;;;;;;Rijkswaterstaat
+r12653;Jachthaven passantenhaven Leiden;Passantenhaven;Leiden;52.16125;4.50252;0;50;;0715165165;https://gemeente.leiden.nl;;;;Rijkswaterstaat en OpenStreetMap
+r12719;Jachthaven Schippershaven Zaandam;;Zaandam;52.43689;4.82766;80;0;In haven Williampontbrug. Beweegbaar met automatische bediening. Toegang naar jachthaven Dukra.;;;;;;Rijkswaterstaat
+r12743;Jachthaven passantenhaven AKV Alkmaar;;Alkmaar;52.63454;4.74841;0;30;Halverwege een ophaalbrug, wijdte 6m, hoogte gesloten stand KP+2,08m. Max. diepgang 3,0 m., max. lengte 10 m.;;;;;;Rijkswaterstaat
+r12815;Jachthaven Hellevoetsluis;;Hellevoetsluis;51.82392;4.13432;14;0;Diepte: KP-3,0m. Meldplicht.;;;;;;Rijkswaterstaat
+r12903;Jachthaven Maasbrachter Watersportvereniging Maasbracht;;Maasbracht;51.14021;5.87055;55;0;Boxen en steigers. Diepte: SP-4,00m=NAP+16,80m.;;https://maasbrachterwv.nl/;;;kraan;Rijkswaterstaat en OpenStreetMap
+r12934;Jachthaven jachtwerf Woudwetering Woubrugge;;Woubrugge;52.17302;4.63667;60;10;;;http://www.jachthavenwoudwetering.nl;;;;Rijkswaterstaat en OpenStreetMap
+r13060;Jachthaven sporthaven Hilversum;;Hilversum;52.22133;5.14002;58;0;;;;;;;Rijkswaterstaat
+r13073;Jachthaven WSV Kamperland;;Kamperland;51.55815;3.69095;265;0;Diepte: MP-2,0m/MP-1,6m.;;;;;brandstof;Rijkswaterstaat
+r13153;Jachthaven WSV De Zwaaikom Waalwijk;;;51.71014;5.05629;18;0;;0416330096;http://www.wsvwaalwijk.nl/index.htm;info@wsvwaalwijk.nl;;;Rijkswaterstaat en OpenStreetMap
+r13259;Jachthaven WSV Noorderklip Lage Zwaluwe;;Lage Zwaluwe;51.71557;4.69329;40;0;Steigers.;;;;;;Rijkswaterstaat
+r13306;Jachthaven passantenhaven Sliedrechtse Biesbosch;;Sliedrechtse Biesbosch;51.80496;4.76464;0;15;;;;;;;Rijkswaterstaat
+r13419;Jachthaven Burgumerdaam Bergum;W.S.V. Bergumermeer;Bergum;53.18675;5.99433;250;25;;;https://www.wsvbergumermeer.nl;;;douche,helling,stroom,toilet,vuilwater,wasmachine,water,wifi,brandstof;Rijkswaterstaat en OpenStreetMap
+r13489;Jachthaven 't Leuken Bergen;;'t Leuken;51.56713;6.06477;400;20;Steigers. Diepte: SP-5,00m=NAP+5,85m.;;;;;;Rijkswaterstaat
+r13504;Jachthaven De Drait Drachten;;Drachten;53.10293;6.04259;0;50;;;;;;;Rijkswaterstaat en OpenStreetMap
+r13643;Jachthaven Nieuwe Haven Marken;;Marken;52.45832;5.10023;56;0;Diepte MP--2,00m / lengte kades 150m;;;;;;Rijkswaterstaat
+r13646;Jachthaven Lockhorst Warmond;;Warmond;52.19153;4.49973;50;0;Diepte: KP-1,70m.;;https://www.lockhorst.nl;;;;Rijkswaterstaat en OpenStreetMap
+r13676;Jachthaven WSV Overschie Rotterdam;;Rotterdam;51.93570;4.45688;55;0;Diepte: KP-1,50m.;;;;;helling;Rijkswaterstaat en OpenStreetMap
+r13740;Jachthaven Middelharnis;Watersportvereniging Flacquee;Middelharnis;51.76093;4.16767;83;6;;;https://wvflacquee.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r13742;Jachthaven Roei- en Zeilvereniging Jason 1 Arnhem;;Arnhem;51.97065;5.92772;175;0;Steigers en boxen.;0613870889;https://zmjason.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r13803;Jachthaven Hemmeland;;Monnickendam;52.46246;5.04256;630;0;Diepte: MP-2,30m.;;;;;;Rijkswaterstaat
+r13908;Jachthaven WSV Nigtevecht;;Nigtevecht;52.27315;5.02284;25;0;;;;;;;Rijkswaterstaat
+r13937;Jachthaven zeilschool Balk;;;52.90191;5.59086;40;0;;0651150589;;;;;Rijkswaterstaat en OpenStreetMap
+r13981;Jachthaven gemeentelijke passantenhaven Grouw;;Grouw;53.09376;5.84631;95;55;;;;;;;Rijkswaterstaat
+r14260;Jachthaven Lok Zwartsluis;;Zwartsluis;52.64774;6.08745;12;2;Diepte: MP-1,60m. Keersluis bij invaart.;;;;;;Rijkswaterstaat
+r14290;Jachthaven WV De Waterkering Amsterdam;;Amsterdam;52.39660;4.92225;25;0;;;;;;;Rijkswaterstaat
+r14346;Jachthaven Gemeente Almere;;Almere;52.33402;5.22340;0;23;;;;;;;Rijkswaterstaat
+r14405;Jachthaven Nieuwolda;;Nieuwolda;53.24565;6.97667;29;4;Steigers en boxen.;;;;;;Rijkswaterstaat
+r14423;Jachthaven Heerewaarden;;;51.82243;5.40326;40;0;;;;;;;Rijkswaterstaat
+r14596;Jachthaven Van Leest scheepsbouw Warmond;;;52.19130;4.50281;40;0;;;;;;;Rijkswaterstaat
+r14663;Jachthaven Moerdijk;;;51.68987;4.61276;20;0;;;;;;;Rijkswaterstaat
+r14744;Jachthaven Hoora Watersport Heeg;;Heeg;52.96777;5.61220;60;0;;;https://hoora.nl;;;stroom,vuilwater;Rijkswaterstaat en OpenStreetMap
+r14764;Jachthaven Wassenaar;;Wassenaar;52.14374;4.40358;10;0;;;;;;;Rijkswaterstaat
+r14951;Jachthaven passantenhaven Wijhe;Passantenhaven Wijhe;Wijhe;52.38682;6.12690;0;31;Diepte: NAP-0,90m. Steigers en boxen.;0610109696;https://www.deloswalwijhe.nl/passantenhaven;;;;Rijkswaterstaat en OpenStreetMap
+r15061;Jachthaven De Veenhoop;;De Veenhoop;53.09846;5.94531;200;20;Twee invaarten.;;;;;;Rijkswaterstaat
+r15085;Jachthaven Dirkse Watersport Hilversum;;Hilversum;52.22135;5.14138;30;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r15094;Jachthaven Noorderhaven Harlingen;;;53.17567;5.41586;30;0;;0653846734;https://jachthavenleeuwenbrug.nl/;havenmeester@jachthavenleeuwenbrug.nl;;;Rijkswaterstaat en OpenStreetMap
+r15113;Jachthaven WV Stevensweert;;Stevensweert;51.13581;5.84523;423;20;Diepte: SP-3,0m=NAP+17,80m.;;;;;;Rijkswaterstaat
+r15150;Jachthaven WV Voorhaven Rotterdam;;;51.90637;4.44834;35;5;;;;;;;Rijkswaterstaat
+r15170;Jachthaven WV Onklaar Anker Amsterdam;;Amsterdam;52.33106;4.82976;135;0;;0681211695;https://www.onklaaranker.nl/;havenmeesteronklaaranker@gmail.com;;;Rijkswaterstaat en OpenStreetMap
+r15232;Jachthaven Bedstee Deeneplaat;;Deeneplaat;51.73924;4.73846;0;4;;;;;;;Rijkswaterstaat
+r15285;Jachthaven Lauwersgat 2 Lauwersoog;;Lauwersoog;53.39561;6.21554;0;59;Steigers en boxen / Afgesloten sinds 1 - 2002;;;;;;Rijkswaterstaat
+r15294;Jachthaven ZK 86 Zoutkamp;;Zoutkamp;53.33700;6.29745;5;8;Steigers en boxen.;;;;;;Rijkswaterstaat
+r15356;Jachthaven Katwijk aan den Rijn;;;52.20531;4.41355;271;0;;;https://www.jachthavenkatwijk.nl/;havenmeester@jachthaven-katwijk.nl;;restaurant;Rijkswaterstaat en OpenStreetMap
+r15389;Jachthaven Terra Nautic & Dieselcentrum Zwartsluis;;Zwartsluis;52.64568;6.08567;40;10;Diepte: MP-1,60m.;;;;;;Rijkswaterstaat
+r15433;Jachthaven KZV Neptunus 2 Delfzijl;;Delfzijl;53.32862;6.93011;40;0;Diepte: NAP-9,10m. Steigers (drijvend) en boxen.;0596616560;http://www.mbv-abeltasman.nl/index.php/nl/;secretaris@mbv-abeltasman.nl;;;Rijkswaterstaat en OpenStreetMap
+r15512;Jachthaven Echtenerbrug;;;52.87250;5.82542;35;10;;;;;;;Rijkswaterstaat
+r15734;Jachthaven Kadoelenwerf Amsterdam;;;52.41052;4.90450;41;0;;;https://www.kadoelenwerf.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r15760;Jachthaven Maasbommel;;;51.82343;5.54711;210;10;;;;;;;Rijkswaterstaat
+r15779;Jachthaven Lunegat Kollum;;Kollum;53.31856;6.16830;380;30;Diepte: MP-1,4m/MP-2,4m.;;https://www.lunegat.nl;;;brandstof,douche,helling,kraan,stroom,toilet,vuilwater,wifi;Rijkswaterstaat en OpenStreetMap
+r15861;Jachthaven recreatiehaven Veendiep Bellingwolde;;Bellingwolde;53.09936;7.13845;40;0;Steigers en boxen.;0855008880;https://www.jachthaven.nl/groningen/jachthaven-veendiep-vriescheloo;;;;Rijkswaterstaat en OpenStreetMap
+r15867;Jachthaven vluchthaven Lemmer;;;52.84129;5.70994;43;0;;0514560880;https://www.defryskemarren.nl/haven-lemmer/;info@jachthavenlemmer.nl;;stroom,toilet,vuilwater;Rijkswaterstaat en OpenStreetMap
+r15903;Jachthaven atersportcentrum Koalite Woudsend;;Woudsend;52.94414;5.64005;125;15;;;;;;;Rijkswaterstaat
+r15934;Jachthaven Feenstra Wartena;;Wartena;53.15048;5.88329;20;0;Diepte: KP-1,30m/KP-0,60 meter.;;;;;;Rijkswaterstaat en OpenStreetMap
+r15990;Jachthaven WV Lisse;;Lisse;52.24860;4.56754;150;10;Diepte: KP-1,50m.;;;;;;Rijkswaterstaat
+r16028;Jachthaven WSV Tergracht Birdaard;;;53.28535;5.84830;12;0;;;;;;;Rijkswaterstaat
+r16086;Jachthaven Lengers Yachts Muiden;;;52.33317;5.07037;15;0;;;https://jachthavenmuiden.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r16095;Jachthaven WSV Alphen aan den Rijn;WSV Alphen aan den Rijn;Alphen aan den Rijn;52.15437;4.64394;90;10;;;https://www.wvalphen.nl;;;;Rijkswaterstaat en OpenStreetMap
+r16129;Jachthaven De Val Hoedekenskerke;Jachthaven Hoedekenskerke;Hoedekenskerke;51.41982;3.91556;30;0;Bij laagwater droogvallende haven, met een diepgang van 1m bereikbaar van 2. 1/2 u voor tot 3 u na hoogwater.;0113450101;https://www.jachthavenhoedekenskerke.nl/;wsvdeval@gmail.com;;douche,helling,stroom,toilet,water;Rijkswaterstaat en OpenStreetMap
+r16157;Jachthaven Dubbeldam Schelluinen;;;51.83797;4.92510;60;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r16213;Jachthaven 1 KWV De Kaag Warmond;;Warmond;52.19672;4.53583;40;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r16265;Jachthaven KNZ & RV Muiden;;Muiden;52.33406;5.06976;145;10;;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r16324;Jachthaven Kogelhaven Brielle;;Brielle;51.93011;4.14325;22;8;Diepte: MP-1,1m.;;;;;;Rijkswaterstaat
+r16327;Jachthaven Schuttevaerhaven Sneek;;;53.02446;5.68834;25;0;;;;;;;Rijkswaterstaat
+r16334;Jachthaven De Oude Haven WSV Kuinre;;Kuinre;52.78704;5.83902;52;0;Diepte: KP-1.2m;;;;;;Rijkswaterstaat
+r16345;Jachthaven Gemeentelijke Binnenhaven Lemmer;;Lemmer;52.84840;5.69408;400;0;Drie invaarten. Diepte: KP-1,8m. Steiger en boxen.;;;;;douche,toilet;Rijkswaterstaat en OpenStreetMap
+r16389;Jachthaven Stavenisse;;Stavenisse;51.58964;4.01225;173;7;Diepte: NAP-2,4m./NAP-2,1m.;;;;;;Rijkswaterstaat
+r16417;Jachthaven W van Suwald;;Bergum;53.18597;6.00233;15;35;;;;;;;Rijkswaterstaat
+r16440;Jachthaven Flevo Marina Lelystad;;Lelystad;52.55810;5.45854;1150;50;Diepte: MP-3,80 m/MP-2,50 m.;;;;;brandstof;Rijkswaterstaat
+r16444;Jachthaven Hellingshaven Grouw;;Grouw;53.09852;5.84262;0;50;;0653151298;https://www.grou.nl/haveninformatie;;;douche,toilet;Rijkswaterstaat en OpenStreetMap
+r16583;Jachthaven Ossenzijl;;Ossenzijl;52.81131;5.91634;8;0;;;;;;;Rijkswaterstaat
+r16774;Jachthaven jachtwerf Oostwatering;;Veere;51.55839;3.65031;560;10;Diepte: MP-3,8m/MP-1,8m;0118501665;https://www.oostwatering.nl/;info@oostwatering.nl;;douche,stroom,toilet,water,winkel;Rijkswaterstaat en OpenStreetMap
+r16821;Jachthaven WSV De Vijfsluizen;;Zwartewaal;51.88148;4.22693;190;0;Diepte: MP-2,5m/MP-1,5m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r17137;Jachthaven S. de Jong Wartena;;Wartena;53.15049;5.88474;15;0;Diepte: KP-1,70m/KP-1,00 meter.;;;;;;Rijkswaterstaat
+r17157;Jachthaven De Zeilhoek Katwoude;;Katwoude;52.46262;5.04289;150;20;Diepte: MP-1,90m.;0299651463;https://www.dezeilhoek.nl;info@dezeilhoek.nl;;;Rijkswaterstaat en OpenStreetMap
+r17183;Jachthaven Haven De Drait links Drachten;;Drachten;53.10157;6.04557;240;10;;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r17221;Jachthaven Krouwelaar Breda;;;51.60758;4.75901;24;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r17275;Jachthaven Marina West Den Oever;;Den Oever;52.92370;5.04239;207;10;Diepte: MP-2,40m.;;;;;;Rijkswaterstaat
+r17276;Jachthaven WV Montfoort;WSV Montfoort;Montfoort;52.04473;4.94458;25;0;Alleen toegang voor leden.;;;;;;Rijkswaterstaat en OpenStreetMap
+r17319;Jachthaven WSV De Schelde Bergen op Zoom;;Bergen op Zoom;51.50017;4.27181;120;5;Steigers en boxen. Diepte: MP-2,5m.;;https://www.wvdeschelde.nl;;;brandstof,douche,helling,kraan,stroom,toilet,vuilwater,water,wifi;Rijkswaterstaat en OpenStreetMap
+r17323;Jachthaven Gebr. Visch cv Warmond;;;52.19824;4.51060;170;15;;;;;;brandstof;Rijkswaterstaat
+r17396;Jachthaven Harlingen (Noorderhaven);;Harlingen;53.17573;5.41870;0;25;;0653846734;https://jachthavenleeuwenbrug.nl/;havenmeester@jachthavenleeuwenbrug.nl;;;Rijkswaterstaat en OpenStreetMap
+r17485;Jachthaven Zuiderspuihaven 2 Brielle;;;51.90167;4.16654;129;0;;;;;;;Rijkswaterstaat
+r17520;Jachthaven De Blieken Grouw;;Grouw;53.09784;5.83875;30;6;;;;;;brandstof;Rijkswaterstaat
+r17536;Jachthaven Eemdijk;;Eemdijk;52.25606;5.32908;19;0;;;;;;;Rijkswaterstaat
+r17541;Jachthaven Westerdijk & Zn Eernewoude;;Eernewoude;53.13235;5.94802;225;50;;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r17735;Jachthaven Vollenhove;;Vollenhove;52.68129;5.94658;35;0;Diepte: MP-3,50m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r17868;Jachthaven Het Goese Sas / Hansa Wilhelminadorp;;Wilhelminadorp;51.53886;3.92894;305;0;Diepte: KP-3,1m/KP-1,3m.;0113223944;https://www.hansawatersport.nl/;info@hansawatersport.nl;;winkel,brandstof;Rijkswaterstaat en OpenStreetMap
+r17914;Jachthaven De Ankerplaats Kortenhoef;;Kortenhoef;52.22622;5.08506;25;2;3 invaarten.;;;;;;Rijkswaterstaat
+r17978;Jachthaven Huizer Marina bv Huizen;;Huizen;52.30907;5.24449;70;0;;;;;;;Rijkswaterstaat
+r17981;Jachthaven Zonjee Uitgeest;;Uitgeest;52.52933;4.72249;80;0;Diepte: KP-2,20/KP-1,20.;;;;;;Rijkswaterstaat
+r18057;Jachthaven Linssen Yachts Maasbracht;;Maasbracht;51.15345;5.89184;50;0;;;;;;;Rijkswaterstaat
+r18215;Jachthaven Harderhaven Zeewolde;;;52.36870;5.61450;200;0;;;;;;;Rijkswaterstaat
+r18324;Jachthaven Westeinde Meppel;;Meppel;52.69554;6.18032;265;33;Diepte: MP-2,0m/MP-1,7m. Steigers en Boxen.;;;;;;Rijkswaterstaat
+r18363;Jachthaven camping Meerwijck Kropswolde;;Kropswolde;53.14588;6.68777;172;25;Steigers en boxen.;;;;;helling;Rijkswaterstaat en OpenStreetMap
+r18496;Jachthaven Faber Workum;;;52.97113;5.43217;20;0;;;;;;;Rijkswaterstaat
+r18609;Roei- en zeilvereniging Daventria;;Deventer;52.26678;6.12659;20;0;Diepte: NAP-1,0m. Steigers en boxen.;0570618441;https://www.daventria.com/;info@daventria.com;;;Rijkswaterstaat en OpenStreetMap
+r18616;Jachthaven Den Bommel;;;51.72278;4.28428;110;0;;;;;;;Rijkswaterstaat
+r18669;Jachthaven Dintelmond;;Dinteloord;51.64769;4.38456;360;0;Diepte: KP-2,80m/KP-3,30m. Steigers (drijvend) en boxen. Melden op havenkantoor.;0167522894;https://www.dintelmond.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r18899;Jachthaven De Vlietopper Voorschoten;;;52.12525;4.46168;390;10;;0715611989;https://www.wvleidschendam.nl/jachthaven-vlietopper;haven@wvleidschendam.nl;;helling;Rijkswaterstaat en OpenStreetMap
+r18936;Jachthaven camping 't Loo Cuijk;Watersportcamping 't Loo;Cuijk;51.75343;5.82892;80;0;Steigers. Diepte: SP-3,50m=NAP+4,00m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r19273;Jachthaven Langeberg Nieuwebrug;;Nieuwebrug;52.98894;5.88176;80;10;jachtwerf, Diepte: KP-1,3m.;;;;;;Rijkswaterstaat
+r19302;Jachthaven Hoogvliet;WSV Hoogvliet;Hoogvliet;51.86103;4.34176;49;0;Diepte: NAP-1,60m/NAP-1,20m.;0104723758;https://www.wsvhoogvliet.nl/index.html;info@wsvhoogvliet.nl;;;Rijkswaterstaat en OpenStreetMap
+r19337;Jachthaven d' Oerhaal Grouw;;Grouw;53.09841;5.83952;45;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r19385;Jachthaven J.P. Yachts & Boats Hellevoetsluis;;Hellevoetsluis;51.82550;4.13559;40;0;Diepte: KP-3,0m.;;;;;;Rijkswaterstaat
+r19393;Jachthaven Oosterhout;;;51.65157;4.84607;125;10;;;;;;;Rijkswaterstaat
+r19457;Jachthaven Aquanaut Sneek;;Sneek;53.02740;5.66467;70;25;Diepte: KP-3,00m.;0515412253;https://www.aquanaut.nl/;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r19499;Jachthaven 2e Haven Scheveningen;;;52.09719;4.26735;25;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r19600;Jachthaven Watersportvereniging Ouder-Amstel Ouderkerk;;Ouderkerk;52.29503;4.91475;50;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r19633;Jachthaven Zwaaikom Leek;Nienoord Haven;Leek;53.16467;6.39557;60;15;;;;;;douche,helling,stroom,toilet,vuilwater;Rijkswaterstaat en OpenStreetMap
+r19704;Jachthaven Aquacamping Robbenoord;Passantenhaven Het Bos Roept;;52.89973;5.01704;0;30;;;;;;;Rijkswaterstaat en OpenStreetMap
+r19828;Jachthaven Natte Dok Den Helder;Jachthaven Willemsoord;Den Helder;52.96049;4.77283;75;25;Diepte: KP-7,00m.;;https://www.jachtwerfwillemsoord.nl/;;;vuilwater,brandstof;Rijkswaterstaat en OpenStreetMap
+r19829;Jachthaven 't Neckerhop Neck;;Neck;52.50991;4.92606;33;22;WSV 't Neckerhop;;https://www.neckerhop.nl/index.html;;;restaurant;Rijkswaterstaat en OpenStreetMap
+r19832;Jachthaven De Stuw Amersfoort;;Amersfoort;52.16514;5.37635;30;0;Diepte: MP-2m/MP-4m;;https://jachthavendestuw.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r19914;Jachthaven De Ankerplaats 2 Kortenhoef;;Kortenhoef;52.22622;5.08506;10;0;3 invaarten.;;;;;;Rijkswaterstaat
+r19917;Jachthaven Slikkendam;;Slikkendam;52.15422;4.85597;30;0;Diepte: PP-1,60m.;;;;;;Rijkswaterstaat
+r20004;Jachthaven Gicom Ketelhaven;;;52.57474;5.75628;30;0;;;;;;brandstof;Rijkswaterstaat
+r20013;Jachthaven Roggebot Roggebotsluis;;Roggebotsluis;52.54704;5.85700;65;5;Diepte: MP-2,10m/MP-1,60m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r20025;Jachthaven Watersport Vereniging Franeker;;Franeker;53.18064;5.53464;200;4;;0622069403;https://www.franekerwatersportvereniging.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r20036;Jachthaven passantenhaven 2 Cuijk;;Cuijk;51.75331;5.82618;0;10;Steigers. Diepte: SP-3,50m=NAP+4,00m.;;;;;;Rijkswaterstaat
+r20085;Jachthaven De Kalkovens Kampen;;;52.56924;5.91700;22;4;;;;;;;Rijkswaterstaat
+r20126;Jachthaven Speedline Heerenveen;;;52.98186;5.89129;55;20;;;;;;;Rijkswaterstaat
+r20128;Jachthaven Krekelberg Nautic Roermond;;Roermond;51.18796;5.97084;0;10;Boxen. Diepte: SP-2,00m=NAP+14,85m/SP-1,00m=NAP+15,85m.;;;;;brandstof;Rijkswaterstaat
+r20137;Jachthaven Cornelis Douweskanaal Oost Amsterdam;;Amsterdam;52.40098;4.89963;55;0;;;;;;;Rijkswaterstaat
+r20181;Jachthaven Liberty Maritime bv Lelystad;;Lelystad;52.49693;5.42879;50;0;;;;;;;Rijkswaterstaat
+r20208;Jachthaven WV Vlaardingen;;;51.90555;4.34602;70;30;;;https://www.wsvvlaardingen.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r20259;Jachthaven Verduin Akersloot;;Akersloot;52.56690;4.74370;40;0;;;;;;;Rijkswaterstaat
+r20296;Jachthaven Terra Nautic Zwolle;;Zwolle;52.53581;6.14594;80;10;;;;;;;Rijkswaterstaat en OpenStreetMap
+r20330;Jachthaven WSV De Vrije Liggers Schiedam;;;51.92628;4.40928;60;5;;;;;;;Rijkswaterstaat
+r20340;Jachthaven passantenhaven Oirschot;Passantenhaven Oirschot;Oirschot;51.50132;5.32004;0;15;Max. 5 ligdagen.;;;;;;Rijkswaterstaat en OpenStreetMap
+r20353;Jachthaven WSV Uno Rotterdam;;;51.94609;4.49177;50;0;;;;;;;Rijkswaterstaat
+r20412;Jachthaven WV Maas en Waal Heumen;;Heumen;51.76013;5.84001;92;2;Diepte: SP-1,60m=NAP+5,90m/SP-1,40m=NAP+6,10m. Steigers.;;https://www.wsvmaasenwaal.nl;;;;Rijkswaterstaat en OpenStreetMap
+r20479;Jachthaven Zuiderkluft Giethoorn;;Giethoorn;52.72014;6.07731;0;100;Diepte: KP-2,0m. Boxen.;0653624010;https://havensweerribbenwieden.nl/giethoorn/;;;douche,stroom,toilet,vuilwater,wifi;Rijkswaterstaat en OpenStreetMap
+r20505;Jachthaven Prins Mauritshaven Wessem;;;51.15785;5.88502;30;0;;;;;;;Rijkswaterstaat
+r20845;Jachthaven Andel;;;51.78471;5.06124;15;0;;;;;;;Rijkswaterstaat
+r21017;Jachthaven WSC Strand Horst Harderwijk;;Harderwijk;52.31877;5.55804;500;50;Diepte:MP-3,70m/ MP-1,90m.;0341561333;https://www.strandhorst.com/;haven@strandhorst.com;;brandstof;Rijkswaterstaat en OpenStreetMap
+r21030;Jachthaven Watersport Centrum Andijk;;Andijk;52.74588;5.18055;580;100;;0228593075;https://www.jachthavenandijk.nl/jachthaven/camperplaatsen/;info@jachthaven.nl;31;brandstof;Rijkswaterstaat en OpenStreetMap
+r21043;Jachthaven Kuiper bv Giethoorn;;Giethoorn;52.72221;6.07717;80;0;Steigers en boxen.;;;;;;Rijkswaterstaat
+r21154;Jachthaven Wurth & Zn Rotterdam;;Rotterdam;51.94481;4.48698;25;0;Diepte: KP-1,80m.;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r21216;Jachthaven De Weerribben Oldemarkt;;Oldemarkt;52.82552;5.96834;15;0;;;;;;brandstof;Rijkswaterstaat
+r21289;Jachthaven Schipperskwartier Wildervank;;Wildervank;53.08616;6.86733;30;0;Steigers en boxen.;0598616315;https://www.schipperskwartier.nl/index.html;info@schipperskwartier.nl;;;Rijkswaterstaat en OpenStreetMap
+r21402;Jachthaven Wijkse ZV Trident Wijk en Aalburg;;Wijk en Aalburg;51.76090;5.13589;90;0;Diepte: NAP-1,60m.;;;;;;Rijkswaterstaat
+r21430;Jachthaven camping Seveningen;WSV het Koggeschip;Kampen;52.57739;5.91943;130;0;Diepte: MP-1,40m. Boxen.;;https://www.wsvhetkoggeschip.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r21566;Jachthaven WSV Brielle;;Brielle;51.91618;4.17255;57;0;Diepte: MP-2,0m/MP-1,0m.;;;;;;Rijkswaterstaat
+r21599;Jachthaven passantenhaven De Woudhaven De Woude;;;52.55332;4.77937;0;30;;;;;;;Rijkswaterstaat
+r21718;Jachthaven WSC Braassemmermeer Oude Wetering;;Oude Wetering;52.20283;4.64895;400;0;;;;;;;Rijkswaterstaat
+r21729;Jachthaven Skelpebank Workum;;;52.96713;5.42374;20;0;;;;;;;Rijkswaterstaat
+r21879;Jachthaven Zaanhaven Zaandam;;Zaandam;52.42483;4.83723;20;0;;0756151118;https://zaanhaven.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r21973;Jachthaven WSV Huibjesbrug Boven-Hardinxveld;;;51.83109;4.88361;80;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r22112;Jachthaven Reekers Watersportbedrijf Woudsend;;Woudsend;52.94399;5.64268;40;0;;;;;;;Rijkswaterstaat
+r22224;Jachthaven Muiden;;;52.32850;5.06738;25;0;;;;;;;Rijkswaterstaat
+r22330;Jachthaven Tebezo grond en wegenbouw Genemuiden;;Genemuiden;52.62960;6.04270;10;0;;;;;;;Rijkswaterstaat
+r22337;Jachthaven De Swaenenburght Halfweg;;;52.37923;4.75504;30;0;;;https://www.deswaenenburght.nl;;;;Rijkswaterstaat en OpenStreetMap
+r22439;Jachthaven De Welle Heerenveen;;Heerenveen;52.98154;5.88715;350;25;Diepte: KP-5,0m/KP-1,3m.;;;;;brandstof,helling;Rijkswaterstaat en OpenStreetMap
+r22447;Jachthaven Wargaster WSV Warga;Wergeaster Wettersport Feriening;Warga;53.14668;5.84513;50;0;;;https://www.wwswergea.nl;;;;Rijkswaterstaat en OpenStreetMap
+r22526;Jachthaven gemeentelijke haven Warns;;Warns;52.88481;5.40320;0;25;Liggeld verplicht.;;;;;;Rijkswaterstaat
+r22611;Jachthaven Marina oostelijk Den Oever;;Den Oever;52.92509;5.05033;120;0;;;;;;;Rijkswaterstaat
+r22689;Jachthaven Mulder Watersport bv Giethoorn;;Giethoorn;52.73799;6.07507;20;0;Diepte: KP-1,75m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r22795;Jachthaven It Soal Workum;;Workum;52.96536;5.42000;550;20;Diepte: MP-2,00m.;0515542937;https://www.itsoal.nl;marina@itsoal.com;;brandstof;Rijkswaterstaat en OpenStreetMap
+r22844;Jachthaven Stichting Waterrecreatie De Driesen Middelaar;;Middelaar;51.73113;5.91676;146;40;Steigers. Diepte SP-4,0m=NAP+3,5m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r22883;Jachthaven camping Roodehaan;;;53.32714;6.42419;24;7;;;;;;;Rijkswaterstaat en OpenStreetMap
+r22907;Jachthaven PV De Peilstok Vollenhove;;Vollenhove;52.66911;5.93298;50;0;Diepte: MP-2,50m.;;;;;;Rijkswaterstaat
+r23053;Jachthaven WSV Broekerhaven;;Broekerhaven;52.68666;5.25576;41;0;;;;;;;Rijkswaterstaat
+r23084;Jachthaven De Fuik Rotterdam;;Rotterdam;51.90610;4.48157;2;0;;;;;;;Rijkswaterstaat
+r23170;Jachthaven De Waterlelie Belt-Schutsloot;;;52.66652;6.05345;125;0;;;;;;;Rijkswaterstaat
+r23225;Jachthaven passantenhaven Vegelinsoord;;;53.00075;5.86545;8;14;;;;;;;Rijkswaterstaat
+r23239;Jachthaven Friese Hoek Lemmer bv Lemmer;;Lemmer;52.83682;5.70772;275;0;Diepte MP-2,50m/MP-1,80m.;0514568135;https://www.friesehoek.nl/;info@skipsmaritiem.nl;;brandstof;Rijkswaterstaat en OpenStreetMap
+r23252;Jachthaven By Knaap Ter Apel;Jachthaven de Runde;Ter Apel;52.87083;7.07462;70;30;Brug (v.) over invaart. Doorvaarthoogte: KP+2,9m. Steigers (drijvend).;0599850953;https://jachthaventerapel.nl;info@jachthaventerapel.nl;;helling;Rijkswaterstaat en OpenStreetMap
+r23254;Jachthaven Steenwijkerdiep Steenwijk;;Steenwijk;52.78424;6.08560;120;0;;0521520400;http://www.jachthavensteenwijkerdiep.nl;info@jachthavensteenwijkerdiep.nl;;stroom;Rijkswaterstaat en OpenStreetMap
+r23342;Jachthaven De Rousant Zoutkamp;;Zoutkamp;53.33454;6.30043;8;0;;0595447150;https://www.rousant.nl/index_ie.html;info@rousant.nl;;;Rijkswaterstaat en OpenStreetMap
+r23409;Jachthaven 2 Maasbommel;;;51.82343;5.54711;0;150;;;;;;;Rijkswaterstaat
+r23445;Jachthaven Waarschip 't Waar;;'t Waar;53.22542;6.95388;8;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r23533;Jachthaven WSV De Hollandse IJssel Krimpen aan den IJssel;;Krimpen aan den IJssel;51.90529;4.58928;50;1;;0180511437;https://www.wsvdehollandscheijssel.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r23534;Jachthaven Sportvissershaven De Zandkreek Wolphaartsdijk;;Wolphaartsdijk;51.54809;3.82029;350;0;Diepte: MP-2,3m/MP-1,1m;;;;;;Rijkswaterstaat en OpenStreetMap
+r23549;Jachthaven recreatiehaven Van Zandbergen Dronrijp;;;53.19569;5.62797;20;0;;;;;;;Rijkswaterstaat
+r23594;Jachthaven Hylperhaven Hindeloopen;;Hindeloopen;52.94464;5.40268;0;22;;;;;;;Rijkswaterstaat
+r23622;Jachthaven 't Leije Gat Nes;Waddenhaven Ameland;;53.43625;5.77590;20;100;;0519542159;https://waddenhavenameland.nl/;info@waddenhavenameland.nl;31;douche,helling,stroom,toilet,wasmachine,wifi;Rijkswaterstaat en OpenStreetMap
+r23634;Jachthaven Cieco Warmond;;Warmond;52.19812;4.50999;40;2;Diepte: KP-1,50m.;0683631238;https://cieco.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r23681;Jachthaven Het Huizerhoofd en Gooierhaven Huizen;;Huizen;52.31364;5.24717;813;10;Diepte: MP-2,70m/MP-1,60m.;0355258622;https://www.jachthavenhuizen.nl/;info@jachthavenhuizen.nl;;brandstof,helling;Rijkswaterstaat en OpenStreetMap
+r23711;Jachthaven De Tijnjehoeve Boamzwaag;;Boarnzwaag;52.99511;5.71728;20;0;;;;;;;Rijkswaterstaat
+r23714;Jachthaven Watersportservice Crezee bv Lage Zwaluwe;;Lage Zwaluwe;51.71636;4.69395;20;4;Boxen en steigers. Diepte: NAP-3,25m.;0168482356;http://crezeewatersport.nl;post@watersportservice.nl;;brandstof;Rijkswaterstaat en OpenStreetMap
+r23723;Jachthaven Wijk bij Duurstede;;;51.96863;5.35027;0;10;;;https://www.wijkbijduurstede.nl/gemeente-wijk-bij-duurstede-in-ontwikkeling/stadshaven;;;;Rijkswaterstaat en OpenStreetMap
+r23761;Jachthaven Zuiderhaven Volendam;WV Volendam;Volendam;52.49309;5.07592;73;0;Diepte: MP-2,50m.;0651337494;https://www.wsvvolendam.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r24029;Jachthaven Watersportcentrum midden Friesland;De Schiffart Jachthaven;;53.04485;5.77769;265;20;;;;;;brandstof,douche,kraan,stroom,toilet;Rijkswaterstaat en OpenStreetMap
+r24043;Jachthaven WSV Union Rotterdam;;Rotterdam;51.93523;4.45562;75;0;Diepte: KP-2,50m/KP-1,00m.;;;;;;Rijkswaterstaat
+r24111;Jachthaven Steenbergen;;Steenbergen;51.58754;4.31263;40;10;;;;;;;Rijkswaterstaat
+r24221;Jachthaven De Meermolen De Rijp;;De Rijp;52.56133;4.86018;40;20;;0625535337;https://www.demeermolen.nl;info@demeermolen.nl;;;Rijkswaterstaat en OpenStreetMap
+r24236;Jachthaven De Groot Grouw;;Grouw;53.09509;5.83064;200;0;;;;;;;Rijkswaterstaat
+r24333;Jachthaven passantenhaven Lith;;Lith;51.80898;5.43783;0;15;Steigers. Diepte: NAP-1,90m.;;;;;;Rijkswaterstaat
+r24342;Jachthaven WSV Swift Swifterbant;;Swifterbant;52.57421;5.64662;66;4;;;;;;;Rijkswaterstaat
+r24445;Jachthaven Johan Friso Bedrijvenparkhaven Warns;;Warns;52.88422;5.40097;134;0;Diepte: KP-2,50m.;;;;;brandstof;Rijkswaterstaat
+r24451;Jachthaven Binnenhaven Middelharnis;;Middelharnis;51.77220;4.18787;64;0;Steigers.;;;;;;Rijkswaterstaat
+r24465;Jachthaven RCN Zeewolde;;Zeewolde;52.31096;5.55379;175;0;Diepte: MP-2,30m / MP-1,60m.;0850400700;https://www.rcn.nl/nl/vakantieparken/nederland/flevoland/rcn-zeewolde;zeewolde@rcn.nl;;;Rijkswaterstaat en OpenStreetMap
+r24507;Jachthaven Watersportcentrum Heerewaarden;Jachthaven Heerewaarden;Heerewaarden;51.81364;5.39263;160;20;Diepte: NAP-1,50m. Steigers.;;https://www.campingheerewaarden.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r24584;Jachthaven Noordergat Lauwersoog;;;53.40373;6.20012;300;150;;0519349040;https://www.noordergat.nl/;havenmeester@noordergat1.nl;;brandstof;Rijkswaterstaat en OpenStreetMap
+r24614;Jachthaven camping Tusken de Marren Akkrum;;;53.04832;5.82189;80;0;;0566652789;https://www.drijfveer.nl/;;;wifi;Rijkswaterstaat en OpenStreetMap
+r24784;Jachthaven Amercentrale Geertruidenberg;;;51.70784;4.85052;60;0;;;;;;;Rijkswaterstaat
+r24810;Jachthaven 2 KWV De Kaag Warmond;;Warmond;52.19112;4.49872;350;10;Diepte: Kp-1,80m.;;https://www.kwvdekaag.nl;;;;Rijkswaterstaat en OpenStreetMap
+r24971;Jachthaven gemeentehaven Heemstede;;Heemstede;52.34721;4.62591;37;8;Kanaal Peil: de boezem van Rijnland fluctueert rond de -0,60 nap (verschil winter en zomerpeil is ongeveer 3 cm) Faciliteiten: Stroom, drinkwater, innamepunt vuilwater en toilet aanwezig Meldpunt: 06-52737545;;;;;;Rijkswaterstaat
+r24991;Jachthaven Reline Yachts Steenwijk;;Steenwijk;52.77542;6.08755;12;0;;;;;;;Rijkswaterstaat
+r25037;Jachthaven Nieuwe Haven Dordrecht;;;51.81686;4.65898;134;40;;;;;;;Rijkswaterstaat
+r25051;Jachthaven Hermus Watersport Hatenboer;;Hatenboer;51.19387;5.96816;220;20;Diepte: SP-3,00m=NAP+13,85m/SP-9,00m=NAP+7,85m. Steigers.;0475337112;https://hermus-watersport.nl;watersport@hermus.eu;;brandstof,douche,helling,kraan,stroom,toilet,water,winkel;Rijkswaterstaat en OpenStreetMap
+r25072;Jachthaven Wijns;Veer Wijns_Britsum;Wijns;53.25281;5.83080;5;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r25170;Jachthaven De Zuidwal Nijkerk;;Nijkerk;52.25799;5.46523;210;0;Diepte:MP-2,70m/MP-1,80m.;0332453033;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r25300;Jachthaven Oosthem;;Oosthem;53.01735;5.59752;15;0;;;;;;;Rijkswaterstaat
+r25332;Jachthaven Oude Bassin Maastricht;;Maastricht;50.85631;5.69165;0;30;Passantenhaven.;;;;;;Rijkswaterstaat en OpenStreetMap
+r25466;Jachthaven Houtribhaven 2 Lelystad;;Lelystad;52.53486;5.43680;560;40;"Diepte haven MP-3,30m/MP-2,20m.; WV Lelystad en Deko Marine";;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r25477;Jachthaven voorhaven Lingesluis Gorinchem;;Gorinchem;51.82813;4.97615;0;20;Lengte kade(s) 1093m, diepte KP - 2,50m/KP -2,20m.;;;;;;Rijkswaterstaat
+r25700;Jachthaven Het Boze Wijf Lauwersoog;;Lauwersoog;53.40187;6.20478;37;0;Diepte: MP-2,00m/MP-1,50m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r25745;Jachthaven Watersportbedrijf de Welle Woudsend;;Woudsend;52.94434;5.63651;50;0;;;;;;brandstof;Rijkswaterstaat
+r25921;Jachthaven Stadshaven Steenbergen;;Steenbergen;51.58876;4.31216;60;5;Diepte: KP-3,0m.;;;;;;Rijkswaterstaat
+r26051;Jachthaven Twentse Watersport Vereniging Hengelo;;Hengelo OV;52.25061;6.76349;108;0;Invaart afgesloten middels een slagboom. Passanten melden bij havenmeester.;;https://www.twvhengelo.nl/;;;helling;Rijkswaterstaat en OpenStreetMap
+r26150;Jachthaven Leuvehaven Dordrecht;;;51.81556;4.65686;50;0;;;;;;;Rijkswaterstaat
+r26286;Jachthaven Otto Grond- & Baggerwerken bv Aalsmeer;;Aalsmeer;52.26780;4.73907;100;0;overslagpunt achter in haven.;;;;;;Rijkswaterstaat
+r26528;Jachthaven Industriehaven Makkum;;Makkum;53.05509;5.39755;50;0;;;;;;;Rijkswaterstaat
+r26530;Jachthaven De Oude Horn Leerdam;;Leerdam;51.88896;5.09320;120;40;;;https://www.wsvdeoudehorn.nl/de-haven/;;;;Rijkswaterstaat en OpenStreetMap
+r26560;Jachthaven De Hanze Zwolle;;Zwolle;52.53170;6.07306;280;0;De haven heeft 3 invaarten. Steigers en boxen.;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r26602;Jachthaven Nauerna;Jachthaven Nauerna;Nauerna;52.43759;4.75301;300;50;Diepte: KP-2,50m. Steigers (drijvend) en boxen.;;https://jachthavennauerna.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r26605;Jachthaven recreatiecentrum Leukermeer Kamp;;Kamp;51.56663;6.06391;50;0;Steigers. Diepte: SP-4,0m=NAP+6,85m/SP-3,80m=NAP+7,05m.;0478502444;https://www.leukermeer.nl/jachthaven;vakantie@leukermeer.nl;;wifi;Rijkswaterstaat en OpenStreetMap
+r26694;Jachthaven WSV Arne Middelburg;;;51.50089;3.62286;34;0;;0118627180;https://www.wvarne.nl/over-arne/onze-havens/haven-middelburg/;;;;Rijkswaterstaat en OpenStreetMap
+r26921;Jachthaven recreatiehaven Schagen;Recr. Haven Schagen;Schagen;52.79140;4.78843;100;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r27034;Jachthaven Schoteroog;;Haarlem;52.40335;4.66123;29;0;Diepte: KP-1,50m.;;;;;;Rijkswaterstaat
+r27110;Jachthaven Princehaven Wassenaar;Dorpshaven;Wassenaar;52.14784;4.39603;35;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r27207;Jachthaven 2 Monnickendam;;Monnickendam;52.46070;5.03844;30;0;Diepte: MP-2,80m.;;;;;;Rijkswaterstaat
+r27212;Jachthaven ZZV Roeivereniging Zaandam;;Zaandam;52.42895;4.83361;20;0;;;;;;;Rijkswaterstaat
+r27229;Jachthaven Lelystad;;;52.50288;5.40928;400;0;;0320260326;https://lelystadhaven.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r27286;Jachthaven Verkoophaven Amer Marine Lage Zwaluwe;;Lage Zwaluwe;51.71308;4.70015;25;0;Steigers. Diepte: NAP-3,00m/NAP-2,50m.;;;;;;Rijkswaterstaat
+r27364;Jachthaven Panorama Zwartsluis;;Zwartsluis;52.63658;6.06300;10;0;;;;;;;Rijkswaterstaat
+r27430;Jachthaven Compagnieshaven Enkhuizen;;Enkhuizen;52.70446;5.30533;620;275;Diepte: MP-2,40m/MP-2,10m.;0228313353;https://compagnieshaven.nl/;;;stroom,vuilwater,brandstof;Rijkswaterstaat en OpenStreetMap
+r27537;Jachthaven WSV De Maas Venlo;;Venlo;51.39283;6.15144;200;50;Steigers. Diepte: SP-1,80m=NAP+9,05m.;0646005666;https://www.wsvdemaasvenlo.nl/;havenmeester@wsvdemaasvenlo.nl;;;Rijkswaterstaat en OpenStreetMap
+r27748;Jachthaven Het Sluisje Schoterzijl;;Schoterzijl;52.81856;5.81880;6;11;;;;;;;Rijkswaterstaat en OpenStreetMap
+r27790;Jachthaven Arie de Boom Hellevoetsluis;;Hellevoetsluis;51.82549;4.12917;300;15;;;;;;;Rijkswaterstaat
+r27818;Jachthaven Leeman Standdaarbuiten;;Standdaarbuiten;51.60753;4.51832;30;0;Diepte: KP-1,0m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r27915;Jachthaven Westergoot Dordrecht;;Dordrecht;51.80859;4.71906;530;50;Diepte: NAP-2,00m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r27999;Jachthaven Holland Sailing Workum;;Workum;52.96845;5.42652;65;5;Diepte: MP-2,00m.;;;;;;Rijkswaterstaat
+r28027;Jachthaven De Kogge (noord);;Tholen;51.53278;4.22513;70;5;Diepte: MP-3,2m/MP-2,0m.;0166606117;http://www.wsvdekogge.nl/campers/;;31;;Rijkswaterstaat en OpenStreetMap
+r28032;Jachthaven Van der Laan Yachting Maasbracht;;Maasbracht;51.14177;5.87130;85;5;Boxen en steigers. Diepte: SP-8,0m=NAP+12,8m/SP-6,0m=NAP+14,8m.;0475466430;http://www.vanderlaanyachting.nl/;info@vanderlaanyachting.nl;;kraan,stroom,vuilwater,water;Rijkswaterstaat en OpenStreetMap
+r28044;Jachthaven Oude haven Brouwershaven;;Brouwershaven;51.72703;3.91637;78;30;Drempeldiepte: MP-1,0m.;;;;;;Rijkswaterstaat
+r28143;Jachthaven Marina Veere;Marina Veere;Veere;51.54676;3.67004;64;0;Steigers en boxen.;;;;;;Rijkswaterstaat en OpenStreetMap
+r28197;Jachthaven Genemuiden;;Genemuiden;52.63005;6.03980;250;0;In haven keersluis wijdte 7,20m, drempeldiepte MP-2,22m. Over keersluis rolbrug, in gesloten toestand hoogte MP+4,40m. Bevaarbaarheidsklasse II (1e gedeelte). Diepte: MP-3,00m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r28243;Jachthaven Poelgeest Oegstgeest;;Oegstgeest;52.18174;4.48950;150;0;Diepte: KP-1,75m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r28363;Jachthaven Zaltbommel;Stadshaven;;51.81399;5.24480;50;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r28389;Jachthaven Delta Marina Kortgene;;Kortgene;51.55270;3.81071;595;50;Diepte: MP-2,0m/MP-0,8m;0113307171;https://www.deltamarina.nl/;homeport@deltamarina.nl;;brandstof;Rijkswaterstaat en OpenStreetMap
+r28591;Jachthaven passantenhaven 2 Sliedrechtse Biesbosch;;Sliedrechtse Biesbosch;51.80685;4.76289;0;15;;;;;;;Rijkswaterstaat
+r28633;Jachthaven Elzenaar Giethoorn;;Giethoorn;52.72059;6.07728;80;0;Diepte: KP-1,50m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r28698;Jachthaven WSV Nolleke Sas Zevenbergen (NB);;Zevenbergen (NB);51.62728;4.58419;56;5;Steigers en boxen.;0168324885;;;;;Rijkswaterstaat en OpenStreetMap
+r28743;Jachthaven camping De Driesprong Langelille;;Langelille;52.86164;5.85092;0;20;;;;;;;Rijkswaterstaat en OpenStreetMap
+r28875;Jachthaven camping J.H. Hermans De Weerd;;De Weerd;51.20782;5.97856;200;0;Steigers. Diepte: SP-10,0m=NAP+6,85m/SP-1,50m=NAP+15,35m.;0475581679;;;;;Rijkswaterstaat en OpenStreetMap
+r29069;Jachthaven WV Breskens;Jachthaven Breskens;Breskens;51.39706;3.57021;585;0;Diepte: NAP-6,5m/NAP-4,4m.;0117381902;https://jachthavenbreskens.nl/;info@jachthavenbreskens.nl;31;brandstof,helling,stroom,wifi;Rijkswaterstaat en OpenStreetMap
+r29073;Jachthaven Nieuwlandse Haven WSV Nieuwland;;Nieuwland;51.48625;3.65277;13;1;Steigers en boxen.;;;;;;Rijkswaterstaat
+r29077;Jachthaven Vri-Jon Yachts Ossenzijl;;Ossenzijl;52.81131;5.91634;0;8;;;;;;;Rijkswaterstaat
+r29110;Jachthaven Dellewal West-Terschelling;;West-Terschelling;53.36380;5.22173;0;450;Diepte: NAP-3,97 meter. Maximum ligduur: 3 x 24 uur.;0562443337;https://www.jachthaventerschelling.nl;info@jachthaventerschelling.nl;31;water,brandstof;Rijkswaterstaat en OpenStreetMap
+r29172;Jachthaven passantenhaven Stevensweert;Stevensweert Marina;Stevensweert;51.13656;5.85351;0;11;"Boxen. Max. 3 x 24 uur; liggeld verplicht.";;https://stevensweertmarina.eu;;;;Rijkswaterstaat en OpenStreetMap
+r29249;Jachthaven Boertange;Jachthaven Bourtange;Boertange;53.00905;7.18480;0;24;Liggeld verschuldigd.;0599354383;https://plathuis.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r29367;Jachthaven WSV VADA Wageningen;;Wageningen;51.95573;5.64987;162;0;Diepte: SP-3,50m/SP-1,50m. Steigers en boxen.;0317414557;https://www.wsv-vada.nl/;havenmeester@wsv-vada.nl;31;brandstof,wifi;Rijkswaterstaat en OpenStreetMap
+r29379;Jachthaven WSV De Dintel Dinteloord;;Dinteloord;51.65109;4.38058;269;0;Diepte: KP-1m/KP-4m. Steigers en boxen.;;https://wsvdintel.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r29401;Jachthaven Bijko Harlingen;;;53.17438;5.44655;40;0;;0517415116;https://www.bijko.nl/;info@bijko.nl;;;Rijkswaterstaat en OpenStreetMap
+r29404;Jachthaven Klaassen Voorschoten;;Voorschoten;52.10573;4.43483;20;0;;;;;;;Rijkswaterstaat
+r29409;Jachthaven Bommen Berend Laag-Keppel;;Laag-Keppel;51.99555;6.21582;52;0;Diepte: SP-2,50m=NAP+7,50m. Steigers. De toegang via een monumentale sluis naar de oude rivierarm is verboden.;0651801478;https://www.jachthavengelderland.nl/jachthaven/;;;stroom,wifi;Rijkswaterstaat en OpenStreetMap
+r29428;Jachthaven Utrecht;;Utrecht;52.06522;5.11249;17;0;;;;;;;Rijkswaterstaat
+r29473;Jachthaven WV De brug Huizen;;Huizen;52.30598;5.26412;20;0;;;;;;;Rijkswaterstaat
+r29529;Jachthaven Huizen;;Huizen;52.30387;5.26398;15;0;Draaibrug over invaart.;;;;;;Rijkswaterstaat
+r29536;Jachthaven Beulaeke haven Blauwe Hand Wanneperveen;;Wanneperveen;52.69301;6.07458;240;20;Diepte: KP-1,60m/KP-1,50m. Steigers en boxen.;0522281815;https://waterparkbeulaekehaven.nl;;;;Rijkswaterstaat en OpenStreetMap
+r29550;Jachthaven Groote Wielen Leeuwarden;;Leeuwarden;53.22010;5.86361;160;16;;0615668170;https://jachthavendegrotewielen.nl;;;;Rijkswaterstaat en OpenStreetMap
+r29632;Jachthaven Aart Lelyveld Nieuwkoop;;Nieuwkoop;52.13604;4.77075;45;0;;;;;;;Rijkswaterstaat
+r29651;Jachthaven WSV Zwartewaal;;Zwartewaal;51.88472;4.22768;162;4;Diepte: MP-2,0m/MP-1,6m.;;;;;;Rijkswaterstaat
+r29800;Jachthaven Holterman Meppel;;Meppel;52.69149;6.16369;20;0;Diepte: MP-3,00m.;;;;;;Rijkswaterstaat
+r29831;Jachthaven zeilschool Ulepanne Balk;;;52.90141;5.58947;25;0;;0651150589;;;;;Rijkswaterstaat en OpenStreetMap
+r29899;Jachthaven Spijkerboor Zevenhuizen;;Zevenhuizen;52.20007;4.55375;140;0;Maximum diepgang: 1,25m.;;;;;;Rijkswaterstaat
+r29918;Jachthaven De Rosslag en WV Hertha Herten;;Herten;51.18469;5.96356;632;0;Steigers. Diepte: SP-3,00m=NAP+13,85m.;;;;;brandstof,helling;Rijkswaterstaat en OpenStreetMap
+r29955;Jachthaven Meerzicht Midlaren;;Midlaren;53.11238;6.69630;150;10;Steigers en boxen.;;;;;;Rijkswaterstaat en OpenStreetMap
+r29994;Jachthaven Tusken de Marren Akkrum;;Akkrum;53.04855;5.82243;200;75;;0566652789;https://www.drijfveer.nl/;;;toilet,water,wifi;Rijkswaterstaat en OpenStreetMap
+r30011;Jachthaven passantenhaven Zwaagwesteinde;;Zwaagwesteinde;53.25047;6.02403;0;20;;;;;;;Rijkswaterstaat
+r30018;Jachthaven Rijksvluchthaven Paesplas Heijen;;;51.68228;5.96325;84;6;;;;;;;Rijkswaterstaat en OpenStreetMap
+r30025;Jachthaven Oudenbosch;;Oudenbosch;51.59274;4.52452;90;10;Steigers (drijvend) en boxen.;0165316177;https://www.jachthaven-oudenbosch.nl/;info@jachthaven-oudenbosch.nl;;stroom;Rijkswaterstaat
+r30112;Jachthaven WSV Kontemans Oldeholtpade;;Oldeholtpade;52.88646;6.06854;35;0;;;;;;;Rijkswaterstaat
+r30171;Jachthaven Oude Binnenhaven Zoutkamp;;;53.33521;6.29949;25;80;;;https://www.waterrecreatiezoutkamp.nl;;;;Rijkswaterstaat en OpenStreetMap
+r30223;Jachthaven WV Jan Ploegensluis Uithoorn;;;52.22674;4.77595;25;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r30227;Jachthaven WV Het Gatje Woudrichem;;Woudrichem;51.81533;5.01000;99;10;Diepte: NAP-1,70m.;;;;;;Rijkswaterstaat
+r30290;Jachthaven Hargen;Marina Groet/Schoorl;Hargen;52.72709;4.66344;20;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r30339;Jachthaven De Helling Scherpenhoek;;;51.96139;5.21985;300;25;;;;;;helling;Rijkswaterstaat en OpenStreetMap
+r30398;Jachthaven Harlingen;;Harlingen;53.17558;5.44875;30;0;North Line yacht;;;;;;Rijkswaterstaat
+r30513;Jachthaven Stadshaven Veere;Jachtclub Veere;Veere;51.54954;3.66726;120;16;Diepte: MP-2,30m/MP-1,6m. Max. snelheid 5 km/u. Ophaalbrug in haven.;0118501246;https://jachtclubveere.nl/;havenmeester@jachtclubveere.nl;;toilet;Rijkswaterstaat en OpenStreetMap
+r30608;Jachthaven Crezee Lage Zwaluwe;;Lage Zwaluwe;51.71433;4.69609;260;0;Steigers. Diepte: NAP-3,00m/NAP-2,50m.;0168482356;http://crezeewatersport.nl;post@watersportservice.nl;;brandstof;Rijkswaterstaat en OpenStreetMap
+r30676;Jachthaven De Kil Willemsdorp;;Willemsdorp;51.72079;4.62762;290;0;Steigers, Boxen;;https://www.wsvdekil.nl/;info@wsvdekil.nl;31;douche,restaurant,stroom,toilet,water;Rijkswaterstaat en OpenStreetMap
+r30683;Jachthaven Oostmahorn;;Oostmahorn;53.38214;6.16789;370;80;Diepte:MP-2,00m/MP-1,50m. Steigers en boxen;;;;;brandstof;Rijkswaterstaat
+r30736;Jachthaven Montana Residence De Hoef;;De Hoef;52.18347;4.83800;15;0;;;;;;;Rijkswaterstaat
+r30806;Jachthaven Marnemoende;;IJsselstein;52.04497;5.01891;200;0;;;https://www.marnemoende.nl/camperplaatsen;;;douche,helling,restaurant,toilet,vuilwater,wasmachine;Rijkswaterstaat en OpenStreetMap
+r30909;Jachthaven Peetoom Penningsveer;;Penningsveer;52.39357;4.67317;100;0;;;;;;;Rijkswaterstaat
+r30991;Jachthaven WV Berend Aalbers Kampen;;Kampen;52.58252;5.86855;29;0;Diepte: NAP-1,80m. Boxen.;;https://berendaalbers.jouwweb.nl;;;;Rijkswaterstaat en OpenStreetMap
+r31001;Jachthaven Workum;;;52.97293;5.43528;5;0;;;;;;;Rijkswaterstaat
+r31069;Jachthaven De Kuilart Koudum;;Koudum;52.90203;5.47262;500;50;Diepte: KP-2,00m.;;;;;stroom,vuilwater,wifi,brandstof;Rijkswaterstaat en OpenStreetMap
+r31140;Jachthaven De Vechtoever Nederhorst;;Nederhorst;52.25337;5.03398;40;0;;;;;;;Rijkswaterstaat
+r31150;Jachthaven Van Duivendijk;;;51.53472;4.22655;0;40;;;;;;;Rijkswaterstaat
+r31300;Jachthaven Watersportcamping De Blauwe Hand;;Blauwe Hand;52.69336;6.07425;48;0;Steigers en boxen.;;;;;;Rijkswaterstaat
+r31350;Jachthaven Dajaks Kop van 't Land;WSV Kop van 't Land;Kop van 't Land;51.78726;4.75787;30;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r31380;Jachthaven 1e Binnenhaven Middelburg;;Middelburg;51.49965;3.62080;46;0;Steiger en boxen.;;;;;;Rijkswaterstaat
+r31456;Jachthaven WSV Poseidon Hout;;Hout;51.29790;6.08176;55;0;Diepte: SP-3,10m=NAP+11,0m. Steigers.;0773074705;https://www.wsvposeidon.nl/;secretaris@wsvposeidon.nl;;;Rijkswaterstaat en OpenStreetMap
+r31553;Jachthaven Zijkanaal H (Kanaal van Gent naar Terneuzen);;;51.22224;3.80542;47;35;;;;;;;Rijkswaterstaat
+r31556;Jachthaven Industriehaven Lemmer;;;52.83731;5.70359;165;0;;;;;;;Rijkswaterstaat
+r31691;Jachthaven 2 Tiel;;;51.88402;5.44495;25;0;;;;;;;Rijkswaterstaat
+r31699;Jachthaven Driessen Amsterdam;;Amsterdam;52.32849;4.81835;250;50;;;http://www.ewdriessen.nl;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r31837;Jachthaven WV Makkum;Watersportvereniging Makkum;Makkum;53.05529;5.38363;60;10;Diepte: MP-2,00m/MP-1,80 meter.;;;;;helling;Rijkswaterstaat en OpenStreetMap
+r31897;Jachthaven Marina 't Fort Warmond;;Warmond;52.19819;4.51035;110;5;Diepte: KP-1,70m.;0713019205;https://www.fortmarina.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r31947;Jachthaven Prinses Beatrixhaven Yerseke;;;51.49636;4.05998;50;60;;;;;;stroom,vuilwater,brandstof;Rijkswaterstaat en OpenStreetMap
+r31949;Jachthaven passantenhaven Rhenen;;;51.95572;5.55991;0;24;;0854857760;https://www.opdeheuvelrug.nl/locatie/1646676516/passantenhaven-rhenen;;;helling;Rijkswaterstaat en OpenStreetMap
+r31994;Jachthaven Woerden;Jachthaven Woerden;Woerden;52.08741;4.88092;22;20;Diepte: KP-2,50m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r32128;Jachthaven Waterrecreatie Hatenboer;Hatenboer;Hatenboer;51.19854;5.96696;390;20;Diepte: SP-2,30m=NAP+14,55m/SP-9,00m=NAP+7,85m. Steigers.;0475336727;https://www.hatenboerroermond.nl/;hatenboer.roermond@online.nl;;;Rijkswaterstaat en OpenStreetMap
+r32189;Jachthaven Hinrichs Watersport 't Schildmeer Veendam;;Steendam;53.27521;6.83585;80;10;Steigers en boxen.;;;;;;Rijkswaterstaat
+r32194;Jachthaven Prins Hendrikkade Meppel;;;52.69683;6.18326;0;16;;;;;;;Rijkswaterstaat en OpenStreetMap
+r32236;Jachthaven Leiden;;Leiden;52.16378;4.51510;30;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r32275;Jachthaven Veerhaven Terneuzen;;;51.34081;3.82588;120;15;;0653639969;https://www.jachthaventerneuzen.nl/;info@jachthaventerneuzen.nl;;;Rijkswaterstaat en OpenStreetMap
+r32288;Jachthaven Middenmeer;Marina Lachswehr Wasserfahrer;;52.81125;4.99132;20;25;;0855008700;https://jachthaven.nl/noord-holland/jachthaven-middenmeer;;;;Rijkswaterstaat en OpenStreetMap
+r32358;Jachthaven Marina Irnsum;;;53.07284;5.80409;150;0;;;https://marinajirnsum.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r32510;Jachthaven spoorwegbassin Amsterdam;;;52.37444;4.95421;119;0;;;;;;;Rijkswaterstaat
+r32527;Jachthaven Oude Landbouwhaven Wolphaartsdijk;;Wolphaartsdijk;51.54969;3.81627;46;1;Diepte: MP-1,6m/MP-1,0m;;;;;;Rijkswaterstaat
+r32571;Jachthaven WV Hairt Hille Spijkenisse;;Spijkenisse;51.86409;4.28590;150;3;;0630157370;http://www.hairt-hille.nl/index.html;;;;Rijkswaterstaat en OpenStreetMap
+r32614;Jachthaven WV Hanssum;WSV Hanssum;Hanssum;51.25611;6.00452;100;25;Diepte: SP-1,35m=NAP+12,75m/SP-1,30m=NAP+12,80m. Steigers en boxen.;0627103537;https://www.wsvhanssum.nl/;;;helling;Rijkswaterstaat en OpenStreetMap
+r32629;Jachthaven recreatievaart 2 De Steeg;;;52.01645;6.06290;10;0;;;;;;;Rijkswaterstaat
+r32647;Jachthaven Pedro-Boat Zuidbroek;;Zuidbroek (Gr);53.16165;6.84386;48;10;;0598451763;https://www.pedro-boat.de;info@pedro-boat.nl;;;Rijkswaterstaat en OpenStreetMap
+r32668;Jachthaven Lutsmond Balk;;Balk;52.90513;5.59839;200;100;;;https://www.jachthavenlutsmond.nl/;;;toilet;Rijkswaterstaat en OpenStreetMap
+r32684;Jachthaven WSV Westerein Zwaagwesteinde;;Zwaagwesteinde;53.25090;6.02423;40;20;;;;;;;Rijkswaterstaat en OpenStreetMap
+r32695;Stichting Jachthaven Wartena;Jachthaven Wartena;Wartena;53.14818;5.90452;600;0;Diepte: KP-2,20 meter.;0582551870;https://www.jachthavenwartena.nl/;info@jachthavenwartena.nl;;brandstof,helling,toilet,water;Rijkswaterstaat en OpenStreetMap
+r32709;Jachthaven Elburg;Jachtcenter Elburg BV;Elburg;52.45520;5.82426;100;45;Diepte: MP-2,70m/MP-2,10m;0525682800;https://jachtcenter.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r32718;Jachthaven Van Genderen Watersport Nederhemert-Noord;;;51.75869;5.16008;32;0;;;;;;;Rijkswaterstaat
+r32776;Jachthaven zuidelijk Dronten;;;52.53182;5.71194;30;0;;;https://www.wsvdronten.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r32838;Jachthaven Pekelharinghaven bv Medemblik;Oosterhaven;Medemblik;52.77290;5.11166;240;10;Diepte: NAP-3,20m.;0227609886;https://stadshavensmedemblik.nl/reserveren/camperplek;;;;Rijkswaterstaat en OpenStreetMap
+r32909;Jachthaven Jeppegat Hank;;;51.74451;4.85575;40;0;;;;;;;Rijkswaterstaat
+r32998;Jachthaven WV Hillegersberg Rotterdam;;;51.95120;4.50904;34;0;;;;;;;Rijkswaterstaat
+r33050;Jachthaven Schraa watersport Woudsend;;Woudsend;52.94452;5.63328;70;0;;;;;;brandstof;Rijkswaterstaat
+r33061;Jachthaven centrum Almelo;Passantenhaven Almelo;Almelo;52.35959;6.65446;120;20;Diepte: KP-1,20m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r33088;Jachthaven Colijnsplaat;Watersportvereniging Noord-Beveland;Colijnsplaat;51.60282;3.84701;500;50;Diepte: NAP-4,5m./NAP-4,0m.;0113695762;https://www.wsvnb.nl/;havenkantoor@wsvnb.nl;;douche,helling,kraan,restaurant,stroom,toilet,water,wifi,brandstof;Rijkswaterstaat en OpenStreetMap
+r33098;Jachthaven recreatiepark Marswal Balk;;Balk;52.90530;5.59883;100;0;;;;;;;Rijkswaterstaat
+r33197;Jachthaven Zwartewater Zwartsluis;;Zwartsluis;52.63715;6.07283;70;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r33230;Jachthaven Aqua Marina Grouw;;Grouw;53.09637;5.84752;30;0;;;;;;;Rijkswaterstaat
+r33260;Jachthaven Roei- en zeilvereniging Jason Arnhem;;Arnhem;51.97070;5.93106;32;0;Drijvende steiger.;0613870889;https://zmjason.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r33407;Jachthaven passantenhaven Kloosterveen;Haven Kloosterveen;Kloosterveen;52.99566;6.51182;0;12;Max. 14 dagen in zomerseizoen.;;;;;;Rijkswaterstaat en OpenStreetMap
+r33411;Jachthaven SV Burghsluis;;;51.67324;3.76189;125;35;;0111653114;https://www.wsvburghsluis.nl/;havenmeester@wsvburghsluis.nl;31;douche,kraan,stroom,toilet,vuilwater,wasmachine,water,wifi;Rijkswaterstaat en OpenStreetMap
+r33453;Jachthaven Stichting Recreatiecentrum Aquapelle Sprang-Capelle;;Sprang-Capelle;51.69444;4.98391;150;10;Steigers en boxen.;;;;;;Rijkswaterstaat
+r33469;Jachthaven De Horizon Zevenhuizen;;Zevenhuizen;52.20188;4.54092;10;0;Diepte: KP-2,0m/KP-1,25m.;;;;;;Rijkswaterstaat
+r33589;Jachthaven passantenhaven Kessel;Passantenhaven Kessel;Kessel;51.28859;6.05086;0;8;Invaart gemarkeerd door palen. Diepte SP-2,00m=NAP+12,10m. Overnachten niet toegestaan.;;;;;;Rijkswaterstaat en OpenStreetMap
+r33620;Jachthaven Heeresloot Haskerdijken;;Haskerdijken;52.99287;5.87654;50;0;Diepte: KP-1,6m/KP-1,5m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r33660;Jachthaven Het Bosch Amsterdam;;Amsterdam;52.33584;4.84691;200;20;;;;;;brandstof;Rijkswaterstaat
+r33667;Jachthaven Oude Veerhaven Sleeuwijk;Jachthaven Sleeuwijk;Sleeuwijk;51.82005;4.96088;100;0;Diepte: NAP-3,10m. Steigers (drijvend) en boxen.;0183304511;https://www.sleeuwijkyachting.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r33732;Jachthaven WSV Steenenhoek Gorinchem;;;51.83033;4.95963;77;0;;;;;;;Rijkswaterstaat
+r33747;Jachthaven Schippershaven Yerseke;;Yerseke;51.49781;4.05532;200;0;Max. toegestane lengte 15m. Zie bijzonderheden Communicatie. Steigers.;;;;;brandstof,helling,toilet;Rijkswaterstaat en OpenStreetMap
+r33757;Jachthaven WSV De Bovenhaven Kampen;;Kampen;52.55242;5.92650;120;10;Diepte: NAP-2,00m. Steigers en boxen.;0628334061;https://www.bovenhaven.nl/;info@bovenhaven.nl;;douche,stroom,toilet,wasmachine,water,wifi;Rijkswaterstaat en OpenStreetMap
+r33909;Jachthaven Maashaven Roermond;;Roermond;51.20145;5.98330;0;0;Diepte: SP-3,10m=NAP+13,75m.;;;;;brandstof;Rijkswaterstaat
+r33930;Jachthaven Binnenhaven Broekerhaven;;Broekerhaven;52.68762;5.25399;63;0;Zie bijzonderheden: Algemeen.;;;;;;Rijkswaterstaat
+r34060;Jachthaven Schuttevaerhaven Zwolle;;;52.51471;6.08898;11;0;;;;;;;Rijkswaterstaat
+r34144;Jachthaven De Meeuw Brielle;;Brielle;51.90720;4.17733;188;0;Diepte: MP-1,3m.;;;;;;Rijkswaterstaat
+r34247;Jachthaven WSV Verenigde Liggers Delfshaven Rotterdam;;;51.90672;4.44962;40;0;;0104772462;;;;;Rijkswaterstaat en OpenStreetMap
+r34327;Jachthaven Van Pelt Gorinchem;;Gorinchem;51.83919;4.98654;8;0;;;;;;;Rijkswaterstaat
+r34372;Jachthaven Scheemda;;Scheemda;53.17580;6.96587;50;25;Brug over invaart.;;;;;;Rijkswaterstaat
+r34382;Jachthaven 't Oksewiel Terhorne;;Terhorne;53.04306;5.78659;228;0;Diepte: KP-1,8m;;;;;;Rijkswaterstaat
+r34479;Jachthaven WV De Kogge Zuid Tholen;;Tholen;51.52988;4.22394;70;5;Diepte: MP-3,2m/MP-2,0m.;;;;;;Rijkswaterstaat
+r34888;Jachthaven Westhaven Marken;;Marken;52.45844;5.09982;38;10;Diepte MP-1,70m;;;;;;Rijkswaterstaat
+r34922;Jachthaven De Roskam Noord-Scharwoude;Watersport Hoogeboom;Noord-Scharwoude;52.70829;4.82093;54;6;;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r35002;Jachthaven 't Oude Veer Anna Paulowna;;Anna Paulowna;52.85812;4.83409;125;10;;;;;;;Rijkswaterstaat en OpenStreetMap
+r35124;Jachthaven Seveningen IJsselmuiden;;IJsselmuiden;52.56701;5.90751;200;35;Diepte: NAP-1,70m. Maximum diepgang 1,50m. Steigers en boxen.;;;;;brandstof;Rijkswaterstaat
+r35187;Jachthaven Oude Haven Marken;;Marken;52.45832;5.10023;12;0;Diepte MP-2,00m / lengte kade 75m;;;;;;Rijkswaterstaat
+r35188;Jachthaven WSV De Vecht Weesp;;Weesp;52.30531;5.04864;150;12;;0294412700;https://www.wsvdevecht.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r35288;Jachthaven 't Vissertje Dordrecht;;Dordrecht;51.80867;4.71891;30;0;;;;;;;Rijkswaterstaat
+r35314;Jachthaven De Koenen Amsterdam;;Amsterdam;52.33446;4.84624;0;20;;;https://wvdekoenen.nl;;;;Rijkswaterstaat en OpenStreetMap
+r35365;Jachthaven Schimmel Aalsmeer;;Aalsmeer;52.26609;4.73211;20;0;;;;;;;Rijkswaterstaat
+r35436;Jachthaven Hatenboer Yachting Nieuwegein;;Nieuwegein;52.02765;5.09691;40;0;;;;;;;Rijkswaterstaat
+r35488;Jachthaven WSV De Vlije De Heen;;De Heen;51.62392;4.25885;150;10;;;;;;vuilwater,brandstof;Rijkswaterstaat en OpenStreetMap
+r35573;Jachthaven WSV Rozenburg Middenplaat;;Middenplaat;51.90832;4.19231;64;0;Diepte: MP-2,5m/MP-1,7m.;;;;;;Rijkswaterstaat
+r35609;Jachthaven Heite Blauwe Hand Giethoorn;;Giethoorn;52.69511;6.07378;200;0;Diepte:KP-1,10m. Steigers en boxen;;;;;;Rijkswaterstaat
+r35620;Jachthaven WSV Waalwijk;;Waalwijk;51.70840;5.05675;200;0;Diepte: NAP-0,40m/NAP-0,55m.;;;;;;Rijkswaterstaat
+r35623;Jachthaven WSC IJsselzicht Veessen;;Veessen;52.37396;6.09606;55;20;Diepte: NAP-1,20m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r35749;Jachthaven Alkmaarse Roei- en Zeil Vereniging Akersloot;;Akersloot;52.56301;4.74428;50;0;Alleen leden.;;;;;brandstof;Rijkswaterstaat
+r35780;Jachthaven Anker Sneek;;Sneek;53.02496;5.68559;31;0;;;;;;;Rijkswaterstaat
+r36017;Jachthaven P.A. van der Laan Woubrugge;;Woubrugge;52.16188;4.64148;10;3;;;;;;brandstof;Rijkswaterstaat
+r36032;Jachthaven Suwald Suawoude;;Suawoude;53.17154;5.93429;25;5;;0657624840;https://doarpsuwald.nl/camperplaats-jachthaven-suwald/;recreatietrefpuntsuwald@gmail.com;;douche,toilet;Rijkswaterstaat en OpenStreetMap
+r36035;Jachthaven Entrepothaven Rotterdam;Rotterdam Marina;Rotterdam;51.90969;4.49818;130;40;Diepte: NAP-3,60m.;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r36095;Jachthaven Het Kolkje Huizen;;Huizen;52.30890;5.24430;15;15;;;;;;;Rijkswaterstaat
+r36316;Jachthaven Zuidbroek;;Zuidbroek (Gr);53.16290;6.87479;25;0;Overhangende konstruktie. Steigers (drijvend).;;;;;brandstof;Rijkswaterstaat
+r36396;Jachthaven St. Anchelon Stellendam;;Stellendam;51.82303;4.04098;29;0;Steigers en boxen.;;;;;;Rijkswaterstaat
+r36484;Jachthaven passantenhaven Dalfsen;;Dalfsen;52.50120;6.25760;0;18;Boxen.;;;;;helling;Rijkswaterstaat en OpenStreetMap
+r36623;Jachthaven Ertshaven Amsterdam;;;52.37656;4.95297;26;10;;;;;;;Rijkswaterstaat
+r36663;Jachthaven stad aan 't Haringvliet;;Stad aan 't Haringvliet;51.74115;4.24558;30;10;Op 200m keersluis met rolbrug over haven, drempeldiepte NAP-2,60m, hoogte NAP+5,00m, wijdte 8,75m. Diepte: NAP-2,10m/NAP-1,30m.;;;;;;Rijkswaterstaat
+r36674;Jachthaven Inter Marina Ketelhaven;;Ketelhaven;52.58004;5.75865;116;12;;0321318237;https://www.interharbours.com/;;;helling;Rijkswaterstaat en OpenStreetMap
+r36818;Jachthaven Vluchthaven Hoorn;;Hoorn;52.63710;5.06356;188;26;W.V. Hoorn Drijvende steiger voor afmeren passanten. Takel aanwezig.;0229213540;https://www.wsvh.nl/;havenmeester@wsvhoorn.nl;;brandstof,douche,restaurant,stroom,toilet,vuilwater,wasmachine,water,wifi,winkel;Rijkswaterstaat en OpenStreetMap
+r37015;Jachthaven Hoge Bergsche Bosch Zevenhuizen;;;51.97820;4.55284;30;0;;;;;;;Rijkswaterstaat
+r37025;Jachthaven WV De Donge Geertruidenberg;;Geertruidenberg;51.70539;4.86548;60;0;Diepte: NAP-2,20m. Steigers en boxen.;;https://www.wsvdedonge.nl;;;;Rijkswaterstaat en OpenStreetMap
+r37061;Jachthaven passantenhaven Grienedijk;Passantenhaven Joure;Joure;52.97061;5.79122;0;46;;;;;;;Rijkswaterstaat en OpenStreetMap
+r37117;Jachthaven Ewijcksluis;Van Ewijcksluis;Van Ewijcksluis;52.88285;4.87420;125;10;;0223531667;https://www.wvap.nl;;;;Rijkswaterstaat en OpenStreetMap
+r37206;Jachthaven 't Zwaluwnest Lage Zwaluwe;;Lage Zwaluwe;51.71342;4.69908;106;15;Boxen en steigers. Diepte: NAP-3,00m/NAP-2,50m.;;;;;;Rijkswaterstaat
+r37238;Jachthaven Maasveen;;Veen;51.78083;5.11113;20;0;Diepte: NAP-2,00m.;;;;;;Rijkswaterstaat
+r37291;Jachthaven WSV De Riette Kampen;;Kampen;52.56780;5.90504;115;0;Diepte: NAP-2,0m. Steigers en boxen.;0383326654;https://wsvderiette.nl/;haven@wsvderiette.nl;;;Rijkswaterstaat en OpenStreetMap
+r37303;Jachthaven Stavoren;Gemeentehaven;Stavoren;52.88166;5.36310;34;0;Diepte: KP-1,60 meter.;;;;;;Rijkswaterstaat en OpenStreetMap
+r37339;Jachthaven Ouwehand Harlingen;;Harlingen;53.17503;5.45511;30;0;De Achlumervaart sluit aan op de haven.;;https://www.jachtwerfouwehand.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r37388;Jachthaven Sixhaven;;Amsterdam;52.38173;4.90622;120;80;;0206329429;https://www.sixhaven.nl/;;;douche,helling,stroom,toilet,vuilwater,wifi;Rijkswaterstaat en OpenStreetMap
+r37404;Jachthaven WSV Schorhaven Wolphaartsdijk;;Wolphaartsdijk;51.54849;3.81853;400;0;Diepte: MP-1,7m/MP-1,3m;;;;;;Rijkswaterstaat
+r37593;Jachthaven De Woude;;De Woude;52.54870;4.77878;30;0;;;;;;;Rijkswaterstaat
+r37661;Jachthaven WSC Tacozijl Lemmer;;Lemmer;52.85225;5.68561;200;5;Diepte: KP-3,0m/KP-1,2m.;0514562003;https://tacozijl.nl/watersportcentrum/watersportwinkel-friesland/;info@tacozijl.com;;brandstof;Rijkswaterstaat en OpenStreetMap
+r37735;Jachthaven Scharsterhaven Boornzwaag;;;52.96105;5.74440;36;0;;;;;;;Rijkswaterstaat
+r37741;Jachthaven De Waterpoort Sneek;;Sneek;53.02621;5.66683;80;0;;;;;;;Rijkswaterstaat
+r37744;Jachthaven De Koevoet Teroele;;Teroele;52.93552;5.68862;90;10;;0513431685;https://www.dekoevoet.nl/items/Haven2.htm;;;stroom;Rijkswaterstaat en OpenStreetMap
+r37750;Jachthaven passantenhaven Eernewoude;Passantenhaven Earnewâld;Eernewoude;53.12958;5.94038;0;90;;;;;;;Rijkswaterstaat en OpenStreetMap
+r37790;Jachthaven Brouwershaven;;Brouwershaven;51.72857;3.91351;310;0;Diepte: MP-2,20m/MP-2m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r37852;Jachthaven Sloten;;Sloten;52.89133;5.64840;20;0;Diepte: KP-1,7m.;;;;;brandstof;Rijkswaterstaat
+r37865;Jachthaven De Werve Breda;;Breda;51.59356;4.77120;25;0;Steigers (drijvend) en boxen. Melden bij havenmeester.;;;;;;Rijkswaterstaat
+r37878;Jachthaven 2 Hedel;;;51.74044;5.26500;28;2;;;;;;;Rijkswaterstaat
+r37927;Jachthaven Iselmar Lemmer;;Lemmer;52.85188;5.68727;220;0;Diepte: KP-2,15m.;0514569096;https://www.iselmar.nl/nl/jachthaven/;jachthaven@iselmar.nl;;toilet;Rijkswaterstaat en OpenStreetMap
+r37940;Jachthaven M.H. Tromp Brielle;;Brielle;51.90863;4.17871;120;8;Diepte: MP-2,5m/MP-1,9m.;;;;;;Rijkswaterstaat
+r37959;Jachthaven 't Skipjagersgat Westergeest;;Westergeest;53.29401;6.08203;70;0;;;;;;;Rijkswaterstaat
+r37983;Jachthaven WV Amstelmeer De Haukes;;De Haukes;52.88450;4.93148;100;50;Diepte: KP-2,60m.;;https://www.wvamstelmeer.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r37990;Jachthaven Oude Haven Stavoren;;;52.88708;5.35607;10;10;;;;;;water;Rijkswaterstaat en OpenStreetMap
+r38052;Jachthaven WV Lekkerkerk;;Lekkerkerk;51.89833;4.70242;42;10;Steigers en boxen.;;;;;;Rijkswaterstaat
+r38116;Jachthaven 't Raboes Eemnes;;Eemnes;52.27131;5.33008;175;0;;;https://www.raboes.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r38124;Jachthaven passantenhaven Weert;Passantenhaven Weert;Weert;51.25784;5.70454;0;24;Maximum toegestane lengte: 10m. Maximum toegestane diepgang: 1,80m. Steigers en boxen. Melden bij brugwachter. Havengeld verschuldigd.;;https://www.weert.nl/passantenhaven;;;wifi;Rijkswaterstaat en OpenStreetMap
+r38164;Jachthaven Nieuwe Landbouwhaven Wolphaartsdijk;;Wolphaartsdijk;51.54989;3.81720;40;6;Diepte: MP-1,4m/MP-1,0m;;;;;;Rijkswaterstaat
+r38306;Jachthaven Industriehaven Zutphen;;;52.15918;6.18430;200;31;;;;;;;Rijkswaterstaat
+r38363;Jachthaven De Voorst Vollenhove;;;52.67015;5.93404;50;0;;;;;;;Rijkswaterstaat
+r38412;Jachthaven 't Haasje Kampen;;;52.54325;5.85737;10;50;;;;;;;Rijkswaterstaat
+r38424;Jachthaven De Meerkant Roelofarendsveen;;Roelofarendsveen;52.18613;4.63568;60;10;;;https://www.jachthavendemeerkant.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r38450;Jachthaven Port Brielle;;Brielle;51.91061;4.17560;80;0;Diepte: MP-2,4m/MP-1,2m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r38476;Jachthaven passantenhaven Wilsum;Passantenhaven;Wilsum;52.52686;5.95823;17;8;Diepte: NAP-1,0m. Steigers en boxen. Max. 2 x 24 uur.;;https://www.wilsum.info/dorpsbelangen/dorpsbelangen-haven.html;;;;Rijkswaterstaat en OpenStreetMap
+r38487;Jachthaven Schreiershaven Brielle;"ZeeVerkenners Centrum ""Oosterland""";Brielle;51.92215;4.15858;48;2;Diepte: MP-2,6m. Alleen voor Unie van watertoeristen.;;;;;;Rijkswaterstaat en OpenStreetMap
+r38720;Jachthaven WV De Block van Kuffeler Almere Buiten;Oostvaardersdiep;Almere Buiten;52.41928;5.22116;150;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r38723;Jachthaven Zwartewater 2 Zwartsluis;;Zwartsluis;52.63674;6.07383;150;30;Diepte: MP-2,30m. Steigers en boxen.;;;;;;Rijkswaterstaat en OpenStreetMap
+r38851;Jachthaven Schuttevaerhaven Meppel;;Meppel;52.69662;6.18225;60;0;Brug over invaart, hoogte MP+4,12m, wijdte 18,0m. Diepte haven: MP-1,60m. Boxen.;;;;;;Rijkswaterstaat en OpenStreetMap
+r38888;Jachthaven Marina Volendam;;Volendam;52.48987;5.08074;200;0;;0299320262;https://www.marinavolendam.nl;info@marinavolendam.nl;;;Rijkswaterstaat
+r38897;Jachthaven Oosthaven Urk;;;52.66053;5.59613;20;13;;;;;;;Rijkswaterstaat
+r39038;Jachthaven De Watergeus Zwartsluis;;Zwartsluis;52.64116;6.07531;65;0;Diepte: MP-2,00m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r39045;Jachthaven Oostra West-Knollendam;;West-Knollendam;52.51589;4.78917;167;0;;;;;;;Rijkswaterstaat
+r39192;Jachthaven De Griene Moune Joure;;Joure;52.97464;5.78595;200;0;;;;;;;Rijkswaterstaat
+r39213;Jachthaven Eiland Rakkenpolle Heeg;;Heeg;52.96055;5.61130;0;70;;;;;;;Rijkswaterstaat
+r39221;Jachthaven De Leine Meerwijck;;Meerwijck;53.13644;6.69425;220;10;Steigers en boxen.;;;;;;Rijkswaterstaat
+r39280;Jachthaven WSV Genderen;;Genderen;51.73113;5.09381;30;0;Diepte: NAP-1,50m. Steigers.;;;;;;Rijkswaterstaat
+r39316;Jachthaven Nederlof Geertruidenberg;;Geertruidenberg;51.70897;4.86151;21;0;Steigers.;;;;;;Rijkswaterstaat
+r39330;Jachthaven Zaadnoorddijk Uitgeest;;Uitgeest;52.53038;4.72561;400;40;Diepte: KP-2,20/KP-1,70. Jachtwerf in haven;;;;;;Rijkswaterstaat
+r39331;Jachthaven WSV Zierikzee;;;51.64399;3.91353;170;0;;0111414877;http://wvzierikzee.nl/;;;stroom,water;Rijkswaterstaat en OpenStreetMap
+r39410;Jachthaven De Witte Raaf Zwartewaal;;Zwartewaal;51.88537;4.22733;50;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r39461;Jachthaven Dutch maritiem Jachtbrokers Aalsmeer;;;52.26263;4.72459;25;0;;;;;;;Rijkswaterstaat
+r39516;Jachthaven Albrandswaardsehaven Poortugaal;;Poortugaal;51.84500;4.40612;20;0;Diepte: NAP-2,00m/NAP-1,00m.;;;;;;Rijkswaterstaat
+r39586;Jachthaven Nieuwe jachthaven Drimmelen;Jachthaven Biesbosch;Drimmelen;51.70839;4.81563;1400;0;Steigers en boxen.;0162682249;https://www.jachthavenbiesbosch.nl;;31;brandstof,helling,toilet;Rijkswaterstaat en OpenStreetMap
+r39756;Jachthaven passantenhaven Genemuiden;;Genemuiden;52.63026;6.03890;0;3;;;;;;;Rijkswaterstaat
+r39857;Jachthaven WV Oudega;Jachthaven Alddjip;Oudega;53.12167;5.99961;80;0;;0653703508;https://www.oudega.info/jachthaven-oudega/;;;;Rijkswaterstaat en OpenStreetMap
+r39880;Jachthaven Havenlock Ossenzijl;;Ossenzijl;52.81386;5.90895;40;20;Diepte: KP-1,7m.;;;;;;Rijkswaterstaat
+r40026;Jachthaven Aad Juffermans Warmond;;Warmond;52.19058;4.50389;100;3;;;;;;;Rijkswaterstaat en OpenStreetMap
+r40153;Jachthaven Kroon Giethoorn;;Giethoorn;52.72283;6.07713;55;0;Diepte: KP-1,70m/KP-1,60m. Boxen.;;;;;;Rijkswaterstaat
+r40171;Jachthaven Scoutinggroep Stichting Martin Gasman Kampen;;;52.56919;5.91699;12;0;;;;;;;Rijkswaterstaat
+r40330;Jachthaven WSW Ellewoutsdijk;Tijhaven Ellewoutsdijk;Ellewoutsdijk;51.38583;3.81739;30;0;Diepte: geul naar en haven NAP-2,00m.;0620163210;https://www.wsve.nl/;;;helling;Rijkswaterstaat en OpenStreetMap
+r40381;Jachthaven Grouster watersport Grou;;Grou;53.09487;5.84686;80;30;;;;;;;Rijkswaterstaat
+r40549;Jachthaven Sas van Gent;;;51.23552;3.80951;60;0;;;;;;;Rijkswaterstaat
+r40638;Jachthaven De Nieuwe Aanleg Almen;;Almen;52.16588;6.29791;0;12;Maximum ligtijd 3x24 uur. Diepte: KP-2,50m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r40681;Jachthaven Welgelegen Leeuwarden;;Leeuwarden;53.19380;5.83519;20;0;;;;;;;Rijkswaterstaat
+r40740;Florynhaven;;Schiedam;51.91937;4.40118;0;10;Passantenhaven.;;;;;;Rijkswaterstaat en OpenStreetMap
+r40762;Spaarneborghhaven;;Heemstede;52.35263;4.63460;25;0;Diepte: KP-1,50m.;;https://www.merlenhaven.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r40863;Jachthaven Oan 't Tjukemeer Echtenerbrug;;Echtenerbrug;52.87555;5.81677;35;35;;;;;;;Rijkswaterstaat
+r40953;Jachthaven Waterwolf Lauwerzijl;;Lauwerzijl;53.31478;6.35377;36;14;Diepte: KP-2,20m. Steigers en boxen.;0594597565;https://www.dewaterwolf.nl/jachthaven.htm;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r40981;Jachthaven Nieuwe Haven Urk;;;52.65974;5.59617;0;60;;;;;;;Rijkswaterstaat
+r41053;Jachthaven Heemhorst Watersport Aalsmeer;;Aalsmeer;52.27759;4.76659;40;4;;;;;;;Rijkswaterstaat
+r41081;Jachthaven Stichting Recreatiehaven Onderdendam;;Onderdendam;53.33675;6.58504;70;10;Maximum diepgang 1,50m.;0503049187;https://www.jh-onderdendam.nl/index.php;johanpruis@live.nl;;;Rijkswaterstaat en OpenStreetMap
+r41170;Jachthaven gemeentehaven Sliedrecht;;;51.81901;4.75821;240;0;;;;;;;Rijkswaterstaat
+r41413;Jachthaven Deenepolder Deeneplaat;;Deeneplaat;51.73546;4.72748;0;6;Maximaal 72 uur.;;;;;;Rijkswaterstaat
+r41531;Jachthaven Tweede Binnenhaven Vlissingen;;;51.44447;3.58771;63;0;;0113342302;https://www.slurink.nl/;hansweert@slurink.nl;;brandstof;Rijkswaterstaat en OpenStreetMap
+r41602;Jachthaven WSV Nautica Brielle;;Brielle;51.89391;4.21541;104;0;;;http://wsv-nautica.net/;;;;Rijkswaterstaat en OpenStreetMap
+r41610;Jachthaven Westerdijk Fa Eernewoude;;;53.12893;5.92903;10;0;;;;;;;Rijkswaterstaat
+r41615;Jachthaven Stenhuis Aalsmeer;;Aalsmeer;52.25609;4.71410;250;10;;0297325081;https://www.jachthavenstenhuis.nl;;;;Rijkswaterstaat en OpenStreetMap
+r41701;Jachthaven De Poel Lisse;;Lisse;52.22867;4.55192;30;0;Diepte: KP-1,50m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r41900;Jachthaven Stichting Jachthaven Nieuwesluis;;Nieuwesluis;52.84018;4.89231;40;0;;;;;;;Rijkswaterstaat
+r41962;Jachthaven Zijleinde Warmond;;;52.19597;4.53595;15;0;;;;;;brandstof;Rijkswaterstaat
+r42016;Jachthaven WRC De Brekken Lemmer;Voordewind;Lemmer;52.85529;5.68692;160;0;;0514563292;http://www.voordewind.nl/;post@voordewind.nl;;;Rijkswaterstaat en OpenStreetMap
+r42051;Jachthaven passantenhaven Hattem;Jachthaven Hattem;Hattem;52.47907;6.07060;150;24;Diepte: NAP-2,20m. Steigers.;0654946078;https://www.ijsseldeltamarina.nl;;;helling,water,wifi;Rijkswaterstaat en OpenStreetMap
+r42074;Jachthaven Alblasserdam;;;51.86012;4.65084;100;4;;;;;;;Rijkswaterstaat
+r42080;Jachthaven Marina Schokkerstrand Nagele;;Nagele;52.61193;5.75347;250;50;Diepte: MP-3,80m/MP-1,80m. Steigers en boxen.;0527652797;https://www.marinaschokkerstrand.nl/;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r42181;Jachthaven Briltil;Jachthaven Briltil;Briltil;53.24450;6.38718;18;60;;0594502174;https://www.jachthavenbriltil.nl;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r42218;Jachthaven De Ade Rijpwetering;;Rijpwetering;52.20699;4.58963;20;0;;;;;;;Rijkswaterstaat
+r42222;Jachthaven St. Nicolaasga;;St. Nicolaasga;52.91224;5.74889;350;50;;;https://www.wsv-stnic.nl/;;;brandstof;Rijkswaterstaat
+r42295;Jachthaven Nieuwe Buitenhaven Kampen;;Kampen;52.56610;5.90991;75;45;;0383323533;https://www.wsvdebuitenhaven.nl;havenmeester@wsvdebuitenhaven.nl;;;Rijkswaterstaat en OpenStreetMap
+r42374;Jachthaven Havenkom Dronten;;Dronten;52.52964;5.71019;70;5;Afmeren toegestaan met toestemming gemeente Dronten.;;;;;brandstof;Rijkswaterstaat
+r42434;Jachthaven De Watervriend Uitwelingerga;;Uitwelingerga;52.99714;5.71592;220;0;;;;;;brandstof,helling;Rijkswaterstaat en OpenStreetMap
+r42472;Jachthaven passantenhaven Cuijk;;Cuijk;51.72835;5.88418;0;10;Diepte: SP-2,00m=NAP+5,50m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r42488;Jachthaven Jachtservice Enkhuizen;;;52.68752;5.27109;40;0;;;;;;;Rijkswaterstaat
+r42626;Jachthaven Sophiahaven (Roompot Marina) Oosterschelde;;Kamperland;51.59270;3.71666;230;25;Diepte: NAP-8,6m./NAP-3,8m..;0113405110;https://www.roompotmarina.nl/;marina@roompot.nl;31;brandstof,douche,helling,kraan,restaurant,stroom,toilet,vuilwater,wasmachine,water,wifi;Rijkswaterstaat en OpenStreetMap
+r42682;Jachthaven Marina Westerdok Amsterdam;;Amsterdam;52.38570;4.89084;60;0;;;;;;;Rijkswaterstaat
+r42815;Jachthaven Marine WV De Haukes;;De Haukes;52.88499;4.93252;140;0;;;;;;;Rijkswaterstaat
+r42849;Jachthaven Roei- en Zeilvereniging Gorinchem;;;51.83344;4.96992;26;0;;;https://gorcumse.wordpress.com/;;;;Rijkswaterstaat en OpenStreetMap
+r42990;Jachthaven Laamens Akersloot;;Akersloot;52.56653;4.74361;40;0;;;;;;;Rijkswaterstaat
+r43041;Jachthaven Lorregat Puttershoek;De Waterlelie;Puttershoek;51.80524;4.57974;50;0;Diepte: NAP-1,50m/NAP-1,00m.;;;;;stroom;Rijkswaterstaat en OpenStreetMap
+r43086;Jachthaven Skipper Club Charter IJlst;;IJlst;53.01347;5.62599;24;0;Diepte: KP-3,00m/KP-0,80m.;;;;;;Rijkswaterstaat
+r43125;Jachthaven WV Drechtstad Zuidhaven Zuidplaat;;Zuidplaat;51.75260;4.72491;82;0;;;https://www.wsvdrechtstad.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r43230;Jachthaven Rijkshaven Willemstad;Jachthaven De Batterij;;51.69680;4.43519;180;0;;0168476595;https://jachthavendebatterij.nl;info@jachthavendebatterij.nl;31;toilet;Rijkswaterstaat en OpenStreetMap
+r43312;Jachthaven Wachthaven Maasbracht;;;51.14637;5.88245;0;12;;;;;;;Rijkswaterstaat en OpenStreetMap
+r43323;Jachthaven Grashaven Hoorn;;Hoorn;52.63305;5.06359;762;0;Diepte haven MP-3,10m.;0229215208;https://www.grashavenhoorn.nl/;;74;;Rijkswaterstaat en OpenStreetMap
+r43350;Jachthaven WSV De Wiel Heusden;;Heusden;51.73727;5.14007;260;40;Zie: bijzonderheden algemeen. Diepte: NAP-3,50m/NAP-1,50m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r43387;Jachthaven WV Vlietstreek 's-Gravenhage;;'s-Gravenhage;52.06390;4.34443;102;4;Diepte: KP-3,20m.;;;;;stroom,vuilwater;Rijkswaterstaat en OpenStreetMap
+r43420;Jachthaven De Roggebroek Stavoren;;Stavoren;52.88228;5.37787;170;0;Diepte: KP-2,20m.;0514681469;https://roggebroek.nl;info@roggebroek.nl;;stroom,wifi,brandstof;Rijkswaterstaat en OpenStreetMap
+r43632;Jachthaven Eindhovensche Jachtenvereniging Beatrix Eindhoven;;Eindhoven;51.44137;5.42455;65;10;Diepte: KP-2m/KP-1,9m.;;;;;brandstof,helling;Rijkswaterstaat en OpenStreetMap
+r43660;Jachthaven Thomas Yachting Sneek;;Sneek;53.02400;5.69034;30;0;Diepte: KP-1,40m.;;;;;;Rijkswaterstaat
+r43705;Jachthaven Jouster Watersport Joure;;Joure;52.97663;5.78025;100;0;"5 invaarten; winterberging.";;;;;;Rijkswaterstaat
+r43802;Jachthaven Waypoint Heeg;;Heeg;52.96728;5.61234;20;0;;;;;;;Rijkswaterstaat
+r43813;Jachthaven Abim watersport Ossenzijl;;;52.80973;5.91846;12;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r43876;Jachthaven Vissershaven Termunterzijl;;;53.30285;7.03632;50;25;;;;;;;Rijkswaterstaat
+r43924;Jachthaven De Onderneming Warga;Jachtwerf van der Werff;Warga;53.15422;5.84410;80;0;;;https://jachtwerfvdwerff.nl/;;;helling;Rijkswaterstaat en OpenStreetMap
+r44018;Jachthaven WV HWN Den Helder;;;52.95289;4.77932;75;0;;0640242970;https://wsvhwn.nl;;;vuilwater,brandstof;Rijkswaterstaat en OpenStreetMap
+r44023;Jachthaven De Stormvogel Warns;;Warns;52.88569;5.40665;150;0;Diepte: KP-2,40m/KP-1,80m.;0653447378;;;;douche,toilet;Rijkswaterstaat en OpenStreetMap
+r44153;Jachthaven Apollo Marina Amsterdam;;Amsterdam;52.34828;4.88587;20;0;;;;;;;Rijkswaterstaat
+r44199;Jachthaven 3 Maasbommel;;;51.82343;5.54711;72;0;;;;;;;Rijkswaterstaat
+r44201;Jachthaven Nieuwe Haven Grave;;;51.76197;5.73785;89;15;;;;;;;Rijkswaterstaat en OpenStreetMap
+r44216;Jachthaven WSV Windkracht 13 Ravenstein;;Ravenstein;51.79645;5.65762;60;10;Steigers. Tevens passantenhaven.;;;;;;Rijkswaterstaat
+r44316;Jachthaven Eldorado Plasmolen;;Plasmolen;51.73105;5.91710;260;30;Steigers. Diepte SP-4,0m=NAP+3,50m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r44485;Jachthaven Stichting Nieuwe Leeuwarder Leeuwarden;;Leeuwarden;53.19852;5.83183;600;0;;;https://www.leeuwarderjachthaven.nl/;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r44593;Jachthaven Boei 12 Steendam;;Steendam;53.27293;6.83386;250;20;Steigers.;;;;;;Rijkswaterstaat
+r44613;Jachthaven De Woudvennen Langweer;;Langweer;52.96113;5.74427;70;0;;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r44657;Jachthaven Nieuwe Insteekhaven Makkum;;;53.05515;5.39423;280;0;;0515231344;https://www.hollepoarte.nl;info@hollepoarte.nl;;;Rijkswaterstaat en OpenStreetMap
+r44683;Jachthaven WSOV Breewijd Den Helder;;;52.95158;4.78142;90;0;;;http://www.wscbreewijd.nl;;;vuilwater;Rijkswaterstaat en OpenStreetMap
+r44801;Jachthaven passantenhaven Winsum;Jachthaven Winsum;Winsum;53.15164;5.62771;0;20;Vaste brug over invaart.;;;;;;Rijkswaterstaat en OpenStreetMap
+r44806;Jachthaven WV De Thuishaven Wassenaar;Jachthaven Wassenaar;Wassenaar;52.15122;4.41318;260;12;;;;;;;Rijkswaterstaat en OpenStreetMap
+r44898;Jachthaven Stadshaven de Wiel / WSV Heusden;;Heusden;51.73637;5.13715;115;40;Zie: bijzonderheden algemeen. Diepte: NAP-3,50m/NAP-1,50m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r44995;Jachthaven 't Lamgat Zevenbergen;;Zevenbergen;51.62575;4.58784;41;25;Twee invaarten.;0653238608;;;;stroom;Rijkswaterstaat en OpenStreetMap
+r45100;Jachthaven Galamadammen;Galamadammen;Galamadammen;52.89833;5.46138;150;0;Diepte: KP-1,60-180m.;0514521346;https://www.galamadammen.nl/en/marina.html;info@galamadammen.nl;;;Rijkswaterstaat en OpenStreetMap
+r45183;Jachthaven Watersportvereniging Almere-Haven;;Almere;52.33098;5.22025;438;0;;0365317517;https://www.wsvalmerehaven.nl/;info@wsvalmerehaven.nl;;;Rijkswaterstaat
+r45191;Jachthaven Fransen Baarn;;Baarn;52.22097;5.31084;35;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r45272;Jachthaven Kuperus watersport Workum;;Workum;52.98133;5.45037;15;30;Diepte: KP-1,50m., 2 invaarten.;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r45380;Jachthaven WV HWN 2 Den Helder;;Den Helder;52.95397;4.77758;18;0;;;;;;;Rijkswaterstaat
+r45394;Jachthaven WV Oostvoorne;;Oostvoorne;51.92958;4.10529;125;10;;0181483846;https://www.wvoostvoorne.nl;;;;Rijkswaterstaat
+r45460;Jachthaven Admiraal Hasselt;;Hasselt;52.58566;6.09497;30;0;Diepte: MP-2,50m.;;;;;;Rijkswaterstaat
+r45606;Jachthaven WSV De Zeevang Edam;;Edam;52.51744;5.07269;155;0;Diepte: MP-2,20m.;0299350174;https://www.wsvdezeevang.nl/;;;helling;Rijkswaterstaat en OpenStreetMap
+r45609;Jachthaven Noord-Spuihaven Brielle;;Brielle;51.90680;4.16821;129;55;Bruggen over haven, Julianabrug (oph.) Hoogte: MP+ 1,90m. Wijdte7,0m. Rolbrug Hoogte: MP+ 2,00m Wijdte 6,4m;;;;;;Rijkswaterstaat
+r45714;Jachthaven De Klink Biddinghuizen;;Biddinghuizen;52.42903;5.77861;70;15;Diepte: MP-2,40m/ MP-1,50m.;0615083958;https://deklink.nl/jachthaven/;havenmeester@deklink.nl;;;Rijkswaterstaat en OpenStreetMap
+r45855;Jachthaven WV Geertruidenberg;;Geertruidenberg;51.70412;4.86620;150;0;Diepte: NAP-2,50m. Steigers. Maximum toegestane lengte: 12,50m.;;;;;;Rijkswaterstaat
+r45940;Jachthaven Joh. van de Meulen Sneek;;Sneek;53.02671;5.66625;12;0;Diepte: KP-2,00m. Schiphuizen;;;;;;Rijkswaterstaat
+r46095;Jachthaven WSV Plettenburg Nieuwegein;;Nieuwegein;52.01296;5.09803;20;20;;;;;;;Rijkswaterstaat en OpenStreetMap
+r46145;Jachthaven 3 Prins Mauritshaven Wessem;;;51.15785;5.88502;800;12;;;;;;;Rijkswaterstaat
+r46368;Jachthaven Hooidammen De Veenhoop;;De Veenhoop;53.10255;5.94975;30;20;;;;;;;Rijkswaterstaat
+r46387;Jachthaven De Werf Goes;;Goes;51.50874;3.89153;44;5;Diepte: KP-2,20m. Steigers en boxen.;0113216372;https://jachthavendewerf.nl/informatie-voor-passanten/;secretaris@jachthavendewerf.nl;;;Rijkswaterstaat en OpenStreetMap
+r46432;Jachthaven Nijezijl;Jachthaven Nijesyl;Nijezijl;53.00950;5.60685;0;25;;;;;;;Rijkswaterstaat en OpenStreetMap
+r46465;Jachthaven Industriehaven Loven Tilburg;;;51.57173;5.09955;20;0;;;;;;;Rijkswaterstaat
+r46470;Jachthaven 't Wiid Eernewoude;;Eernewoude;53.12776;5.93648;150;0;;;;;;vuilwater,water;Rijkswaterstaat en OpenStreetMap
+r46564;Jachthaven De Boeier West-Knollendam;;West-Knollendam;52.51660;4.78927;70;0;;;;;;;Rijkswaterstaat
+r46585;Jachthaven Buitenhaven Zuid Makkum;;;53.05433;5.40148;10;40;;;https://sudwestfryslan.nl/onderwerp/haven-makkum;;;stroom,vuilwater;Rijkswaterstaat en OpenStreetMap
+r46605;Jachthaven RYCB Wolphaartsdijk;;Wolphaartsdijk;51.54742;3.81331;100;0;Diepte: MP-2,1m/MP-1,5m;0113581496;https://www.rycb.be/jachthavens/rycb-jachthaven-wolphaartsdijk/;wolphaartsdijk@rycb.be;;;Rijkswaterstaat en OpenStreetMap
+r46695;Jachthaven Warmonderhek Warmond;;Warmond;52.18539;4.49116;150;0;Diepte: KP-2,00m.;;;;;;Rijkswaterstaat
+r46703;Jachthaven 1e Voorhaven Gorinchem;;;51.82887;4.96492;200;4;;;;;;;Rijkswaterstaat
+r46825;Jachthaven 2e Havenarm Deventer;;;52.24808;6.17376;25;0;;;;;;;Rijkswaterstaat
+r46829;Jachthaven passantenhaven Oosthuizen;;Oosthuizen;52.57554;4.99704;0;6;;;;;;;Rijkswaterstaat
+r46853;Jachthaven Marina Oolderhuuske;;Oolderhuuske;51.19642;5.94862;164;166;Diepte: SP-3,00m=NAP+13,85m.;;;;;helling;Rijkswaterstaat
+r46948;Jachthaven Voorhaven Rotterdam;;;51.90525;4.44823;20;0;;;;;;;Rijkswaterstaat
+r46976;Jachthaven Marina Stavoren;SkipsMaritiem - Marina Stavoren;Stavoren;52.88063;5.37222;330;100;Diepte: KP-2,80m.;0514684684;https://www.marinastavoren.nl/nl/marinastavoren;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r46994;Jachthaven Van der Pol Heeg;;;52.96867;5.62311;25;0;;;;;;;Rijkswaterstaat
+r47046;Jachthaven camping Westeinde Meppel;;;52.69636;6.18010;10;20;;;;;;;Rijkswaterstaat en OpenStreetMap
+r47048;Jachthaven Princehaven Delft;;Delft;52.00070;4.36430;20;0;;;;;;;Rijkswaterstaat
+r47157;Jachthaven Dollard Robben Nieuw Statenzijl;;Nieuw Statenzijl;53.23209;7.20798;12;0;;;;;;;Rijkswaterstaat
+r47166;Jachthaven Leechlan Grou;;Grou;53.11406;5.83874;30;0;;;https://www.jachtwerfleechlan.nl/;;;brandstof,helling;Rijkswaterstaat en OpenStreetMap
+r47194;Jachthaven Goes;Stadshaven;Goes;51.50606;3.89009;34;0;Diepte: KP-2,00m. Steigers en boxen.;0654300983;https://stadshavengoes.nl;;;douche,stroom,toilet;Rijkswaterstaat en OpenStreetMap
+r47198;Jachthaven Biddinghuizen;JH Biddinghuizen;Biddinghuizen;52.46025;5.69308;59;0;;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r47208;Jachthaven Karibu Yachting Woudsend;;Woudsend;52.94407;5.64125;60;15;;;;;;;Rijkswaterstaat
+r47288;Jachthaven Marina Stellendam;;Stellendam;51.82249;4.04851;420;0;Diepte: NAP-4,00m/NAP-3,00m. Boxen.;0187493769;https://www.marinastellendam.nl/;;31;brandstof;Rijkswaterstaat
+r47431;Jachthaven Botenclub De Voorst Kraggenburg;;;52.66882;5.93173;40;0;;;;;;;Rijkswaterstaat
+r47486;Jachthaven IJzeren Man Deeneplaat;;Deeneplaat;51.73561;4.72842;0;8;Maximaal 72 uur.;;;;;;Rijkswaterstaat
+r47528;Jachthaven Zijda Yachting bv Irnsum;;Irnsum;53.07395;5.80248;90;0;;;;;;brandstof;Rijkswaterstaat
+r47575;Jachthaven Bon Vinkeveen;;Vinkeveen;52.25251;4.94930;400;20;;;;;;kraan,restaurant;Rijkswaterstaat en OpenStreetMap
+r47591;Jachthaven Leerdam;;Leerdam;51.88892;5.09152;30;0;Zeil- en roeivereniging.;;;;;;Rijkswaterstaat
+r47692;Jachthaven 2 Waalwijk;;;51.71002;5.05639;25;0;;0416330096;http://www.wsvwaalwijk.nl/index.htm;info@wsvwaalwijk.nl;;;Rijkswaterstaat en OpenStreetMap
+r47714;Jachthaven Grote Haven Tiengemeten;;;51.74315;4.32199;0;5;;;;;;;Rijkswaterstaat
+r47728;Jachthaven Willemstad;;;51.69400;4.44164;240;70;;;;;;;Rijkswaterstaat
+r47911;Jachthaven 2 Oosthem;;Oosthem;53.01353;5.60166;10;0;;;;;;;Rijkswaterstaat
+r47938;Jachthaven De List Oostermeer;"Watersportbedrijf ""de Lits""";Oostermeer;53.17501;6.05203;80;0;;0512471482;https://delits.nl/nl/jachthaven;;;douche,toilet,vuilwater;Rijkswaterstaat en OpenStreetMap
+r47948;Jachthaven Meerzicht Blauwe Hand;;Blauwe Hand;52.69444;6.07404;50;25;In ontwerp. Boxen.;;;;;;Rijkswaterstaat
+r47958;Jachthaven Van Oversteeg Werkendam;;Werkendam;51.77818;4.76355;100;0;Steigers en boxen.;0183501633;https://jachthavenoversteeg.nl/en/camping-biesbosch/;;;;Rijkswaterstaat en OpenStreetMap
+r48065;Jachthaven WSV Eemland Baarn;;Baarn;52.22064;5.30871;90;4;;;https://www.wsv-eemland.nl/index.php?option=com_jumi&view=application&fileid=6&Itemid=146;;;;Rijkswaterstaat en OpenStreetMap
+r48144;Jachthaven Den Helder;;Den Helder;52.94912;4.77699;260;50;Maximum diepgang: 1,80m.;;;;;brandstof;Rijkswaterstaat
+r48147;Jachthaven passantenhaven De Woude;;;52.55471;4.77969;0;50;;;;;;;Rijkswaterstaat
+r48384;Jachthaven De Woudvaart Sneek;;Sneek;53.02817;5.66319;60;0;;;;;;;Rijkswaterstaat
+r48410;Jachthaven WSV Hellevoet Hellevoetsluis;;Hellevoetsluis;51.82403;4.13442;136;0;Diepte: KP-2,50m.;;;;;;Rijkswaterstaat
+r48424;Jachthaven De Oude Veerdam;Jachthaven Schiermonnikoog;Schiermonnikoog;53.46811;6.16724;0;120;Diepte: NAP-3,20m/NAP-3,00m.;0630010883;https://waddenhavenschiermonnikoog.nl/;;31;;Rijkswaterstaat en OpenStreetMap
+r48513;Jachthaven buitenhaven Schoonhoven;;Schoonhoven;51.94277;4.85014;10;10;Bevaarbaarheidsklasse I. Diepte: NAP-2,50m. Zie: bijzonderheden algemeen. Toegang tot de Vlist (alleen bevaarbaar voor kano's).;;;;;;Rijkswaterstaat
+r48561;Jachthaven Marine WSV Den Helder;;;52.95223;4.78039;30;0;;;http://www.marinewatersport.nl;;;vuilwater;Rijkswaterstaat en OpenStreetMap
+r48593;Jachthaven passantenhaven 2 Heeg;;Heeg;52.96179;5.60303;0;154;;;;;;;Rijkswaterstaat
+r48649;Jachthaven 4 Maasbommel;;;51.82343;5.54711;60;0;;;;;;;Rijkswaterstaat
+r48705;Jachthaven Dorpshaven Numansdorp;;;51.72491;4.43770;245;30;;0186652181;https://www.wsvnumansdorp.nl;wsvnumansdorp@telfort.nl;31;wifi;Rijkswaterstaat en OpenStreetMap
+r48717;Jachthaven De Watermolen Baam;;Baarn;52.21953;5.30700;25;2;;;;;;;Rijkswaterstaat
+r48914;Jachthaven De Koppoel Rijpwetering;;Rijpwetering;52.19617;4.58275;120;0;;0715018227;https://www.dekoppoel.nl/Home.html;;;;Rijkswaterstaat en OpenStreetMap
+r49066;Jachthaven Nova Portus Nieuwpoort;;Nieuwpoort;51.93745;4.86752;25;0;;;https://www.novaportus.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r49138;Jachthaven Industriehaven 2 Lemmer;;;52.83731;5.70359;130;0;;;;;;;Rijkswaterstaat
+r49143;Jachthaven Bellevue Sliedrecht;;Sliedrecht;51.81722;4.76697;4;0;;;;;;;Rijkswaterstaat
+r49151;Jachthaven 't Kombof De Woude;;;52.54729;4.77784;20;10;;;;;;;Rijkswaterstaat
+r49261;Jachthaven Overmeer;;Overmeer;52.25608;5.04298;30;0;;;;;;;Rijkswaterstaat
+r49267;Jachthaven Flevostrand Biddinghuizen;;Biddinghuizen;52.38174;5.63903;450;50;Diepte: MP-2,30m/ MP-1,40m.;0320288480;https://www.molecaten.nl/flevostrand/jachthaven;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r49426;Jachthaven Assema Penningsveer;;Penningsveer;52.39196;4.67390;20;0;;;;;;;Rijkswaterstaat
+r49438;Jachthaven HSV Gorinchem;;Gorinchem;51.83467;4.97268;145;0;Diepte: KP-1,50m.;;;;;;Rijkswaterstaat
+r49503;Jachthaven Kattenburgervaart Amsterdam;;Amsterdam;52.37473;4.92368;20;0;;;;;;;Rijkswaterstaat
+r49505;Jachthaven buitenhaven Marina Stavoren;;Stavoren;52.87609;5.35935;362;0;Diepte: MP-3,80m/KP-4,10m. Steigers en boxen.;0514684684;https://www.marinastavoren.nl/nl/marinastavorenbuitenhaven;;;douche,toilet,vuilwater,water,brandstof;Rijkswaterstaat en OpenStreetMap
+r49507;Jachthaven (1) Drachten;;Drachten;53.10388;6.04214;30;0;;;;;;;Rijkswaterstaat
+r49538;Jachthaven WV de Biesbosch/WV '87 Dordrecht;;Dordrecht;51.81693;4.69403;170;0;Steigers.;;;;;;Rijkswaterstaat
+r49611;Jachthaven Kosik 2 Harlingen;;Harlingen;53.17619;5.44581;15;0;;;https://www.koningshaven.frl/;info@kosikjachtwerf.nl;;;Rijkswaterstaat en OpenStreetMap
+r49620;Jachthaven Blauwe Beugel Aalsmeer;;Aalsmeer;52.25356;4.71138;125;50;;;;;;;Rijkswaterstaat
+r49645;Jachthaven Elzenaars Amersfoort;;;52.16635;5.37339;42;3;;;;;;;Rijkswaterstaat
+r49744;Jachthaven WSV Atlantique Stad aan 't Haringvliet;;Stad aan 't Haringvliet;51.74261;4.24610;260;20;Diepte: NAP-4,50m/NAP-3,25m. Steigers (drijvend) en boxen;;;;;brandstof;Rijkswaterstaat
+r49757;Jachthaven De Kemphaan Eembrugge;;Eembrugge;52.23270;5.31241;140;0;Brug over haven, hoogte 0,9m, wijdte 5,0m.;;;;;brandstof;Rijkswaterstaat
+r49791;Jachthaven Almere;;Almere;52.33314;5.22105;45;0;;;;;;;Rijkswaterstaat
+r49874;Jachthaven WSV De Oostvaarders Amsterdam;;Amsterdam;52.37207;4.92525;80;0;Boxen.;;;;;;Rijkswaterstaat en OpenStreetMap
+r49886;Jachthaven Eiland Nederhemert;;Nederhemert-Zuid;51.75786;5.15803;38;0;;;;;;;Rijkswaterstaat
+r49996;Jachthaven Balkengat Steenwijk;;Steenwijk;52.78717;6.09916;45;0;Diepte: KP-2,00m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r49998;Jachthaven Tjerkwerd;;Tjerkwerd;53.04030;5.49755;0;6;;;;;;helling;Rijkswaterstaat en OpenStreetMap
+r50039;Jachthaven Klompmaker Woudsend;;;52.94397;5.64291;20;0;;;;;;;Rijkswaterstaat
+r50093;Jachthaven Watersportcentrum Hermenzeil Waspik;;;51.71123;4.91841;250;0;;0162512854;http://www.hermenzeil.nl/;info@hermenzeil.nl;;;Rijkswaterstaat en OpenStreetMap
+r50133;Jachthaven Scheepwerf Geertman Zwartsluis;;Zwartsluis;52.64335;6.08306;350;0;Diepte: MP-1,90m/MP-1,70m. Steigers en boxen.;;;;;brandstof;Rijkswaterstaat
+r50139;Jachthaven passantenhaven Heerenveen;;;52.95945;5.90060;0;16;;;;;;;Rijkswaterstaat en OpenStreetMap
+r50252;Jachthaven passantenhaven Nederweert;Passantenhaven Nederweert;Nederweert;51.28227;5.75524;0;6;Steigers en boxen. Diepte 1,85 meter.;;;;;water;Rijkswaterstaat en OpenStreetMap
+r50266;Jachthaven VVV haven Eernewoude;;Eernewoude;53.12757;5.93553;65;0;;;;;;;Rijkswaterstaat
+r50299;Jachthaven Hoge Knarsluis Zeewolde;;Zeewolde;52.38489;5.53785;0;12;Brug (v) over invaart, Hoogte KP+2,70m, Wijdte 7,5m.;;;;;;Rijkswaterstaat
+r50341;Jachthaven WSV De Snap Neder-Hardinxveld;;;51.82308;4.86185;90;0;;0641040129;https://www.wsvdesnap.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r50392;Jachthaven De Bloemert Midlaren;;Midlaren;53.11885;6.69357;150;25;Hoogspanningslijn (KP+9,0m (veilige hoogte)) over invaart. Steigers en boxen.;;;;;;Rijkswaterstaat
+r50446;Jachthaven recreatievaart Vlissingen;;;51.45264;3.58738;10;0;;;;;;;Rijkswaterstaat
+r50639;Jachthaven De Vrijheid Warns;;Warns;52.88382;5.39927;180;0;Diepte: KP-1,80m.;;;;;brandstof;Rijkswaterstaat
+r50672;Jachthaven De Hudson Rotterdam;;Rotterdam;51.93388;4.44886;15;0;Diepte: KP-2,00m.;;;;;;Rijkswaterstaat
+r50679;Jachthaven WV Peter Hensen Oosterbeek;;;51.97266;5.84611;35;0;;;;;;;Rijkswaterstaat
+r50798;Jachthaven WSV Nulde Putten;;Putten;52.27247;5.53047;400;6;Diepte : MP-3,60m/ MP-1,90m..;0341352732;https://www.wsvnulde.nl/;wsvnulde@hetnet.nl;;vuilwater,brandstof;Rijkswaterstaat en OpenStreetMap
+r50836;Jachthaven zeilschool De Kikkert Wijckel;;;52.87312;5.64310;50;0;;;;;;;Rijkswaterstaat
+r50920;Jachthaven WV op 't End Uithuizen;;Uithuizen;53.40355;6.67636;20;15;;0621401763;http://www.wsvoptend.com/;;;;Rijkswaterstaat en OpenStreetMap
+r51266;Jachthaven Marina Barendrecht;Maritiem Centrum Barendrecht (Jachthaven en Jachtservice);Barendrecht;51.83146;4.55444;170;3;Diepte: NAP-2,20m/NAP-1,70m.;0786772445;https://www.recreatieparkdeoudemaas.nl/index.php/nl/jachthaven;Info@recreatieparkdeoudemaas.nl;;;Rijkswaterstaat en OpenStreetMap
+r51310;Jachthaven stichting Muiden;;Muiden;52.33336;5.07034;42;15;;;https://jachthavenmuiden.nl/;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r51438;Jachthaven JH Dolfijn Mook;;;51.74676;5.88439;60;0;;;;;;;Rijkswaterstaat
+r51519;Jachthaven WSV De Zuiderzee Urk;;Urk;52.65788;5.59879;80;20;Diepte: MP-1,8m/MP-1,0m. Steigers en boxen.;;;;;;Rijkswaterstaat en OpenStreetMap
+r51749;Jachthaven zwemmerwerf Zwaagwesteinde;;Zwaagwesteinde;53.25395;6.02508;10;0;;;;;;;Rijkswaterstaat
+r51782;Jachthaven 2 De Kooy;;;52.91301;4.80090;24;0;;;;;;;Rijkswaterstaat
+r51788;Jachthaven De Kooy;;;52.91301;4.80090;40;0;;;;;;;Rijkswaterstaat
+r51874;Jachthaven Koninklijke Marine Jacht Club Den Helder;;Den Helder;52.96106;4.78548;45;25;;;https://www.kmjc.eu/;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r51976;Jachthaven Waddenhaven Texel Oudeschild;;Oudeschild;53.04229;4.85621;190;250;Diepte 2,4 m (LW) - 4,0 m (HW);;https://www.waddenhavens.nl/texel;;31;brandstof,douche,helling,toilet;Rijkswaterstaat en OpenStreetMap
+r52027;Jachthaven Boarnstream Irnsum;;Irnsum;53.07526;5.80341;250;20;;;;;;brandstof;Rijkswaterstaat
+r52039;Jachthaven Noordland Binnenhaven Neeltje Jans;;Neeltje Jans;51.61712;3.68872;30;0;;;;;;;Rijkswaterstaat
+r52124;Jachthaven De Klop Utrecht;;;52.11820;5.09130;20;0;;;;;;;Rijkswaterstaat
+r52284;Jachthaven Akerboom Nieuwkoop;;Nieuwkoop;52.14499;4.77582;25;0;;;;;;;Rijkswaterstaat
+r52300;Jachthaven Cornelissen Gendt Hulhuizen;;;51.87750;5.99239;6;0;;;;;;;Rijkswaterstaat
+r52488;Jachthaven Kootstertille;;;53.21453;6.10501;12;1;;;;;;;Rijkswaterstaat en OpenStreetMap
+r52611;Jachthaven T. Postma Haskerdijken;;Haskerdijken;52.98961;5.88086;55;0;Diepte: KP-1,0m.;;;;;brandstof;Rijkswaterstaat
+r52623;Jachthaven Lemsterpoort Sloten;;Sloten;52.89274;5.64732;260;40;Diepte: KP-3,5m/KP-1,8m. steigers, boxen.;0514531668;https://www.lemsterpoort.nl/;info@lemsterpoort.nl;;;Rijkswaterstaat en OpenStreetMap
+r52670;Jachthaven De Eendragt Zevenhuizen;;Zevenhuizen;52.00158;4.55311;200;20;Diepte: KP-1,75m/KP-1,25m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r52681;Jachthaven 2 Buijshaven Enkhuizen;;Enkhuizen;52.69821;5.28890;190;0;Diepte 2,4-3,3 m.;;https://www.buyshaven.nl/;;31;;Rijkswaterstaat en OpenStreetMap
+r52737;Jachthaven Van Elp Lochem;Jachthaven Lochem;Lochem;52.16694;6.38337;10;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r52857;Jachthaven Brederwiede Giethoorn;;Giethoorn;52.72135;6.07723;10;0;Boxen.;;;;;;Rijkswaterstaat
+r52925;Jachthaven Achter 't Veer Geldermalsen;;Geldermalsen;51.88507;5.28572;180;8;;;https://www.wsvachtertveer.com/reserveren;;;helling;Rijkswaterstaat en OpenStreetMap
+r53000;Jachthaven WV Oolde Lende Wolvega;Jachthaven De Linde;Wolvega;52.85502;6.01935;20;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r53063;Jachthaven 2 Admiraal Hasselt;;Hasselt;52.58598;6.09470;74;0;;;;;;;Rijkswaterstaat
+r53149;VanWijk Jachthaven;;Oldemarkt;52.82643;5.96800;90;15;;;;;;;Rijkswaterstaat
+r53224;Jachthaven 2 Aquacentrum Bremerbergse Hoek Biddinghuizen;;Biddinghuizen;52.41412;5.74545;100;0;Diepte: MP-3,00m/ MP-1,50m.;0321331635;https://www.aquacentrum.nl/nl/jachthaven/jachthaven;;;;Rijkswaterstaat en OpenStreetMap
+r53233;Jachthaven Keimpema Eernewoude;;Eernewoude;53.13307;5.94957;30;0;;;;;;;Rijkswaterstaat
+r53256;Jachthaven Wijnhaven Dordrecht;;Dordrecht;51.81878;4.67053;120;30;Diepte: NAP-2,80m/NAP-2,30m. Brug (Boombrug) over invaart, wijdte 7,70m, hoogte gesloten NAP+2,56m.;0648669038;https://wsvwijnhaven.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r53346;Jachthaven Ammerzoden;Jachthaven Het Oude Veerhuis;Ammerzoden;51.74440;5.22182;150;20;Diepte: NAP-1,86m. Steigers en boxen.;;;;;;Rijkswaterstaat en OpenStreetMap
+r53462;Jachthaven WSV Scheerwolde;;Scheerwolde;52.75327;6.01582;17;0;Diepte: KP-1,4m. Steigers en Boxen;;;;;;Rijkswaterstaat
+r53488;Jachthaven Marenland Winsum;;Winsum;53.33220;6.51014;55;25;;0595442750;https://www.marenland.nl/;info@marenland.nl;;stroom,vuilwater;Rijkswaterstaat en OpenStreetMap
+r53527;Jachthaven Hatenboer Roermond;;Hatenboer;51.19147;5.96253;500;0;Diepte: SP-3,00m=NAP+13,85m.;;;;;;Rijkswaterstaat
+r53598;Jachthaven Oude Haven Drimmelen;;;51.71206;4.80864;150;5;;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r53891;Jachthaven WSV Scharendijke;Jachthaven Scharendijke;Scharendijke;51.73888;3.84850;850;12;;0111671264;https://www.jachthavenscharendijke.nl/;havenmeester@wvscharendijke.nl;;douche,toilet,water;Rijkswaterstaat en OpenStreetMap
+r53940;Jachthaven Meerenpoort bv Echtenerbrug;;Echtenerbrug;52.87436;5.82030;110;0;Diepte: KP-2,0m/KP-1,5m. Twee invaarten.;0514541463;https://www.merenpoort.com/de/;;;wifi;Rijkswaterstaat en OpenStreetMap
+r53992;Jachthaven Pro Aqua Yachting Meppel;Waterpark Noord;Meppel;52.70705;6.18843;120;0;Diepte: MP-1,50 meter.;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r54063;Jachthaven JH Welgelegen Oegstgeest;;;52.18339;4.49055;40;0;;;https://jachthavenwelgelegen.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r54100;Jachthaven Industriehaven Weesp;;Weesp;52.30685;5.02528;110;0;Diepte: KP-4,60m.;;;;;;Rijkswaterstaat
+r54133;Jachthaven Spuihaven Schiedam;;Schiedam;51.89775;4.40104;120;0;Diepte: NAP-3,00m/NAP-2,50m.;;;;;;Rijkswaterstaat
+r54314;Jachthaven Breehorn Woudsend;;;52.94395;5.64335;10;0;;;;;;;Rijkswaterstaat
+r54324;Jachthaven Marina Makkum;Marina Makkum;Makkum;53.05484;5.38897;600;0;Diepte: MP-3,30 meter.;0515231344;https://www.hollepoarte.nl;info@hollepoarte.nl;;brandstof,wasmachine;Rijkswaterstaat en OpenStreetMap
+r54358;Jachthaven passantenhaven Lochem;Passantenhaven;Lochem;52.16499;6.42133;0;10;Maximum ligtijd 3x24 uur. Diepte: KP-1,50m. Overlaat voor de berkel mondt uit in de haven.;;;;;;Rijkswaterstaat en OpenStreetMap
+r54655;Jachthaven Oude Buitenhaven Kampen;;Kampen;52.56553;5.91127;0;20;Diepte: NAP-2,70m. Steigers en boxen. Toestemming havenmeester.;0383323533;https://www.wsvdebuitenhaven.nl;havenmeester@wsvdebuitenhaven.nl;;;Rijkswaterstaat en OpenStreetMap
+r54674;Jachthaven 2 De Veenhoop;;De Veenhoop;53.09780;5.94409;17;0;;;;;;;Rijkswaterstaat
+r54770;Jachthaven Dokhaven Middelburg;;Middelburg;51.49940;3.62208;107;4;Brug (klapbrug) over invaart. Wijdte 18,0m, hoogte gesloten KP+3,65 m.;;;;;;Rijkswaterstaat
+r54975;Jachthaven Pekela;Jachthaven Oude Pekela;Oude Pekela;53.11375;7.02751;80;0;Brug over invaart: wijdte 6,0m, doorvaarthoogte KP+3,0m. Diepte haven: KP-2,0m. Steigers en boxen.;;;;;;Rijkswaterstaat en OpenStreetMap
+r55104;Jachthaven Wanssum;Jachthaven Wanssum;Wanssum;51.53804;6.07890;170;0;Diepte: SP-2,00m=NAP+8,85m. Steigers.;0653182248;https://www.jachthavenwanssum.nl;info@jachthavenwanssum.nl;31;brandstof;Rijkswaterstaat en OpenStreetMap
+r55224;Jachthaven 2 zeilschool Balk;;;52.90359;5.59512;20;0;;;;;;;Rijkswaterstaat
+r55231;Jachthaven 2 It Ges Sneek;;Sneek;53.02336;5.69669;40;0;Diepte: KP-2,00m. Tevens diverse jachtweven.;;;;;;Rijkswaterstaat
+r55248;Jachthaven Termunterzijl;;Termunterzijl;53.30003;7.03451;10;0;;;;;;brandstof;Rijkswaterstaat
+r55380;Jachthaven Oostendam Hendrik-Ido-Ambacht;;Hendrik-Ido-Ambacht;51.85512;4.65187;54;0;Bevaarbaarheidsklasse: II. Diepte: NAP-1m.;;;;;;Rijkswaterstaat
+r55439;Jachthaven Bruinisse;Jachthaven Bruinisse;Bruinisse;51.67050;4.08564;608;60;Steigers en boxen. Diepte: MP-2,2m.;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r55487;Jachthaven Renautic Penningsveer;;Penningsveer;52.39230;4.67374;10;0;;;;;;;Rijkswaterstaat
+r55523;Jachthaven camping Ronduite;De Ronduite;Ronduite;52.68964;6.04345;90;0;Diepte: KP-1,40m. Steigers en boxen.;0527246456;https://deronduite.nl;;;;Rijkswaterstaat en OpenStreetMap
+r55560;Jachthaven WSV Woudrichem;;Woudrichem;51.81668;5.00757;76;0;Diepte: NAP-1,50m.;;;;;helling;Rijkswaterstaat en OpenStreetMap
+r55706;Jachthaven WSV Haringvliet Hellevoetsluis;;Hellevoetsluis;51.82625;4.13619;120;0;Diepte: KP-3,0m.;;;;;;Rijkswaterstaat
+r55738;Jachthaven zeilhaven Lelystad;;Lelystad;52.49584;5.43433;15;0;;;;;;;Rijkswaterstaat
+r55768;Jachthaven ADVH Huizen;;Huizen;52.30801;5.24296;210;0;;;;;;;Rijkswaterstaat
+r55782;Jachthaven 2 2e Haven Scheveningen;;;52.09719;4.26735;292;70;;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r55924;Jachthaven passantenhaven Blokzijl;Haven de Kolk;Blokzijl;52.72560;5.95862;16;100;Diepte: KP-1,65m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r55982;Jachthaven Erkemederstrand Putten;;Putten;52.26456;5.48824;100;10;Diepte: MP-1,6/MP-0,9m.;0365228421;https://www.erkemederstrand.nl/nl/jachthaven-flevoland-camping;info@erkemederstrand.nl;;brandstof;Rijkswaterstaat en OpenStreetMap
+r56020;Jachthaven Harcos watersport Balk;;;52.90057;5.58693;10;10;;0651150589;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r56110;Jachthaven Molenstreek Veendam;;Veendam;53.10302;6.88233;0;20;;0598652450;https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_ontspanning/Vaarrecreatie;;;;Rijkswaterstaat en OpenStreetMap
+r56143;Jachthaven 2 De Ankerplaats Kortenhoef;;Kortenhoef;52.22622;5.08506;40;0;3 invaarten.;;;;;brandstof;Rijkswaterstaat
+r56153;Jachthaven 2 VVV haven Eernewoude;;Eernewoude;53.12757;5.93553;80;0;;;;;;;Rijkswaterstaat
+r56202;Jachthaven Garnwerd;;;53.30484;6.49505;30;30;;0594628130;https://garnwerdaanzee.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r56216;Jachthaven Stichting Het Zwolse Watersport Centrum Zwolle;;Zwolle;52.52989;6.07141;140;0;Boxen.;;;;;;Rijkswaterstaat
+r56277;Jachthaven De Rakken Woudsend;;Woudsend;52.94653;5.62924;250;50;;0514591525;https://www.derakken.nl/de/;info@derakken.nl;;wifi;Rijkswaterstaat en OpenStreetMap
+r56315;Jachthaven Steelhaven La Bonne Aventure / WV Nautilus Roermond;;Roermond;51.19120;5.97650;850;35;Steigers. Diepte SP-3,00m=NAP+13,85m.;;;;;kraan;Rijkswaterstaat en OpenStreetMap
+r56426;Jachthaven Fokhaven Rotterdam;;Rotterdam;51.92970;4.43880;150;0;Diepte: KP-2,20m/KP-1,25m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r56440;Jachthaven Meppel;;Meppel;52.69082;6.16132;75;15;Diepte: MP-1,70m/MP-1,50m. Boxen.;;;;;brandstof;Rijkswaterstaat
+r56492;Jachthaven De Brasem Oude Wetering;;Oude Wetering;52.20404;4.64909;130;10;;;https://www.jachthavendebrasem.nl/index.php/nl/;;;;Rijkswaterstaat en OpenStreetMap
+r56529;Jachthaven Lindenberghaven Nijmegen;;Nijmegen;51.84980;5.86875;0;40;Diepte: NAP+3,80m. Steigers (drijvend). Maximale toegestane lengte 15m. Maximum ligtijd 2x24 uur.;;;;;;Rijkswaterstaat en OpenStreetMap
+r56663;Jachthaven 't Swaentje West-Knollendam;;West-Knollendam;52.51609;4.78920;180;0;;;;;;;Rijkswaterstaat
+r56697;Jachthaven Westhaven Urk;;;52.66053;5.59613;56;16;;;;;;;Rijkswaterstaat
+r56699;Jachthaven Houthaven Zutphen;;Zutphen;52.14972;6.18355;40;0;Diepte: NAP+0,00m. Steigers.;;;;;;Rijkswaterstaat en OpenStreetMap
+r56746;Jachthaven passantenhaven Veendam;;Veendam;53.10397;6.88077;0;12;;;;;;;Rijkswaterstaat
+r56796;Jachthaven Vermeulen / WV Neusen Terneuzen;;Terneuzen;51.33253;3.82267;40;0;;0612735346;https://www.wvneusen.nl;;;;Rijkswaterstaat en OpenStreetMap
+r57078;Jachthaven passantenhaven Geertruidenberg;;Geertruidenberg;51.70035;4.86750;0;10;Steigers.;;;;;;Rijkswaterstaat
+r57082;Jachthaven De Rhoonse Grienden Rhoon;Jachthaven Rhoon;Rhoon;51.84232;4.42350;320;4;Diepte: NAP-2,40m/NAP-1,50m.;0105012270;https://www.jachthavenrhoon.nl/;info@jachthavenrhoon.nl;;brandstof;Rijkswaterstaat en OpenStreetMap
+r57098;Jachthaven werkhaven Oost-Vlieland;;;53.29351;5.09317;50;250;;0562451729;https://www.waddenhavenvlieland.nl/;info@havenvlieland.nl;12;brandstof,douche,helling,stroom,toilet,vuilwater,wasmachine,water,wifi;Rijkswaterstaat en OpenStreetMap
+r57205;Jachthaven Roggebotsluis;;;52.53784;5.85916;170;0;Diepte:MP-2,00m/MP-1,40m.;0383312402;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r57213;Jachthaven T. de Jong Wartena;;Wartena;53.14989;5.90013;80;0;Depte: KP-1,00 meter.;;;;;;Rijkswaterstaat
+r57240;Jachthaven WV Zuidergat Raamsdonksveer;Gemeentelijke Jachthaven;Raamsdonksveer;51.69786;4.86677;45;0;Diepte: NAP-2,0m/NAP-1,80m. Steigers en boxen.;0162579579;https://www.geertruidenberg.nl/cultuur-en-vrije-tijd/ligplaats-jachthaven;;;;Rijkswaterstaat en OpenStreetMap
+r57326;Jachthaven WV De Ank Doetinchem;;Doetinchem;51.96611;6.28230;125;25;Steigers en boxen. Diepte: SP-2,80m=NAP+7,20m.;;;;;helling;Rijkswaterstaat en OpenStreetMap
+r57330;Jachthaven Bijvoet Boatservice Broek op Langedijk;;Broek op Langedijk;52.66760;4.80230;30;0;Maximum diepgang: 1,20m.;;;;;brandstof;Rijkswaterstaat
+r57346;Jachthaven 2 Stavoren;;;52.87975;5.36589;30;0;;0514684684;https://www.marinastavoren.nl/nl/marinastavoren;;;;Rijkswaterstaat en OpenStreetMap
+r57362;Jachthaven Klompenpierik Ossenzijl;;Ossenzijl;52.79299;5.93456;0;12;Diepte: KP-1,50 meter.Maximum ligduur: 2 x 24 uur.;;;;;;Rijkswaterstaat
+r57466;Jachthaven 2 Reline Yachts Steenwijk;;Steenwijk;52.77542;6.08755;4;0;;;;;;;Rijkswaterstaat
+r57468;Jachthaven De Swette Oldeboorn;Swettehaven Aldeboarn;Oldeboorn;53.04840;5.89795;50;0;Brug (bb) over haven, hoogte 0.9m, wijdte 4,3m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r57579;Jachthaven Ouwehand Warmond;;Warmond;52.19098;4.50329;40;0;;;;;;;Rijkswaterstaat
+r57647;Jachthaven Blei Hetterschijt Zwartsluis;;;52.64021;6.07379;34;0;;;;;;;Rijkswaterstaat
+r57663;Jachthaven Zuiderzee Yachting Emmeloord;Jachthaven;Emmeloord;52.72623;5.76860;34;10;Diepte: KP-2,00m. Steigers en boxen.;;;;;;Rijkswaterstaat en OpenStreetMap
+r57686;Jachthaven Sint Annaland;;;51.60496;4.11054;281;30;;0166653079;https://www.wsv-sint-annaland.nl/;havenmeester@wsv-sint-annaland.nl;31;douche,stroom,water,wifi;Rijkswaterstaat en OpenStreetMap
+r57774;Jachthaven camping Wijde Aa Woubrugge;;Woubrugge;52.17744;4.62121;80;0;;;;;;;Rijkswaterstaat
+r57945;Jachthaven De Bearshoeke Oudega;;Oudega;52.99301;5.54498;55;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r58028;Jachthaven Westerhaven Medemblik;;Medemblik;52.77019;5.10404;150;20;Diepte: NAP-3,00m/NAP-2,50m. Havenkantoor.;;;;;water;Rijkswaterstaat en OpenStreetMap
+r58086;Jachthaven De Overkant Aalsmeer;;Aalsmeer;52.26763;4.73850;0;24;;;;;;;Rijkswaterstaat
+r58121;Jachthaven Zevenbergen;;Zevenbergen;51.64744;4.60930;20;6;;;;;;;Rijkswaterstaat
+r58216;Jachthaven Andijk;;Andijk;52.74399;5.18331;150;20;;;;;;;Rijkswaterstaat
+r58237;Jachthaven Kroes Kampen;;Kampen;52.56554;5.91612;50;0;;;;;;;Rijkswaterstaat
+r58353;Jachthaven Gemeente Elburg;;Elburg;52.45246;5.82825;107;0;Diepte: MP-1,60m/MP-1,30m;0651490030;;;;;Rijkswaterstaat en OpenStreetMap
+r58630;Jachthaven passantenhaven Broek op Langedijk;;Broek op Langedijk;52.67354;4.80985;0;20;Diepte: KP-2,50m.;;;;;;Rijkswaterstaat
+r58645;Jachthaven Lageland;;;53.23519;6.71028;0;9;;;;;;;Rijkswaterstaat en OpenStreetMap
+r58682;Jachthaven WSV De Waterman Heenvliet;;Heenvliet;51.87237;4.23767;71;1;;;;;;;Rijkswaterstaat
+r58689;Jachthaven Nieuwe Haven Spakenburg;;Spakenburg;52.25640;5.38135;165;0;Diepte: MP-2,50m/MP-1,80m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r58700;Jachthaven Aquacentrum Bremerbergse Hoek Biddinghuizen;;Biddinghuizen;52.41426;5.74336;350;20;Diepte: MP-3,00m/ MP-1,50m.;0321331635;https://www.aquacentrum.nl/nl/jachthaven/jachthaven;;;;Rijkswaterstaat en OpenStreetMap
+r58751;Jachthaven WV Oud Delfshaven Rotterdam;;Rotterdam;51.90462;4.44884;40;0;Diepte: KP-3,00m.;0104772462;;;;;Rijkswaterstaat en OpenStreetMap
+r739993;Jachthaven WV Giesbeek;;Giesbeek;51.99427;6.06260;350;0;;;https://www.wsvgiesbeek.nl/;post@wsvgiesbeek.nl;;;Rijkswaterstaat
+r740314;Jachthaven Roeibotenhaven Hengelsportvereniging Wisch Etten;;Etten;51.91480;6.35084;20;0;;;;;;;Rijkswaterstaat
+r740343;Jachthaven JH De Rietvoorn Doetinchem;;;51.96666;6.27729;40;0;;;;;;;Rijkswaterstaat
+r740421;Jachthaven Winsum;JH Winsum;Winsum;53.33320;6.52355;20;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r740499;Jachthaven 2 Oostmahorn;;;53.37848;6.17017;20;0;;;;;;;Rijkswaterstaat
+r740774;Jachthaven Stadshaven Appingedam;;Appingedam;53.31911;6.85664;40;0;;0596682881;https://www.jachthavenappingedam.nl;;;douche,toilet;Rijkswaterstaat en OpenStreetMap
+r740842;Jachthaven Dijkzicht Zwolle;;Zwolle;52.52782;6.07049;200;0;3 invaarten.;;;;;;Rijkswaterstaat
+r740980;Jachthaven Contessa Marina Ossenzijl;;Ossenzijl;52.81337;5.91376;40;0;;;;;;;Rijkswaterstaat
+r741080;Jachthaven Vissershaven Lauwersoog;;;53.40966;6.19829;0;60;;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r5979408;Jachthaven Leeuwarden;Blitsaerd Haven;Leeuwarden;53.21768;5.82898;50;0;;;https://www.blitsaerd.nl/ligplaatsen-vaarwater;;;;Rijkswaterstaat en OpenStreetMap
+r5979456;Jachthaven WSV Kraggenburg;;;52.66812;5.90254;60;0;;;https://wsvkraggenburg.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r5979503;Jachthaven De Fister;;Follega;52.88708;5.73690;12;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r5979633;Jachthaven spoorweghaven Den Helder;;Den Helder;52.94961;4.77820;40;0;;;;;;;Rijkswaterstaat
+r5979701;Jachthaven Mensink Yachting Enkhuizen;;;52.70158;5.29207;20;0;;;;;;;Rijkswaterstaat
+r5979716;Jachthaven Tsjerne-Hannen Oudega;;Oudega;52.99231;5.54554;40;0;;;;;;;Rijkswaterstaat
+r5979760;Jachthaven Friso Bouwgroep Sneek;;Sneek;53.02685;5.68040;10;0;;;;;;;Rijkswaterstaat
+r5979771;Jachthaven Medemblik;;;52.76774;5.09750;50;0;;;;;;;Rijkswaterstaat
+r5979773;Jachthaven Amsteldiep Van Ewijcksluis;;;52.88620;4.87456;35;0;;0223531667;https://www.wvap.nl;;;;Rijkswaterstaat en OpenStreetMap
+r5979863;Jachthaven It Kattegat Ried;Jachthaven Ried;Ried;53.22522;5.59173;14;0;;0517269297;https://www.it-kattegat.nl/;mennievanreeuwijk@hotmail.com;;;Rijkswaterstaat en OpenStreetMap
+r5979912;Jachthaven passantenhaven Heeg;;Heeg;52.96690;5.61245;0;10;;;;;;;Rijkswaterstaat
+r5979917;Jachthaven Waddenhaven Den Oever;;Den Oever;52.93829;5.03795;0;25;;0883215000;;contact@hollandskroon.nl;;;Rijkswaterstaat en OpenStreetMap
+r5980036;Jachthaven Mikpunt Watersport Sneek;;Sneek;53.02803;5.67785;10;0;;;;;;;Rijkswaterstaat
+r5980161;Jachthaven zeilschool Rufus Broek;;Broek;52.99363;5.75276;30;0;;0513412594;https://www.rufus.nl;;;;Rijkswaterstaat en OpenStreetMap
+r5980207;Jachthaven De Liede Haarlem;;Haarlem;52.37714;4.67773;15;0;;;;;;;Rijkswaterstaat
+r5980316;Jachthaven 2 Huizen;;;52.31054;5.24361;20;0;;0355281222;https://www.huizen.nl/Toerisme_Vrije_tijd/Jachthavens/Gemeentelijke_haven;;31;;Rijkswaterstaat en OpenStreetMap
+r5980330;Jachthaven 2 Heeg;;Heeg;52.96864;5.62391;0;0;Nieuwe haven met jachtwerven.;;;;;;Rijkswaterstaat
+r5980352;Jachthaven Vlissingen;;;51.43248;3.57474;100;0;;;;;;;Rijkswaterstaat
+r5980371;Haarlemsche Jachtclub;;Haarlem;52.40634;4.67025;150;0;;;;;;;Rijkswaterstaat
+r5980381;Jachthaven Antaris Shipyard Woudsend;;Woudsend;52.94392;5.64388;10;0;;;;;;;Rijkswaterstaat
+r5980449;Jachthaven Scharsterbrug;;Scharsterbrug;52.94456;5.78258;24;20;;;;;;;Rijkswaterstaat
+r7069219;Jachthaven Watersportclub Treech '42 Maastricht;;Maastricht;50.83724;5.69664;98;0;SP-4,0m=NAP+40,0m. Steigers.;;https://www.treech42.nl/;info@treech42.nl;;helling;Rijkswaterstaat en OpenStreetMap
+r7069242;Jachthaven 't Wilgerak Schoonhoven;;Schoonhoven;51.94205;4.86177;80;0;Diepte: NAP-2,50m. Kadelengte: 200m. Steigers en boxen.;0182382836;https://www.wilgerak.nl;;;helling;Rijkswaterstaat en OpenStreetMap
+r7069302;Jachthaven WSV Blinckvliet Zuidland;;Zuidland;51.80468;4.26415;250;20;Diepte: NAP-1,86m/NAP-0,46m.;0623248312;https://wsvblinckvliet-site.e-captain.nl/;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r7069319;Jachthaven 2 Noordschans;;Noordschans;51.68164;4.52686;550;10;Diepte: NAP-2,0m. Steigers.;;;;;;Rijkswaterstaat
+r7069334;Jachthaven WV Gouda;;;52.01200;4.69055;30;5;;0614884345;https://www.watersportvereniging-gouda.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r7069410;Jachthaven De Ondervloed Gorinchem;;;51.83419;4.97830;30;0;;;;;;;Rijkswaterstaat
+r7069558;Jachthaven Waterkant Dinteloord;;Dinteloord;51.65016;4.38168;400;0;Diepte: KP-1m/KP-2,50m. Steigers en boxen. Melden bij havenmeester.;0167522553;https://www.waterkantbv.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r7069561;Jachthaven Helius Hellevoetsluis;;Hellevoetsluis;51.82295;4.12040;210;0;Diepte: NAP-4,30m/NAP-1,90m. Melden bij havenmeester. Watersportverenigingen Helius, Hellevoetsluis, Marina Cape Helius en Haringvliet.;;;;;wifi;Rijkswaterstaat en OpenStreetMap
+r7069608;Jachthaven Strijensas;Jachthaven Strijensas;Strijensas;51.71396;4.58791;330;40;;;https://www.jachthavenstrijensas.nl/;;;helling,restaurant,vuilwater,brandstof;Rijkswaterstaat en OpenStreetMap
+r7069620;Jachthaven Steurgat;;Steurgat;51.80084;4.87662;40;0;Diepte: NAP-3,50m/NAP-3,00m.;;;;;;Rijkswaterstaat
+r7069684;Jachthaven De Steur Steurgat;;Steurgat;51.80238;4.87523;80;0;Steigers en boxen;;;;;brandstof;Rijkswaterstaat en OpenStreetMap
+r7069743;Jachthaven Oud-Beijerland;WSV Het Spui;Oud-Beijerland;51.82910;4.41187;153;5;Keersluis in invaart, wijdte 8,00m, drempeldiepte NAP-2,05.;0615136782;https://www.wsvhetspui.nl/;;;douche,kraan,toilet,vuilwater,water;Rijkswaterstaat en OpenStreetMap
+r7069795;Jachthaven Krimpen aan den IJssel;;Krimpen aan den IJssel;51.92436;4.59573;20;0;Diepte: NAP-2,50m.;;;;;;Rijkswaterstaat
+r7069811;Jachthaven Motorkanaal / Aeolus Amsterdam;;Amsterdam;52.38072;4.91997;60;5;Wijdte doorvaart: 8,0m. Steigers en boxen.;;https://www.wsv-aeolus.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r7069864;Jachthaven WSV IJsselmonde Rotterdam;;Rotterdam;51.90254;4.55655;195;0;Diepte: NAP-3,80m/NAP-1,10m.;0104828333;https://wsv-ijsselmonde.nl/;;31;;Rijkswaterstaat en OpenStreetMap
+r7069920;Jachthaven Nieuw-Beijerland;WSV Nieuw-Beijerland;Nieuw-Beijerland;51.81291;4.33372;30;2;Diepte: NAP-1,89m/NAP-0,69m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r7069922;Jachthaven Beusichem;;Beusichem;51.96171;5.28393;100;20;Boxen. Diepte haven: NAP+1,0m.;;;;;;Rijkswaterstaat en OpenStreetMap
+r7069934;Jachthaven WV Randwijck Maastricht;;Maastricht;50.82860;5.69975;80;2;Diepte: SP-1,80m=NAP+42,20m. Maximum toegestane lengte 7,0m. Steigers.;0433614437;https://www.wsvrandwijck.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r7069967;Jachthaven MWC en Canoclub Maastricht;WSV MCC;Maastricht;50.83314;5.69538;43;0;Maximum snelheid: 5 km/u. Steigers en boxen. Diepte: SP-0,80m=NAP+43.20m.;0433219685;https://www.mccmaastricht.nl/;info@mccmaastricht.nl;;helling;Rijkswaterstaat en OpenStreetMap
+r7069985;Jachthaven passantenhaven Oude Haven Venlo;Stadshaven De Weerdsprong;Venlo;51.37147;6.16717;0;30;Over de haven ligt een vaste brug (H= 6,0 m.);;https://www.wsvdemaasvenlo.nl/stadshaven;;;;Rijkswaterstaat en OpenStreetMap
+r7069986;Jachthaven 2 Helius Hellevoetsluis;;Hellevoetsluis;51.82295;4.12040;170;0;Diepte: NAP-4,30m/NAP-1,90m. Melden bij havenmeester. Watersportverenigingen Helius, Hellevoetsluis, Marina Cape Helius en Haringvliet.;;;;;wifi;Rijkswaterstaat en OpenStreetMap
+r7070000;Jachthaven WSV Vinkeveen;;Vinkeveen;52.23557;4.96387;25;10;;;;;;;Rijkswaterstaat
+r7070010;Jachthaven Vissershang;Vissershang;Vissershang;51.72979;4.85759;500;8;Diepte: NAP-2,60m. Steigers en boxen.;0162402450;https://www.vissershang.nl;;;stroom,toilet,vuilwater;Rijkswaterstaat en OpenStreetMap
+r7070018;Jachthaven Schellingwoude;;Schelingwoude;52.38015;4.96332;64;0;;;;;;;Rijkswaterstaat
+r7070035;Jachthaven Waarde;;;51.41260;4.06838;10;0;;;;;;;Rijkswaterstaat
+r7070054;Jachthaven bungalowpark Wijde Aa Roelofarendsveen;;Roelofarendsveen;52.17579;4.61680;35;0;;;;;;;Rijkswaterstaat
+r7070067;Jachthaven 2 Warmonderhek Warmond;;;52.18627;4.49112;30;0;;;;;;;Rijkswaterstaat
+r7070086;Jachthaven Liesveld Streefkerk;;Streefkerk;51.90410;4.74680;205;0;Steigers.;0184689375;https://www.jachthavenliesveld.nl;info@jachthavenliesveld.nl;;brandstof,restaurant;Rijkswaterstaat en OpenStreetMap
+r7070097;Jachthaven Nieuwendijk (ZH);;Nieuwendijk (ZH);51.75378;4.31750;8;0;Diepte: NAP-1,80m/NAP-1,30m. Steigers en boxen.;;;;;;Rijkswaterstaat
+r7070115;Jachthaven Keijzerskroon Lopikerkapel;;Lopikerkapel;51.98542;5.04858;60;20;;;http://www.campingkleinscheveningen.nl/site/jachthaven.html;info@campingkleinscheveningen.nl;;;Rijkswaterstaat en OpenStreetMap
+r7070119;Jachthaven Heliushaven Hellevoetsluis;;Hellevoetsluis;51.82295;4.12040;180;0;Diepte: NAP-4,30m/NAP-1,90m. Melden bij havenmeester. Watersportverenigingen Helius, Hellevoetsluis, Marina Cape Helius en Haringvliet.;;;;;;Rijkswaterstaat
+r7070154;Jachthaven 2 Heliushaven Hellevoetsluis;;Hellevoetsluis;51.82295;4.12040;270;10;Diepte: NAP-4,30m/NAP-1,90m. Melden bij havenmeester. Watersportverenigingen Helius, Hellevoetsluis, Marina Cape Helius en Haringvliet.;;;;;brandstof;Rijkswaterstaat
+r7070164;Jachthaven Strijenham;;Strijenham;51.52311;4.15448;12;0;;;;;;;Rijkswaterstaat
+r7070226;Jachthaven WSV Smit Krimpen aan de Lek;;Krimpen aan de Lek;51.89237;4.63376;40;0;Diepte: NAP-2,50m. Steigers.;;;;;;Rijkswaterstaat
+r7070256;Jachthaven 't Zandrak Capelle aan den IJssel;;Capelle aan den IJssel;51.92959;4.61462;100;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r7070283;Jachthaven WV Arne Veere;;Veere;51.55839;3.65031;20;0;Diepte: MP-3,8m/MP-1,8m;;;;;;Rijkswaterstaat
+r7070328;Jachthaven WSV De Peiler Vianen;;Vianen;51.98672;5.05974;180;0;Diepte: NAP-3,0m. Steigers en boxen.;0347376356;https://www.depeiler.nl/;info@depeiler.nl;31;;Rijkswaterstaat en OpenStreetMap
+r7070338;Jachthaven De Hitsert Zuid-Beijerland;;Zuid-Beijerland;51.73733;4.36459;98;4;Diepte: NAP-1,90m/NAP-1,30m.;0630846289;https://www.wsvdehitsert.nl;havenmeester@wsvdehitsert.nl;;;Rijkswaterstaat en OpenStreetMap
+r7070373;Jachthaven WSV De Put Nieuwendijk (ZH);;Nieuwendijk (ZH);51.75755;4.29018;200;10;Diepte: NAP-2,10m/NAP-1,40m. Boxen.;0186661852;https://www.wsvdeput.nl/;;;douche,stroom,toilet,water,wifi;Rijkswaterstaat en OpenStreetMap
+r7070426;Jachthaven veerhaven Rotterdam;;;51.90572;4.48111;0;20;;0624351927;https://www.veerhavenrotterdam.nl;;;douche,stroom,toilet,vuilwater,water,wifi;Rijkswaterstaat en OpenStreetMap
+r7070438;Jachthaven Marina Amsterdam;;Amsterdam;52.40211;4.88239;150;0;Jachthaven in aanleg (2012).;0206310767;https://www.amsterdammarina.com/;;31;;Rijkswaterstaat
+r7070452;Jachthaven WSV Bolsweerd Lexmond;;Lexmond;51.96766;5.03064;30;0;Steigers (drijvend) en boxen.;;;;;;Rijkswaterstaat en OpenStreetMap
+r7617553;Jachthaven Scouting de Walvisch - De Visserij Brielle;;Brielle;51.89126;4.21922;40;0;;;https://www.zvc-brielsemeer.nl/index.php?option=com_content&view=article&id=5&Itemid=114;;;;Rijkswaterstaat en OpenStreetMap
+r7617602;Jachthaven Bouten bv Venlo;;;51.38380;6.15051;8;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r7617669;Jachthaven 2 Prins Mauritshaven Wessem;;;51.15785;5.88502;20;80;;;;;;;Rijkswaterstaat
+r7617748;Jachthaven Waalwijk;;;51.71407;5.07295;15;0;;;;;;;Rijkswaterstaat
+r8661602;Jachthaven Noordschans;Jachthaven Noordschans;Noordschans;51.68558;4.52909;100;0;Diepte: NAP-2,0m. Steigers.;0168403550;https://www.jachthavennoordschans.nl/;info@jachthavennoordschans.nl;;stroom,vuilwater;Rijkswaterstaat en OpenStreetMap
+r13174579;Jachthaven De Mars Zutphen;;Zutphen;52.15918;6.18430;85;22;Beheer: WSV De Mars. In de zomer meer passantenplekken vrij, tot ca 40.;;;;;;Rijkswaterstaat
+r14170247;Jachthaven Steentil;;Steentil;53.26282;6.48312;0;0;eigendom huisnr 17 door dhr. Siegers;;;;;;Rijkswaterstaat en OpenStreetMap
+r15050807;Jachthaven De Domp Sneek;;Sneek;53.03348;5.67770;600;40;Passantenplaatsen bij Domp 1;;;;;;Rijkswaterstaat en OpenStreetMap
+r15050858;Jachthaven camping haven Pasveer Loënga;;Loënga;53.04828;5.68010;0;18;Per seizoen variërend aantal ligplaatsen verhuurd als vaste ligplaats;;;;;helling,toilet;Rijkswaterstaat en OpenStreetMap
+r15050961;Jachthaven camping haven de Oosthoek It Heidenskip;;It Heidenskip;52.97125;5.53950;18;0;;;;;;;Rijkswaterstaat
+r15367476;Jachthaven recreatiehaven Broekhorn Broek op Langedijk;;Broek op Langedijk;52.67283;4.81785;0;84;;;;;;vuilwater;Rijkswaterstaat en OpenStreetMap
+r15649947;Jachthaven Boschmolenplas Heel;;Heel;51.17806;5.88007;100;0;Ook toegang voor passanten;0620599951;https://www.jachthavenboschmolenplas.nl/;info@jachthavenboschmolenplas.nl;;douche,helling,restaurant,stroom,toilet,water,wifi;Rijkswaterstaat en OpenStreetMap
+r15650057;Jachthaven De Knar Harderwijk;;Harderwijk;52.35642;5.61650;456;30;Vaste ligplaatsen beschikbaar voor passanten wanneer vaste ligplaatshuurder niet aanwezig is.;;;;;;Rijkswaterstaat en OpenStreetMap
+r15966134;Jachthaven Montfoort;;Montfoort;52.03432;4.93078;10;0;;;;;;;Rijkswaterstaat
+r15966137;Jachthaven WSV De Vliet Megen;;Megen;51.82653;5.56900;36;0;;;https://wsvdevliet.com/wsvdevliet.com;;;;Rijkswaterstaat en OpenStreetMap
+r15966271;Jachthaven Husternoard 6 Oudwoude;;Oudwoude;53.27706;6.10632;0;25;Particuliere haven eigendom van dhr F. Broersma;;;;;;Rijkswaterstaat en OpenStreetMap
+r15966541;Jachthaven Zuiderzeehaven Spakenburg;;Spakenburg;52.25675;5.38149;89;0;Botenkraan aanwezig. Wanneer een vaste plaats niet bezet is, is deze beschikbaar voor passanten.;;;;;brandstof;Rijkswaterstaat
+r16238052;Jachthaven camping Verkrema Eck en Wiel;;Eck en Wiel;51.98326;5.45322;50;0;Alleen voor campinggasten.;;;;;;Rijkswaterstaat
+r27587490;Jachthaven MWSC (Marine Watersport Club);;;52.16139;4.41747;0;0;;;;;;;Rijkswaterstaat en OpenStreetMap
+r39087988;Jachthaven Merlenhaven Heemstede;;Heemstede;52.33689;4.62008;69;0;;;https://www.merlenhaven.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r42681121;Haven Beersterdiep Beerta;;;53.17183;7.09700;0;0;;;http://www.havendagenbeerta.nl/;;;;Rijkswaterstaat en OpenStreetMap
+r54774000;Jachthaven Maastricht Marina;;;50.82384;5.70145;0;0;;;;;;douche,helling,vuilwater,wasmachine;Rijkswaterstaat en OpenStreetMap
+r62531501;Jachthaven Stedum;;;53.31991;6.69521;0;0;;;;;;helling;Rijkswaterstaat en OpenStreetMap
+onode59647500;Jachthaven Meerewijck;;;52.22664;4.66307;0;0;;;;;;;OpenStreetMap
+onode100401501;Herkingen marina;;;51.70675;4.08759;0;0;;0187669344;https://www.herkingen-marina.nl/;info@herkingen-marina.nl;;stroom,water,toilet,douche,wifi,vuilwater,kraan,winkel,restaurant;OpenStreetMap
+onode107481644;Watersportvereniging Oude Tonge;;;51.68698;4.21219;0;0;;0187643050;https://wsv-oudetonge.nl/;havenkantoor@wsvoudetonge.nl;;water,toilet,douche,wasmachine,wifi,vuilwater;OpenStreetMap
+onode207219582;Jachthaven Kralingen;;;51.93314;4.50586;0;0;;;;;;helling;OpenStreetMap
+onode283889602;Vlijhaven;;;51.81149;4.69008;0;0;;;;;;;OpenStreetMap
+onode316312859;WSV Sluis 1;;;51.64516;4.84263;0;0;;;https://www.wsv-sluis1.nl/;;;;OpenStreetMap
+onode444695828;Anleger;;;52.70098;6.06651;0;0;;;;;;;OpenStreetMap
+onode444695838;Passantenhaven;;;52.59430;6.09003;0;0;;;;;;;OpenStreetMap
+onode444695844;Passantenhaven;;;52.51304;6.08733;0;0;;;;;;;OpenStreetMap
+onode480470725;Nieuwe Haven;;;51.99904;4.36739;0;0;;;;;;;OpenStreetMap
+onode521830923;VVV Steiger;;;52.30775;5.04384;0;0;;;;;;;OpenStreetMap
+onode530792598;Passantenhaven Doesburg;;;52.01050;6.13222;0;0;;0655177509;https://www.bezoek-doesburg.nl/locaties/2703461960/camperplaats-passantenhaven;;;;OpenStreetMap
+onode549139430;Passantenhaven Delft / De Kolk;;;52.00530;4.36015;0;0;;;;;;;OpenStreetMap
+onode586437645;'t Sas;;;51.22771;3.80176;0;0;;0621829559;https://wsvsas.nl;ofni@wsvsas.nl;;toilet,douche;OpenStreetMap
+onode620771751;Passantenhaven It Munerak;;;53.36608;5.89989;0;0;;;;;;;OpenStreetMap
+onode623912429;Jachthaven ZC'37;;;52.56942;5.90933;0;0;;;;;;helling;OpenStreetMap
+onode661330614;Bonshaven Zeewolde;;;52.33055;5.54777;0;0;;0365221220;https://www.wolderwijd.nl/page2.php;havenkantoor@wolderwijd.nl;;;OpenStreetMap
+onode664027206;Plaszicht;;;52.15191;4.78450;0;0;;;https://www.tijstermanboten.nl/;;;;OpenStreetMap
+onode771739536;Enjoy Sailing;;;52.85900;5.69971;0;0;;0514568383;https://www.enjoysailing.nl/;info@enjoysailing.nl;;water,toilet,douche,vuilwater;OpenStreetMap
+onode844151626;Jachthaven Maran;;;53.01237;5.78560;0;0;;;;;;;OpenStreetMap
+onode855152234;Jachthaven de Mars;;;51.99688;6.03923;0;0;;;;;;;OpenStreetMap
+onode855152630;Passantenhaven Katerveer;;;52.50053;6.06025;0;0;;;;;;;OpenStreetMap
+onode857396170;Jachthaven de Veerstal;;;52.00680;6.05461;0;0;;0313631319;https://nl.deveerstal.nl;;;;OpenStreetMap
+onode947021601;Zeilschool Haven Vinkeveen;;;52.21766;4.93723;0;0;;;https://www.vinkeveenhaven.nl;;;;OpenStreetMap
+onode1049934766;Passantenhaven Marsdijk;;;53.02502;6.59176;0;0;;;https://www.assen.nl/vrije-tijd/recreatie/varen-in-assen;;;;OpenStreetMap
+onode1140832794;Jachthaven De Mars;;;52.15291;6.18578;0;0;;;https://www.wsvdemars.nl/;;31;;OpenStreetMap
+onode1140833256;W.S.V. De Oude IJssel;;;52.00791;6.13229;0;0;;;https://www.wsvdeoudeijssel.nl/;;;;OpenStreetMap
+onode1251596882;Schelphoekplaat;;;51.54494;3.78555;0;0;;;;;;;OpenStreetMap
+onode1251596904;Mosselplaat;;;51.55643;3.67530;0;0;;;;;;;OpenStreetMap
+onode1251596984;Haringvreter;;;51.54968;3.69175;0;0;;;;;;;OpenStreetMap
+onode1268567698;Jachthaven Nieuwboer;;;52.26255;5.37105;0;0;;0332982306;https://www.jachthavennieuwboer.nl/;;;;OpenStreetMap
+onode1296560036;Het Vennemeer;;Oud Ade;52.18963;4.54580;0;0;;0715018220;https://www.vennemeer.nl/;;;;OpenStreetMap
+onode1306457785;Middenhaven;;;52.77102;5.10895;0;0;;;;;;;OpenStreetMap
+onode1345154145;WSV De Watergeuzen;;;53.35706;6.33057;0;0;;;;;;;OpenStreetMap
+onode1351751663;Passantenhaven;;;52.45302;6.57336;0;0;;;;;;;OpenStreetMap
+onode1351754576;Passantenhaven Coevorden;;;52.66194;6.74324;0;0;;;;;;;OpenStreetMap
+onode1365397854;Zeilvereniging Oosterplas;;;51.68979;5.33846;0;0;;;;;;;OpenStreetMap
+onode1366601462;Passantensteiger Winschoten;;;53.14154;7.04581;0;0;;;;;;;OpenStreetMap
+onode1368200086;"WSV ""Maartensgat""";;;51.81500;4.66010;0;0;;0639098951;https://www.maartensgat.nl/;info@maartensgat.nl;;stroom;OpenStreetMap
+onode1368200131;Jachthaven Ridderkerk BV;;;51.87450;4.62636;0;0;;;;;;;OpenStreetMap
+onode1368200359;Passantenhaven De Vaart;;;52.99376;6.55810;0;0;;0622798026;https://www.assen.nl/vrije-tijd/recreatie/varen-in-assen/havens;;;stroom,toilet,vuilwater;OpenStreetMap
+onode1370185886;Oude Dorp Uithoorn;;;52.23296;4.83333;0;0;;;;;;;OpenStreetMap
+onode1395864394;Piushaven;;;51.55236;5.09411;0;0;;;;;;;OpenStreetMap
+onode1395865546;Passantenhaven;;;51.51541;5.64968;0;0;;;;;;;OpenStreetMap
+onode1408443397;Grand Cafe Rutgers;;;51.98858;6.04262;0;0;;;;;;;OpenStreetMap
+onode1433734381;Jachthaven de Leyen;;;53.15582;6.08058;0;0;;;;;;stroom;OpenStreetMap
+onode1446067097;Passantenhaven Blerick;;;51.36541;6.15544;0;0;;;;;;;OpenStreetMap
+onode1446067198;Passantenhaven Arcen;;;51.47230;6.17928;0;0;;;;;;;OpenStreetMap
+onode1446067224;WSV De PaesPlas;;;51.68836;5.96699;0;0;;;;;;;OpenStreetMap
+onode1581703779;ZVG zeilvereniging gaasperplas;;;52.30559;4.98056;0;0;;;https://www.zeilvereniging-gaasperplas.nl/;;;;OpenStreetMap
+onode1604950066;Tweede Jachthaven;;;51.81563;4.69544;0;0;;;;;;;OpenStreetMap
+onode1644731892;jachthaven Jutryp;;;52.99830;5.64732;0;0;;;;;;;OpenStreetMap
+onode1724006041;Jachthaven Zierikzee;;;51.64699;3.92379;0;0;;0111413174;https://www.schouwen-duiveland.nl/Bezoeker/Jachthaven_Zierikzee;gemeentehavenzierikzee@schouwen-duiveland.nl;;toilet,douche,wifi,restaurant;OpenStreetMap
+onode1725038949;Bruine Vloot;;;51.51300;3.89599;0;0;;;;;;;OpenStreetMap
+onode1747338677;De Kom;;;52.12797;4.45686;0;0;;;;;;;OpenStreetMap
+onode1788579649;Jachthaven Kleine Belterwiede;;;52.67138;6.05939;0;0;;;;;;;OpenStreetMap
+onode1824141759;Watersportcentrum Muiderberg;;;52.32999;5.11993;0;0;;0651074236;https://www.wscmuiderberg.nl/;jeroensail@hotmail.com;;;OpenStreetMap
+onode1839056700;Gem. passantenhaven Nieuwegein;;;52.01168;5.09888;0;0;;;;;;;OpenStreetMap
+onode1892319500;Workumer Jachthaven;;;52.97792;5.46316;0;0;;0515541855;https://www.wjh.nl;;;;OpenStreetMap
+onode1974320894;WSV Schardam;;;52.59639;5.01943;0;0;;;;;;stroom;OpenStreetMap
+onode2101186998;MiniHaven Schutterspark;;;50.94468;5.99027;0;0;;;;;;;OpenStreetMap
+onode2102662832;Jachthaven De Zeemeermin;;;52.30776;5.04763;0;0;;;https://de-zeemeermin-weesp.nl/;;;;OpenStreetMap
+onode2104284121;Vluchthaven Hameland;;;52.25984;5.45287;0;0;;;;;;;OpenStreetMap
+onode2104502859;Gemeentehaven Harderwijk;;;52.35161;5.62403;0;0;;0341411339;https://www.harderwijk.nl/vrije-tijd/haven_41223/;;;;OpenStreetMap
+onode2155781504;Marinapark Aquaronde in Lemmer;;;52.85628;5.69470;0;0;;0628470224;https://www.aqua-state.nl/vakantieparken/park-aquaronde-lemmer-friesland-nl;info@aqua-state.nl;;;OpenStreetMap
+onode2155870987;Buitenhaven;;;52.63523;5.06515;0;0;;0229214012;;;74;;OpenStreetMap
+onode2161072433;Jachthaven Bergumermeer Recreatiecentrum;;;53.19193;6.03044;0;0;;0511461385;https://www.bergumermeer.nl/watersport/jachthaven;;;;OpenStreetMap
+onode2161072694;Waterpark Yn 'e Lijte;;;53.09972;5.84732;0;0;;0566621487;https://www.ynelijte.nl/nl;info@ynelijte.nl;;;OpenStreetMap
+onode2178333476;Passantenhaven Baflo;;;53.36471;6.51803;0;0;;;;;;;OpenStreetMap
+onode2178373037;WV De Oude Weer;;;53.39025;6.56284;0;0;;0595424216;https://www.warffum.nl/sport/watersportvereniging-de-oude-weer;;;;OpenStreetMap
+onode2179636771;Slochterhaven;;;53.21765;6.80599;0;0;;0598416200;http://www.vvvslochteren.nl/infogids.php?cat=recreatie&sub=Jachthavens&id=104;;;;OpenStreetMap
+onode2193181467;WV De Draekevaarders;;;51.25683;6.01132;0;0;;0631196333;;draekevaarders@gmail.com;;;OpenStreetMap
+onode2203486076;Hunsingokade;;;53.33976;6.30093;0;0;;;;;;;OpenStreetMap
+onode2291848498;Jachthaven Naarden;;;52.30974;5.14534;0;0;;0356956050;https://www.jachthavennaarden.nl/faciliteiten/camper-trekkersveld/;info@jachthavennaarden.nl;;brandstof,helling,stroom,vuilwater,wifi;OpenStreetMap
+onode2313083304;Joustersluis;;;52.97953;5.76221;0;0;;;;;;;OpenStreetMap
+onode2387240096;Aricom;;;51.33359;3.82626;0;0;;;;;;;OpenStreetMap
+onode2407933780;Scouting Leeghwatergroep Steiger;;;52.32059;4.81764;0;0;;;http://www.leeghwatergroep.nl/;;;;OpenStreetMap
+onode2415133563;Jachtservice Breukelen;;;52.20619;5.09122;0;0;;;;;;;OpenStreetMap
+onode2471235629;d'Alblasserwaerd;;;51.87183;4.67345;0;0;;;;;;;OpenStreetMap
+onode2548269526;Michiel de Ruyterhaven;;;51.44102;3.57606;0;0;;0118414498;https://www.michielderuijterhaven.nl/;;;;OpenStreetMap
+onode2593668472;Jachthaven Ooltgensplaat;;;51.68286;4.35430;0;0;;0187663009;https://wsv-ooltgensplaat.nl/;;;;OpenStreetMap
+onode2638081649;De Punt;;;52.83948;5.70469;0;0;;;;;;;OpenStreetMap
+onode2734070306;Delftse Watersport Vereniging;;Maasland;51.93677;4.30093;0;0;;;https://www.dwsv.nl/;;;;OpenStreetMap
+onode2742638964;H.S.V. De Snoekbaars;;Baarn;52.22917;5.30915;0;0;;;;;;;OpenStreetMap
+onode2791203676;W.S.V. Blijdorp;;Rotterdam;51.92830;4.43913;0;0;;;https://wsvblijdorp.nl/;;;stroom,toilet,vuilwater;OpenStreetMap
+onode2819136663;"Jachthaven ""De Hoop""";;Amsterdam;52.33232;4.85509;0;0;;0206445817;https://jachthavendehoop.nl/;;;;OpenStreetMap
+onode2858063720;De Cleypoel Watersport;;;52.20447;4.58714;0;0;;;;;;;OpenStreetMap
+onode2865434185;Bonnema Watersport;;Loosdrecht;52.20753;5.07141;0;0;;0355825255;https://www.bonnemawatersport.nl;info@bonnemawatersport.nl;;;OpenStreetMap
+onode2865499371;Jachthaven W.v. Watervogels;;Loosdrecht;52.20648;5.10041;0;0;;;https://www.dewatervogels.nl/;;;;OpenStreetMap
+onode2865505002;Jachthaven Het Anker;;Loosdrecht;52.20591;5.09453;0;0;;;;;;;OpenStreetMap
+onode2883479002;Watersportvereniging Dokkum;;;53.32578;6.00443;0;0;;;;;;;OpenStreetMap
+onode2883722001;WSV Bergumermeer;;;53.18643;5.99011;0;0;;0653759155;https://www.wsvbergumermeer.nl;;;;OpenStreetMap
+onode2885671883;WSV de Meent;;Breukelen;52.17419;5.03104;0;0;;;;;;;OpenStreetMap
+onode2885742076;Van Heusden Watersport;;Breukelen;52.18350;5.01956;0;0;;;https://www.vanheusdenwatersport.nl/;info@vanheusdenwatersport.nl;;;OpenStreetMap
+onode2886631301;Jachthafen Nieuwesluis;;;52.84074;4.88831;0;0;;;;;;;OpenStreetMap
+onode2886655401;Wassersportverein Jan van Ketel;;;52.79904;4.79344;0;0;;;;;;;OpenStreetMap
+onode2896082747;Jachthaven De Hippert;;Zaandam;52.43558;4.85724;0;0;;;;;;;OpenStreetMap
+onode2905904941;Jachthaven De Toekomst;;Breukelen;52.17764;5.02161;0;0;;0346261295;https://www.jachthavendetoekomst.nl/;info@jachthavendetoekomst.nl;;wifi;OpenStreetMap
+onode2905904942;Arie Wiegmans;;;52.17617;5.02238;0;0;;;;;;;OpenStreetMap
+onode2905904954;Jachthaven De Opbouw;;;52.17974;5.02098;0;0;;;;;;;OpenStreetMap
+onode2926126187;De Lier;;Nieuwebrug;52.98968;5.88557;0;0;;;;;;stroom,kraan;OpenStreetMap
+onode2957150729;Waterpark Terherne (Bootverhuur);;;53.04070;5.78573;0;0;;;;;;;OpenStreetMap
+onode2967986193;Bruine Vloot;;;51.64658;3.91834;0;0;;;;;;;OpenStreetMap
+onode2974870096;Grachtenrondvaart Alkmaar;;Alkmaar;52.63086;4.75044;0;0;;0725117750;https://www.rondvaartalkmaar.nl;;;;OpenStreetMap
+onode2978966195;Jachthaven DOK12;;;51.69286;4.85903;0;0;;;;;;;OpenStreetMap
+onode3018764612;Tielse Watersportvereniging De Waal;;Tiel;51.88819;5.44223;0;0;;0641351550;https://www.twvdewaal.nl/;;31;;OpenStreetMap
+onode3078600480;WSV Hendrik Ido Ambacht;;;51.85481;4.64809;0;0;;;;;;;OpenStreetMap
+onode3254105961;Buitenjachthaven;;;51.86098;4.65604;0;0;;;;;;;OpenStreetMap
+onode3254998661;Jachthaven de Schapenput;;;51.61172;4.27365;0;0;;;https://www.schapenput.nl/;;;helling,toilet;OpenStreetMap
+onode3431980428;Passantenhaven Alkmaar;;;52.62775;4.75446;0;0;;;;;;;OpenStreetMap
+onode3529202836;Jachthaven Van Asselt;;;52.21254;4.55523;0;0;;;;;;;OpenStreetMap
+onode3529202837;passantenhaven Keverhaven;;;52.21181;4.57256;0;0;;;;;;;OpenStreetMap
+onode3553847211;Kozakkenhaven;;;52.37484;6.09244;0;0;;;https://www.kozakkenhaven.nl/;;;stroom;OpenStreetMap
+onode3569367793;Passantenhaven Catharijnesingel;;;52.08566;5.11839;0;0;;;https://www.ontdek-utrecht.nl/locatie/passantenhaven-catharijnesingel/;;;vuilwater;OpenStreetMap
+onode3605490413;De Kluft;;;52.80560;5.92556;0;0;;0561477370;https://www.dekluft.nl/index.php/jachthaven_weerribben/;info@dekluft.nl;;stroom,vuilwater;OpenStreetMap
+onode3701515580;YCBL - Ohé en Laak;;;51.10903;5.82704;0;0;;;https://www.ycbl.de/unser-verein/standorte-1/oh%C3%A9-en-laak/;;;;OpenStreetMap
+onode3861269290;Jachthaven Kudelstaart;;;52.23696;4.74755;0;0;;0297745580;https://www.jachthavenkudelstaart.nl/;;;stroom,vuilwater,brandstof;OpenStreetMap
+onode3861377376;Jachthaven Dragt;;;52.26117;4.75090;0;0;;0297324464;https://www.jachthavendragt.nl;;;;OpenStreetMap
+onode3862873697;Watersportcentrum Braassemermeer;;;52.20242;4.64596;0;0;;;http://www.jachthaven-wb.nl/;;;;OpenStreetMap
+onode3862884161;WV Braassemermeer;;Roelofarendsveen;52.19456;4.64095;0;0;;;https://www.braassemermeer.nl/;;;stroom,wifi,vuilwater;OpenStreetMap
+onode3863912695;Jachthaven t' Drijfhuis;;;52.26277;4.74650;0;0;;0297322211;https://www.drijfhuis.nl/;;;;OpenStreetMap
+onode3863962657;Jachthaven De Oude Werf;;;52.26115;4.73952;0;0;;0653834571;https://www.deoudewerf.nl;;;;OpenStreetMap
+onode3864839257;Watersport Vereniging Aalsmeer;;;52.26101;4.73721;0;0;;0655566624;https://www.wvaalsmeer.nl/;;;;OpenStreetMap
+onode3888405456;Boodschappen Steiger;;;52.26436;4.74987;0;0;;;;;;;OpenStreetMap
+onode3997023158;Jachthaven De Dwinger;;;53.27427;6.23437;0;0;;;;;;stroom,wifi,vuilwater;OpenStreetMap
+onode4087556124;Jachthaven De Molenwaard;;;52.59501;6.08700;0;0;;0384771651;https://de.molenwaard.nl;info@molenwaard.nl;;;OpenStreetMap
+onode4115799091;W.S.V. Loowaard Jachthaven;;;51.92055;5.98349;0;0;;;;;;;OpenStreetMap
+onode4118505204;WSC De Loswal;;;51.96462;5.40386;0;0;;0344692892;http://www.loswal.com;;;wifi;OpenStreetMap
+onode4118863670;Passantenhaven Akkrum;;;53.05145;5.83332;0;0;;;;;;stroom;OpenStreetMap
+onode4122978907;B.v. Sneeker Jachthaven;;;53.03413;5.67270;0;0;;;;;;;OpenStreetMap
+onode4123006888;JH Hart van Friesland;;;53.00440;5.70590;0;0;;;;;;helling,wifi;OpenStreetMap
+onode4130594681;JH Peek Watersport Centrum;;;52.35931;4.97110;0;0;;0206655701;https://www.peekwatersport.nl/;info@peekwatersport.nl;;;OpenStreetMap
+onode4350577632;Jachthaven Het Swarte Schaar;;;52.03639;6.16002;0;0;;0313473128;http://www.zwarteschaar.nl/;info@zwarteschaar.nl;;;OpenStreetMap
+onode4381171211;Jachthaven Plaatselijk Belang Oosterzee;;;52.87710;5.77633;0;0;;;;;;;OpenStreetMap
+onode4440374213;Yachthaven De Lytse Brekken;;;52.89631;5.70234;0;0;;0618908359;https://www.delytsebrekken.nl/;info@delytsebrekken.nl;;;OpenStreetMap
+onode4441925099;De Dolfijn;;;52.88965;5.64680;0;0;;;;;;;OpenStreetMap
+onode4494375795;WSV Het Nieuwe Diep;;;52.36125;4.96342;0;0;;0206652504;https://wsvhetnieuwediep.blogspot.com;;;;OpenStreetMap
+onode4885445345;Ouddorpse haven;;;51.79767;3.93428;0;0;;0187683020;https://www.wsvgoeree.nl/;info@wsvgoeree.nl;;stroom,water,toilet,douche,wifi,restaurant;OpenStreetMap
+onode5073388771;Rogat;;;52.68947;6.26748;0;0;;;;;;;OpenStreetMap
+onode5538226295;Passantenhaven Breda;;Breda;51.59179;4.77157;0;0;;0767676004;https://www.passantenhavenbreda.nl;;;stroom,douche,vuilwater;OpenStreetMap
+onode5547414975;Botenvereniging de Werf;;Egmond aan Zee;52.61127;4.61858;0;0;;0725061525;https://www.bvdewerf.nl;secretaris@bvdewerf.nl;;;OpenStreetMap
+onode5762042950;Recreatiepark Hossebosch;;Heerhugowaard;52.71718;4.83148;0;0;;;;;;;OpenStreetMap
+onode5785022401;WSV De Leijen;;;53.14737;6.10011;0;0;;;;;;;OpenStreetMap
+onode5793854998;Industriehaven Assen;;;53.00008;6.57291;0;0;;;;;;;OpenStreetMap
+onode5794295838;WV Nannewijd;;;52.95044;5.87162;0;0;;;;;;;OpenStreetMap
+onode5803224161;Veerhof;;;52.72896;5.09959;0;0;;;;;;;OpenStreetMap
+onode5803701148;WSV De Raskes Ezumazijl;;;53.35850;6.15023;0;0;;;;;;;OpenStreetMap
+onode5808010838;Oostrum haven;;;53.32495;6.05614;0;0;;;;;;;OpenStreetMap
+onode5968387883;Jachthaven Fjouwerhûs;;;52.90432;5.84438;0;0;;0681602917;http://www.jachthavenfjouwerhus.nl;;;stroom,wifi;OpenStreetMap
+onode6083499362;Passantenhaven Katwijk;;;51.75036;5.88007;0;0;;;;;;;OpenStreetMap
+onode6246330412;Oude Haven;;;52.25489;5.37972;0;0;;;;;;;OpenStreetMap
+onode6578108567;Red Apple Marina;;;51.91775;4.48890;0;0;;;;;;;OpenStreetMap
+onode6943441829;TWV Tilburg;;;51.58184;5.03811;0;0;;;https://www.tilburgsewatersportvereniging.nl;;;;OpenStreetMap
+onode7081892936;Jachthaven Cadzand;;;51.37917;3.38188;0;0;;0611410975;https://rycb.be/jachthavens/cadzand/;cadzand@rycb.be;31;wifi;OpenStreetMap
+onode7194937396;Kudelstaart;;;52.24916;4.75560;0;0;;;;;;vuilwater;OpenStreetMap
+onode7255499233;Spanbroeker haven;;;52.69845;4.94228;0;0;;;;;;;OpenStreetMap
+onode8112591488;Sabbingeplaat;;;51.54341;3.79167;0;0;;;;;;;OpenStreetMap
+onode8500676470;Jachthaven Espel;;;52.71799;5.64608;0;0;;;;;;;OpenStreetMap
+onode8740656148;Aanlegplaats De Keur;;;52.70101;5.23878;0;0;;;;;;;OpenStreetMap
+onode9436534948;Jachthaven De Grote Zomer;;;52.33692;4.98306;0;0;;;;;;;OpenStreetMap
+onode11072539616;BoB's Boating;;;52.96678;5.60578;0;0;;;;;;;OpenStreetMap
+onode11877449761;Kids Haven;;;52.38009;4.53804;0;0;;;;;;vuilwater;OpenStreetMap
+onode11880698474;Jachthaven Wemeldinge;;;51.51510;4.00548;0;0;;;https://www.vdrest.nl/jachthaven-wemeldinge/;;31;;OpenStreetMap
+onode12082959194;Parkhaven;;;53.10531;6.08047;0;0;;;;;;;OpenStreetMap
+onode12085963396;Boothaven De Noord;;;52.54703;6.08866;0;0;;;https://hsvzwolle.mijnhengelsportvereniging.nl/botenhavens/de-havens.html;;;;OpenStreetMap
+onode12087147714;Pierland;;;52.39204;5.69153;0;0;;;;;;;OpenStreetMap
+onode12213528219;Terhernstersyl;;;53.04318;5.76996;0;0;;;https://www.terhernstersyl.nl/;;;stroom;OpenStreetMap
+onode12778403480;Jachthaven Four Seasons;;;52.25682;4.71891;0;0;;;https://www.jachthavenfourseasons.nl/;;;;OpenStreetMap
+onode12778403481;Jachthaven van der Zwaard;;;52.25681;4.72124;0;0;;0297325008;http://www.vdzwaardjachtwerf.nl;info@vdzwaardjachtwerf.nl;;;OpenStreetMap
+onode12874378478;Beheervereniging Noorderrot;;;52.51805;5.86692;0;0;;;;;;;OpenStreetMap
+onode13277793812;Jachthaven van Druten;;;51.89702;5.60360;0;0;;;;;;;OpenStreetMap
+onode13289275590;Box 2;;;52.13811;6.19324;0;0;;;;;;;OpenStreetMap
+onode13526713621;Kokernoot;;Zaandam;52.41889;4.85442;0;0;;0855008113;;;;;OpenStreetMap
+onode14076654834;Haven aan den Rijn;;;52.13469;4.64522;0;0;;;https://havenaandenrijn.nl/;;;;OpenStreetMap
+onode14110963527;Jachthaven Kaap Hoorn;;;53.18001;6.55579;0;0;;0503094444;https://www.jachthavenzuidwesthoek.nl/;;;;OpenStreetMap
+oway25688063;Jachthaven Olympia (Takkenberg);;;52.34244;4.84889;0;0;;;;;;;OpenStreetMap
+oway47274224;WV Bovenwater;;;52.48665;5.41624;0;0;;;;;;helling;OpenStreetMap
+oway59366371;Droompark Marina Strandbad;;;52.03566;6.13416;0;0;;;https://www.roompot.nl/vakantieparken/nederland/gelderland/droompark-marina-strandbad/;marinastrandbad@droomparken.nl;;brandstof,douche,helling,stroom,toilet,vuilwater,water,wifi;OpenStreetMap
+oway59366483;Marshaven;;;52.15480;6.18928;0;0;;;;;;;OpenStreetMap
+oway61156428;Watersportvereniging De Pettelaer;;'s-Hertogenbosch;51.67551;5.31623;0;0;;;https://www.wvdepettelaer.nl/;;;helling;OpenStreetMap
+oway70577725;It Spoardok;;;53.27936;5.75753;0;0;;;https://www.feinsum.info/haven/;;;;OpenStreetMap
+oway71189253;Jachthaven Schipluiden;;;51.97210;4.30961;0;0;;0153801093;https://www.jachthavenschipluiden.nl/;;;;OpenStreetMap
+oway80177697;Pampushaven;;;52.39061;5.14159;0;0;;;;;;;OpenStreetMap
+oway84118599;Marina De Koggeplaet;;;52.92925;5.54167;0;0;;;;;;;OpenStreetMap
+oway87497117;Jachthaven Heenvliet;;;51.87088;4.23459;0;0;;;;;;helling;OpenStreetMap
+oway88920069;De Belt;;;52.63569;6.01211;0;0;;;;;;;OpenStreetMap
+oway93802879;Jachthaven Zuidwesthoek;;Haren Gn;53.16071;6.56567;0;0;;0503094444;https://www.jachthavenzuidwesthoek.nl/;info@jachthavenzuidwesthoek.nl;;helling;OpenStreetMap
+oway94074456;W.V. De Gouwe;;;52.08631;4.65165;0;0;;;https://www.wvdegouwe.nl/;;;brandstof,helling;OpenStreetMap
+oway94192567;Woonschepenhaven;;;53.22184;6.59972;0;0;;;http://www.wshgrunn.nl/;;;;OpenStreetMap
+oway95458762;Plaspoelhaven;;;52.08087;4.39476;0;0;;;https://www.plaspoelhaven.nl/;;;;OpenStreetMap
+oway95708021;Jachtwerf Allemansgeest;;;52.13408;4.46771;0;0;;;https://www.jachtwerfallemansgeest.nl/;;;;OpenStreetMap
+oway95750747;Trintelhaven;;;52.63525;5.41611;0;0;;;;;;;OpenStreetMap
+oway96132463;Rietvinkhaven;;;52.08928;4.40711;0;0;;;;;;;OpenStreetMap
+oway96341365;Jachthaven 't Venegat;;;52.19794;4.66883;0;0;;;;;;;OpenStreetMap
+oway96341611;Jachthaven Meerzicht;;;52.20361;4.66739;0;0;;;;;;;OpenStreetMap
+oway96374733;Jachthavenbedrijf Persoon;;;52.25984;4.72968;0;0;;;;;;;OpenStreetMap
+oway97243258;Botenstalling Zijldijk;;;52.18638;4.52653;0;0;;;;;;;OpenStreetMap
+oway97401112;De Wasbeek;;;52.20817;4.51867;0;0;;;;;;;OpenStreetMap
+oway97453160;WSV De Bavelaar;;;52.20621;4.44145;0;0;;;;;;;OpenStreetMap
+oway97456924;Scouting Norvicus;;;52.22887;4.46228;0;0;;;;;;;OpenStreetMap
+oway97467783;Jachthaven Noordwijk;;;52.22786;4.46390;0;0;;;;;;;OpenStreetMap
+oway99151155;Jachthaven De Bloemert;;;53.11676;6.67997;0;0;;;;;;helling;OpenStreetMap
+oway103183476;WSV Goudswaard;;;51.79995;4.27584;0;0;;;https://www.wsvgoudswaard.nl;;;;OpenStreetMap
+oway103315331;Marina Resort Uitdam;;;52.42768;5.07551;0;0;;0204031433;https://www.campinguitdam.nl;;;helling;OpenStreetMap
+oway107070107;ARZV;;;52.56049;4.74155;0;0;;;https://zeilmotor.arzv.nl;;;helling;OpenStreetMap
+oway108802293;Marina Den Oever;;;52.92385;5.04574;0;0;;0227511789;https://www.marinadenoever.nl/;info@marinadenoever.nl;;brandstof,vuilwater;OpenStreetMap
+oway111107768;Havens Zuid;;;53.02266;5.73022;0;0;;0638754054;https://www.kws-sneek.nl/faciliteiten/haven-ligplaatsen;havenmeester@skarsweagen.nl;;;OpenStreetMap
+oway113229825;Jachthaven de Maasterp;;;51.10932;5.81963;0;0;;0475550300;https://www.maasterp.nl/;info@maasterp.nl;;helling;OpenStreetMap
+oway114467995;Jachthaven Midwolda;;;53.19540;7.03097;0;0;;0652307528;https://jachthavensblauwestad.nl/jachthavens/jachthaven-midwolda;info@watersportbedrijfhuningas.nl;;helling,water;OpenStreetMap
+oway121483291;Allround Watersport Meerwijck;;;53.14328;6.70762;0;0;;;;;;helling;OpenStreetMap
+oway121816876;Jachthaven Zuidbroek;;;53.16133;6.86214;0;0;;;;;;;OpenStreetMap
+oway127077125;Jachthaven Reitdiep;;;53.23608;6.52483;0;0;;0634477366;https://www.reitdiephaven.nl/jachthaven.html;info@reitdiephaven.nl;;;OpenStreetMap
+oway128217641;Jachthaven 't Leuken;;;51.56543;6.06577;0;0;;0478501758;https://www.valckxwatersport.nl;info@valckxwatersport.nl;;helling;OpenStreetMap
+oway129916985;Jachthaven de Rijd;;;53.28674;6.15162;0;0;;;https://www.wsvkollum.nl;;;douche,helling,stroom,toilet,vuilwater,wifi;OpenStreetMap
+oway136173540;Jachthaven de Klokkenstoel;;;53.01042;5.76860;0;0;;;;;;;OpenStreetMap
+oway136988910;Bataviahaven;;;52.51756;5.43821;0;0;;;;;;brandstof;OpenStreetMap
+oway148271054;Jachthaven Lauwersmeer - Oostmahorn;;;53.38293;6.15805;0;0;;0511408100;https://www.jachthavenlauwersmeer.nl/;info@jachthavenlauwersmeer.nl;;brandstof;OpenStreetMap
+oway148568963;Haven WV IJburg;;;52.35311;5.00477;0;0;;;https://www.wvijburg.nl/;;;stroom,wifi,vuilwater;OpenStreetMap
+oway150035521;"Watersportvereniging ""Callenburgh""";;;51.92869;4.33597;0;0;;;https://www.wsvcallenburgh.nl/;;;helling,restaurant;OpenStreetMap
+oway178828118;De Duikelaar;;;52.37286;4.82307;0;0;;;https://www.deduikelaar.nl/;;;;OpenStreetMap
+oway183210208;Jachthaven de Maas;;;51.79081;5.33735;0;0;;;;;;restaurant;OpenStreetMap
+oway183210613;Jachthaven Kerkdriel;;Kerkdriel;51.76630;5.35248;0;0;;0418639004;https://marinakerkdriel.nl/;;;helling;OpenStreetMap
+oway183214435;Marina Hanzeland;;Maasbommel;51.82443;5.54201;0;0;;0487561710;https://www.marinahanzeland.nl;;;kraan;OpenStreetMap
+oway183218371;Jachthaven de Bijland;;;51.85877;6.09520;0;0;;0316543616;https://www.jachthavendebijland.nl;info@debijland.eu;;kraan,restaurant;OpenStreetMap
+oway183253989;Watersportvereniging Maurik;;;51.97036;5.42478;0;0;;0612834869;https://www.wvmaurik.nl;;;helling;OpenStreetMap
+oway185158800;City Marina IJdock;;;52.38438;4.89403;0;0;;0687478290;https://www.citymarina.nl/;citymarina@outlook.com;;;OpenStreetMap
+oway187166606;Jachthaven Piet Hein;;;52.37243;4.94592;0;0;;;https://www.nautiek.com/haven;;;;OpenStreetMap
+oway187173559;Jachthaven Piet Hein;;;52.20135;5.06459;0;0;;;https://www.piethein.nl;;;;OpenStreetMap
+oway194562061;De Geuzen;;;52.47031;5.02325;0;0;;;;;;;OpenStreetMap
+oway198678688;Scouting Haven;;;51.72897;5.91886;0;0;;;;;;;OpenStreetMap
+oway203282423;Jachthaven IJsselstrand;;;52.02884;6.15910;0;0;;;;;;;OpenStreetMap
+oway204251205;Passantenhaven Olstgracht;;;52.36718;5.21453;0;0;;;;;;;OpenStreetMap
+oway209274021;Jachthaven Den Hoek;;;52.13254;5.06183;0;0;;;;;;;OpenStreetMap
+oway234160908;Jachthaven Winkeloord;;;52.25314;4.95408;0;0;;;;;;;OpenStreetMap
+oway244299757;Jachthaven Kroeze;;Eemnes;52.23172;5.30796;0;0;;;https://jachthavenkroeze.nl/;;;helling,kraan,restaurant;OpenStreetMap
+oway268014961;WSC Vlietland - Haven;;;52.12235;4.46323;0;0;;;;;;helling,kraan,toilet;OpenStreetMap
+oway289723859;Port Entrepôt Jachthaven;;;52.36993;4.94616;0;0;;0611035681;https://www.portentrepot.nl/;havenmeester@portentrepot.nl;;;OpenStreetMap
+oway295525833;Jachthaven Havenkwartier Blauwestad;;;53.16682;7.03570;0;0;;0652307528;https://jachthavensblauwestad.nl/jachthavens/havenkwartier-blauwestad;;;helling;OpenStreetMap
+oway315395063;Recreatioord Binnenmaas;;Mijnsheerenland;51.80177;4.52319;0;0;;;;;;helling;OpenStreetMap
+oway349487651;Ykema;;;52.98574;5.50957;0;0;;;;;;;OpenStreetMap
+oway349487657;De Oosthoek;;;52.95708;5.54125;0;0;;;;;;helling;OpenStreetMap
+oway353683502;Vluchthaven Wijdenes;;;52.63111;5.17096;0;0;;0228565750;https://recreatieschapwestfriesland.nl/recreatieterreinen/haven-wijdenes/;;;helling,toilet;OpenStreetMap
+oway356929254;Passantenhaven De Uutwiek (Turfroute);;;52.94372;6.12027;0;0;;;https://www.uutwiek.nl/;;;;OpenStreetMap
+oway367337046;Passantenhaven Moleneind;;;53.10625;6.09347;0;0;;;;;;stroom;OpenStreetMap
+oway369288327;WSV Boxmeer;;;51.66950;5.95676;0;0;;0485576496;https://www.wsvboxmeer.nl/;;31;;OpenStreetMap
+oway370706850;Sonse Jachthaven;;;51.50518;5.49729;0;0;;;;;;restaurant;OpenStreetMap
+oway379073317;Tijhaven Griete;;;51.34826;3.88574;0;0;;;https://wsvgriete.nl;;;;OpenStreetMap
+oway389436350;Camping Tjeukemeer;;;52.91173;5.80950;0;0;;;;;;helling;OpenStreetMap
+oway391433697;Marina Muiderzand;;;52.34014;5.13255;0;0;;0365369151;https://www.marinamuiderzand.nl/;info@marinamuiderzand.nl;31;helling,restaurant,toilet,winkel;OpenStreetMap
+oway405888228;Stadshaven Amstelkwartier;;;52.34176;4.91775;0;0;;;http://stadshavenamstelkwartier.nl/;;;;OpenStreetMap
+oway407479312;Haven ZWV Noord AA;;;52.08005;4.50318;0;0;;;;;;;OpenStreetMap
+oway411712968;Bakhúster Haven;;;52.87127;5.45396;0;0;;;;;;helling;OpenStreetMap
+oway421325467;Boerenjachthaven Van der Geest;;;52.21346;4.52195;0;0;;;;;;helling;OpenStreetMap
+oway423020633;De Schans;;Alphen;51.83580;5.49600;0;0;;0487234456;https://deschansalphen.nl;;;;OpenStreetMap
+oway446680860;Jachthaven Zwaansmeerpolder;;;52.52840;4.73650;0;0;;;;;;helling,kraan;OpenStreetMap
+oway464935020;WSV de Zuiderzee;;;52.38264;4.96266;0;0;;;https://www.wsv-dezuiderzee.nl;info@wsv-dezuiderzee.nl;;stroom,water,toilet,douche,wifi,restaurant;OpenStreetMap
+oway466829109;"Passantenhaven ""de Hemmen""";;;52.18643;4.64115;0;0;;;https://www.vanleersum.com/recreatiegebied-en-passantenhaven-de-hemmen;;;;OpenStreetMap
+oway474329685;Jachthaven Riva/WV Langeraar;;;52.19205;4.71000;0;0;;;https://wsvl.com;;;;OpenStreetMap
+oway474483650;Haven Oldeouwer;;;52.92279;5.79028;0;0;;;;;;;OpenStreetMap
+oway478723093;De Hoek;;;52.96457;5.70440;0;0;;;;;;;OpenStreetMap
+oway484535942;WSV Durgerdam;;;52.37915;4.99629;0;0;;0614750510;https://wsvdurgerdam.nl/;info@wsvdurgerdam.nl;31;helling,water;OpenStreetMap
+oway487499756;W.S.V. Brielle;;;51.91525;4.16899;0;0;;0181415039;https://www.wsvbrielle.nl;info@wsvbrielle.nl;;stroom,water,toilet,douche,vuilwater,helling;OpenStreetMap
+oway489814682;D'Anckerplaets;;;52.40270;4.89587;0;0;;;;;;;OpenStreetMap
+oway491454899;Watersportcentrum Sloterplas;;;52.36028;4.81553;0;0;;0206175839;https://www.watersportcentrumsloterplas.nl/;;;restaurant;OpenStreetMap
+oway491655203;WSV Viking;;;51.70775;5.29435;0;0;;;https://www.vikingvloot.nl/;;;;OpenStreetMap
+oway492373872;Galatheese Haven;;;51.66108;4.31497;0;0;;;;;;;OpenStreetMap
+oway493777730;"Jachthaven ""De Admiraliteit Rotterdam""";;Rotterdam;51.92158;4.50134;0;0;;0652689761;http://mscontessa.nl/jachthaven;info@jachthaven-admiraliteit.nl;;stroom,vuilwater;OpenStreetMap
+oway500368718;Erfgoedhavens Rotterdam;;;51.92025;4.49557;0;0;;;;;;;OpenStreetMap
+oway507842503;De Ral;;;52.40908;5.73109;0;0;;;;;;;OpenStreetMap
+oway507842507;De Kluut;;;52.37343;5.63707;0;0;;;;;;;OpenStreetMap
+oway508379474;Passantenhaven Driewegsluis;;;52.83598;5.93436;0;0;;;;;;douche,helling,stroom,toilet,vuilwater,water;OpenStreetMap
+oway511152809;Noordelijke Jachthaven;;;51.32801;3.85391;0;0;;;;;;;OpenStreetMap
+oway530951010;Passantenhaven Heergerwâl;;;52.96565;5.60369;0;0;;;https://www.heegerwal.nl;;;douche,helling,stroom,toilet,vuilwater;OpenStreetMap
+oway543789916;WSV Het Bommelse Gors;;;51.71914;4.28079;0;0;;;https://www.hetbommelsegors.nl/;;;douche,helling,stroom,toilet,wasmachine,water;OpenStreetMap
+oway574854196;Waterfietsen;;;51.63573;5.67326;0;0;;;;;;;OpenStreetMap
+oway601243700;Regatta Center Medemblik;;;52.76964;5.11849;0;0;;0227547781;https://www.regattacenter.com/;info@regattacenter.com;;helling,kraan;OpenStreetMap
+oway618572243;De Zegge;;;52.33130;5.56053;0;0;;;;;;;OpenStreetMap
+oway636823603;De Meerkoet;;;52.52282;5.85622;0;0;;;;;;;OpenStreetMap
+oway646483537;Willem-Alexanderhaven;;;51.49617;4.05367;0;0;;;;;;stroom,toilet,vuilwater;OpenStreetMap
+oway652056217;WSV Haringvliet;;;51.82213;4.11844;0;0;;;;;;;OpenStreetMap
+oway652056218;WVH;;;51.82400;4.11896;0;0;;;;;;;OpenStreetMap
+oway684990064;Stadswerf Leeuwarden;;;53.20683;5.79997;0;0;;0614406880;https://stadswerfleeuwarden.frl/;;;;OpenStreetMap
+oway688007134;Haven West Repart;;;51.73926;3.82692;0;0;;;;;;;OpenStreetMap
+oway721714332;Jachthaven De Lunenburg;;;51.97376;5.36612;0;0;;0343577743;https://www.jachthaven-lunenburg.nl/;info@jachthaven-lunenburg.nl;;stroom,water,helling,kraan;OpenStreetMap
+oway721714333;WSV Rijn en Lek;;;51.97277;5.35949;0;0;;0630481079;https://www.rijnenlek.nl/;;31;stroom,water,toilet,douche,wasmachine,wifi,vuilwater,helling;OpenStreetMap
+oway722688836;WSV Ascola;;Swalmen;51.22778;6.01132;0;0;;0475503806;https://www.wsvascloa.nl/;secretariaatascloa@gmail.com;;stroom,water,toilet,douche,wifi,helling,kraan;OpenStreetMap
+oway722752738;Jachthaven Portofino;;;50.79677;5.70220;0;0;;0434094517;https://www.jachthaven-portofino.nl/;info@jachthaven-portofino.nl;;wifi;OpenStreetMap
+oway722752739;Watersportvereniging Eijsden;;;50.78436;5.70121;0;0;;;https://www.wv-eijsden.nl/;;;;OpenStreetMap
+oway722752740;Jachthaven Aqua Viva;;;50.78090;5.70109;0;0;;;http://www.aqua-viva.eu/;;;;OpenStreetMap
+oway725050041;Passantenhaven Veghel;;;51.61525;5.53541;0;0;;;http://www.verenigingen.sport.nl/knwv/wsvveghel;;;;OpenStreetMap
+oway753620923;De Merenburger;;;52.10677;4.45632;0;0;;0703273848;https://demerenburger.nl;;;;OpenStreetMap
+oway755436289;JSG Stadswerf;;;53.21535;6.59570;0;0;;;https://www.jachtstalling.com/home.html;;;;OpenStreetMap
+oway783637869;Annermond;;;53.07728;6.80127;0;0;;;;;;;OpenStreetMap
+oway785060982;E-Harbour;;;52.33528;4.91759;0;0;;;;;;stroom;OpenStreetMap
+oway792690865;Jachthaven van Wijk;;;52.17890;4.62955;0;0;;;https://www.jachthavenvanwijk.nl;;;;OpenStreetMap
+oway812673289;Marina Kaap Hoorn;;;52.64071;5.08119;0;0;;0639795030;https://marinakaaphoorn.nl;;;helling;OpenStreetMap
+oway816608922;Passantenhaven;;;52.84409;6.33876;0;0;;;;;;;OpenStreetMap
+oway817637560;Jachthaven Waardeiland;;;52.15581;4.51536;0;0;;0651153439;http://jachthavenwaardeiland.nl/;;;;OpenStreetMap
+oway820391528;Passantenhaven;;;52.14995;4.78027;0;0;;;;;;;OpenStreetMap
+oway820398187;Jachthaven Reiderhaven;;;53.15974;7.07528;0;0;;0653739742;https://www.reiderhaven.nl;info@reiderhaven.nl;;helling;OpenStreetMap
+oway824274934;WSV De Maaskant;;;51.79845;5.48054;0;0;;;https://www.wvdemaaskant.nl;;;;OpenStreetMap
+oway824274936;Jan de Groot Watersportcentrum;;;51.79809;5.47575;0;0;;0412482439;http://www.wscjandegroot.nl/page/jachthaven/;;;;OpenStreetMap
+oway824698941;"Watersportvereniging ""ALVO""";;;51.94865;4.47780;0;0;;;https://www.alvowsv.com;;;;OpenStreetMap
+oway834264651;Bekema's pôle;;;52.99360;5.51544;0;0;;;;;;;OpenStreetMap
+oway834652078;Watersportvereniging Neptunus;;;51.74492;5.33917;0;0;;;https://www.wvneptunus.nl/;;;helling;OpenStreetMap
+oway845977971;Jachthaven De Freek;;;52.16958;4.58781;0;0;;;;;;;OpenStreetMap
+oway849107411;Jachthaven Pluto;;;52.94751;4.77865;0;0;;0223865827;http://www.jachthavenpluto.nl;;;;OpenStreetMap
+oway854303754;passantenhaven Drylts;;;53.00759;5.62779;0;0;;;;;;;OpenStreetMap
+oway863230287;KMJC Den Helder;;;52.96254;4.78198;0;0;;0223652645;https://www.kmjc.eu/index.html;info@kmjc.eu;;brandstof,vuilwater;OpenStreetMap
+oway863908184;Jachthaven De Noord AA;;;52.17038;4.58503;0;0;;;;;;;OpenStreetMap
+oway907791153;Passantenhaven Joure;;;52.97194;5.78900;0;0;;;https://www.passantenhaven-joure.nl/;;;stroom,vuilwater;OpenStreetMap
+oway933053768;W.S.V.R.;;;51.93501;4.50663;0;0;;0104520078;https://www.wsvr.nl/;siraterces@wsvr.nl;;kraan;OpenStreetMap
+oway949743265;De Hoogt;;;51.78662;4.55586;0;0;;;;;;;OpenStreetMap
+oway951511716;De Bird;;;52.96871;5.58272;0;0;;;;;;;OpenStreetMap
+oway954766353;WSV De Ouwe Helling;;;52.41308;4.92738;0;0;;;http://www.deouwehelling.nl/;;;;OpenStreetMap
+oway954767830;Twiske Haven;;;52.44890;4.88767;0;0;;0756844890;https://twiskehaven.nl/;info@twiskehaven.nl;;restaurant,toilet,wifi;OpenStreetMap
+oway954769672;WSV De Breek;;;52.43209;4.90041;0;0;;0204823483;https://wsvdebreek.nl/;;;;OpenStreetMap
+oway956691773;Jachthaven de Hemrik;;;53.19145;5.84391;0;0;;0587850439;https://jachthavendehemrik.nl/;info@jachthavendehemrik.nl;;;OpenStreetMap
+oway965928646;HSVGHW | Westmaas;;;51.79015;4.47484;0;0;;;;;;;OpenStreetMap
+oway965954976;Thorner Zeilclub;;;51.15264;5.85886;0;0;;;https://thornerzeilclub.nl/;;;;OpenStreetMap
+oway966444507;Deko Marine;;;52.53380;5.44324;0;0;;;;;;;OpenStreetMap
+oway966444514;Parkhaven;;;52.53517;5.44434;0;0;;;;;;;OpenStreetMap
+oway967202294;Openbare steiger Wedde;;;53.06856;7.07003;0;0;;;;;;;OpenStreetMap
+oway973254950;Jachthaven De Batavier;;;51.79285;5.69854;0;0;;;https://www.debatavier.com/;;;helling;OpenStreetMap
+oway973254952;Jachthaven Hoogeerd;;;51.79099;5.69965;0;0;;;https://wsvhoogeerd.nl/jachthaven/;;;helling;OpenStreetMap
+oway973610893;Stadshaven;;;51.44486;3.57844;0;0;;;;;;toilet;OpenStreetMap
+oway981207271;Ottenhome;;;52.22872;5.07526;0;0;;;;;;;OpenStreetMap
+oway983642344;Donkers;;;51.95638;4.49765;0;0;;;;;;;OpenStreetMap
+oway989162651;WSV De Kraaijenbergse Plassen;;;51.75157;5.84486;0;0;;;;;;helling;OpenStreetMap
+oway996074948;Dex-haven;;;52.49428;4.79438;0;0;;;;;;;OpenStreetMap
+oway997143326;Watersportvereniging Het Witte Huis;;;52.18717;5.08456;0;0;;;https://www.wsv-hetwittehuis.nl/;;;;OpenStreetMap
+oway1013497047;Passantenhaven Sassenheim;;;52.21632;4.51947;0;0;;;;;;;OpenStreetMap
+oway1014925628;De Klompskippers;;;53.25641;5.78743;0;0;;0638709227;https://www.deklompskippers.nl/;;;helling;OpenStreetMap
+oway1026540206;Watersportvereniging De Bommeer;;;51.93678;4.32882;0;0;;;;;;restaurant;OpenStreetMap
+oway1037380547;Recreatiepark Leyenspolder;;;52.96352;5.72055;0;0;;0513499010;https://www.leyenspolder.nl;;;;OpenStreetMap
+oway1040460429;Haven Sauwerd;;;53.29497;6.52467;0;0;;;;;;;OpenStreetMap
+oway1052007800;Flaauwershaven;;;51.67792;3.85719;0;0;;;;;;;OpenStreetMap
+oway1058205941;Tjarda;;;52.19065;4.50761;0;0;;;;;;;OpenStreetMap
+oway1059267610;WSV Buurman;;;51.97863;4.57271;0;0;;;;;;stroom;OpenStreetMap
+oway1065110292;Hoflee;;;52.20886;4.51660;0;0;;;;;;;OpenStreetMap
+oway1071292444;Watersportvereniging Oosterland;;;51.92272;4.15431;0;0;;;;;;;OpenStreetMap
+oway1072664760;WSV de Snap;;;51.82258;4.81960;0;0;;;https://www.wsvdesnap.nl/;;;kraan;OpenStreetMap
+oway1088865661;Jachthaven De Oude Potmarge;;Leeuwarden;53.19436;5.83223;0;0;;;https://www.jachthavendeoudepotmarge.nl/;;;;OpenStreetMap
+oway1101027631;Botenstalling Nooitgedacht;;;52.35716;4.96107;0;0;;;;;;;OpenStreetMap
+oway1103895029;Sleepboothaven Leiden;;;52.16207;4.49903;0;0;;;https://www.fven.nl/leiden/;;;;OpenStreetMap
+oway1144512398;Haven van Laaxum;;;52.85194;5.41097;0;0;;;;;;;OpenStreetMap
+oway1152719705;Jachthaven Schipsloot;;;52.88611;5.98597;0;0;;;;;;;OpenStreetMap
+oway1188714937;Passantenhaven Wâldsein;;;52.94511;5.62904;0;0;;0514591525;https://www.derakken.nl/de/;info@derakken.nl;;vuilwater,wifi;OpenStreetMap
+oway1191839930;Noorderhaven;;;53.02102;5.20382;0;0;;;;;;;OpenStreetMap
+oway1196166117;Marker Wadden;;;52.58187;5.36881;0;0;;0334797111;https://www.natuurmonumenten.nl/projecten/marker-wadden/welkom-op-marker-wadden;;31;;OpenStreetMap
+oway1200656097;Passantenhaven Langweer;;;52.96151;5.72173;0;0;;;https://www.passantenhavenlangweer.nl;;;vuilwater;OpenStreetMap
+oway1203265627;Holland Sport Boat Centre;;;52.36796;4.96815;0;0;;0206947527;https://www.hollandsport.nl/;info@hollandsport.nl;;;OpenStreetMap
+oway1208894275;Staverno Nassaukade;;;52.37996;4.87889;0;0;;;http://www.staverno.nl;;;;OpenStreetMap
+oway1214770794;Haarlemsche Jachtwerf;;;52.34752;4.64144;0;0;;;http://haarlemschejachtwerf.nl/Site/Welkom.html;;;helling;OpenStreetMap
+oway1218867734;Watersportvereniging Leiden;;;52.17062;4.51365;0;0;;;https://wvleiden.nl/;;;;OpenStreetMap
+oway1229731437;"Jachthaven ""De Vlonder""";;;52.43938;4.75254;0;0;;0651239812;https://devlonder.info/;houttransport1922@gmail.com;;stroom,water,toilet,douche,wasmachine;OpenStreetMap
+oway1236145709;Jachthaven Kaap Hoorn;;;53.04528;5.78081;0;0;;;https://jachthavenkaaphoorn.nl/;info@jachthavenkaaphoorn.nl;;douche,kraan,toilet,water;OpenStreetMap
+oway1261913614;WSV Het Esmeer;;;51.78563;5.11266;0;0;;;;;;;OpenStreetMap
+oway1291039459;Harlinger Watersportvereniging;;;53.17784;5.42208;0;0;;0517416898;https://www.hwsv.frl/;havenmeester@hwsv.frl;;stroom,water,toilet,douche,wifi;OpenStreetMap
+oway1292424696;Jachtwerf Atlantic;;Harlingen;53.17518;5.43399;0;0;;0517417658;https://www.atlanticyachts.nl/jachthaven/;;;;OpenStreetMap
+oway1302853584;Jachthaven Kempers;;;52.22810;4.68522;0;0;;0172503000;https://www.kemperswatersport.nl/;;;stroom,vuilwater;OpenStreetMap
+oway1309839671;Jachthaven;;;53.16836;7.03600;0;0;;;;;;;OpenStreetMap
+oway1314819628;Jachthaven Oranjeplaat;;;51.51084;3.70231;0;0;;0118601248;https://www.jachthavenoranjeplaat.nl/;retseemnevah@jachthavenoranjeplaat.nl;;stroom,water,toilet,douche,wifi,vuilwater,kraan;OpenStreetMap
+oway1320964606;Suderkade;;;53.09637;5.83738;0;0;;;;;;;OpenStreetMap
+oway1351579473;Fokkerhaven;;;52.06517;4.33765;0;0;;0653162040;https://fokkerhaven.nl;info@fokkerhaven.nl;;;OpenStreetMap
+oway1391856469;RZV Gouda;;;52.03968;4.72189;0;0;;0683404501;https://www.roeienzeil.nl/;;;;OpenStreetMap
+oway1395990822;Elfhoeven;;;52.02590;4.73652;0;0;;;https://www.elfhoeven.nl/;;;;OpenStreetMap
+oway1420183411;Passantenhaven Weerdsluis;;;52.09692;5.11424;0;0;;;;;;stroom,toilet,douche;OpenStreetMap
+oway1424549187;Haven Ommen;;;52.51854;6.41716;0;0;;;https://www.wsvommen.nl/havenkantoor;;;helling;OpenStreetMap
+oway1436504034;WSV Battenoord;;;51.70583;4.12876;0;0;;;https://wsvbattenoord.nl/;;;;OpenStreetMap
+oway1442548015;Haven Raerd;;;53.09840;5.75575;0;0;;;;;;helling;OpenStreetMap
+oway1455210600;Draaisma Scheeps- en Jachtwerf;;;53.18287;5.53749;0;0;;;;;;;OpenStreetMap
+oway1472493265;Marina de Horne;;;53.04267;5.77614;0;0;;0566769009;https://www.terhernenautic.nl/jachthaven/;info@terhernenautic.nl;;brandstof,kraan,stroom,water;OpenStreetMap
+oway1491045025;Havenmond Alde Leie;;;53.28854;5.73128;0;0;;;https://www.aldeleie.nl/toerisme/havencommissie/;;;helling,vuilwater;OpenStreetMap
+oway1503620859;Jachthaven 't Eiland;;;51.98922;6.04766;0;0;;0313631620;https://www.jhte.nl;;;helling;OpenStreetMap
+oway1505295080;Jachthaven De Rhederlaagse Meren;;;51.99452;6.03322;0;0;;0313632211;https://www.rhederlaagsemeren.nl;;;helling;OpenStreetMap
+oway1521083236;Camping De Badhoeve;;;52.38562;5.01335;0;0;;;;;;;OpenStreetMap
+oway1558587352;De Kreupel;;;52.79373;5.23848;0;0;;0515533555;https://ijsselmeeralmanak.nl/havens/havens-ijsselmeer/andijk/de-kreupel/;;;;OpenStreetMap
+oway1569516987;Passantenhaven It Krúswetter;;;53.13640;5.64737;0;0;;0517341040;https://www.it-kruswetter.nl/passanten-haven/;info@it-kruswetter.nl;;;OpenStreetMap
+oway1589168509;Jachthaven Sneekerhof;;;53.04830;5.77148;0;0;;0566689595;https://www.sneekerhof.nl;info@sneekerhof.nl;;restaurant,toilet;OpenStreetMap
+oway1595279876;WV Schieland;;;51.93879;4.49722;0;0;;;;;;;OpenStreetMap
+oway1595307243;Aqualux;;;53.07117;5.80263;0;0;;0613239302;https://aqualux.nl/;;;;OpenStreetMap
+oway1595417236;Passantenhaven Bierkade;;;52.07455;4.31865;0;0;;0704451869;https://www.ooievaart.nl;info@ooievaart.nl;;;OpenStreetMap
+oway1596223677;Jachthaven Waterland;;;52.45977;5.04421;0;0;;;https://www.waterlandyacht.nl/;;;toilet;OpenStreetMap
+orelation5337573;ZV het Y;;;52.37788;4.99337;0;0;;;https://www.zvhety.nl/havens/durgerdam;;;;OpenStreetMap
+orelation11913190;WSV Blauwe Diamant;;;52.33659;5.51430;0;0;;;http://www.wsvblauwediamant.nl/;;;;OpenStreetMap
+orelation13113705;Aanloophaven Huizen;;;52.30028;5.26579;0;0;;;;;;;OpenStreetMap
+orelation14473593;Stadshaven;;;53.20343;5.79205;0;0;;;https://www.leeuwarden.nl/nl/haven-prinsentuin-leeuwarden;;;;OpenStreetMap
+orelation17702086;Jachthaven De Leeuwenbrug — Zuiderhaven;;;53.17216;5.41749;0;0;;0653846734;https://jachthavenleeuwenbrug.nl/;havenmeester@jachthavenleeuwenbrug.nl;;;OpenStreetMap
+orelation17878580;Moby Dick;;;52.23198;5.09434;0;0;;;https://www.watersportbedrijfmobydick.nl/;;;;OpenStreetMap
+orelation18125557;Pikmeerhaven;;;53.09461;5.84407;0;0;;;;;;stroom;OpenStreetMap
+orelation20279521;WV Aegir;;;51.94754;4.49204;0;0;;;https://www.wv-aegir.nl/;;;;OpenStreetMap
+orelation20574608;de Jong;;;52.03809;4.72132;0;0;;;;;;;OpenStreetMap
+orelation21875900;WSV de kleine Bernisse;;Heenvliet;51.86700;4.24984;0;0;;;;;;;OpenStreetMap
