@@ -1,1 +1,31 @@
-{ "nieuwste": "0.26" }
+{
+ "nieuwste": "0.36",
+ "android": {
+  "versie": "0.36",
+  "bestand": "https://github.com/Vaarbaken/vaarbaken.github.io/releases/download/0.36/Vaarbaken.apk",
+  "bytes": 134712515,
+  "sha256": "0fd0cdd0e1c52fa56e092d144ad664184b110722ec06035c1689789b8681d561",
+  "handtekening": "Kr4FkGthztPtdjnfabrfu0IZfIXn3qd5b6z8sBUb36XElI39U3i7fUp242vcA8+n3kcogwf7guwdMkkaHfS2aw3WBj9PwoBJSdv+Ow1ennTFSZtJGV0363STAAQ+9EqM+wci+6tICa3rTgnuZXQmCX7VnBrov2gLfjOXj9EtTEJBayr9rsPa4+ULO1en3JXs4+AI8tZqjf+Vf41KrwsrhKzKaLoLHTlR6rVJvFBOwZvmpElFLl3NRYGma8NmPWKxOWapL8skxgcl9piczysX3hv+Wkzahngvh6yjTosxjQ7IDENu6JvtcZhPLLlJh1ejGwLpf1SbYPrlBSt/OXSOSm5DeGnbkhMVlqf7QNwqjor/oDciEXfT+Jq+rx01B23BXFxQ/Mcct2Dh+6vFVj4chB60nV8PDh7TZo+okPJxqv69JXRfjlL3/F0pg3ozOnr4H+yqfFRxH0OvZirbDV4u8YPUbuSfCjl5BVJjJPSATxhLGibRUUTxA9GIlEhbRIgR3TvYJQTWnAPML8Hqafd3NjHEp5k/EbhXYwlvUVqPxnvdyg4jKWlh4T0lzjh/e0JwcoItq1G5JQlzH6LzPI6PjRz8wnVSxiGEQiBv18jBmRtk7lQ+y+nfEPSBqnTqlOyDNPpkH2IR43Qe6fCcicY19dzXBs8Q8Z73oNoSP27Qrzw=",
+  "nieuw": [
+   "Om stremmingen heen varen en zelf je vertrekdag kiezen",
+   "Gemeten wind en regen, ook op een andere plek",
+   "Borden op bijna 200 bruggen",
+   "Waarschuwingen van het KNMI voor harde wind",
+   "Man overboord, ankerwacht en gratis aanlegplekken"
+  ]
+ },
+ "windows": {
+  "versie": "0.36",
+  "bestand": "https://github.com/Vaarbaken/vaarbaken.github.io/releases/download/0.36/Vaarbaken.msi",
+  "bytes": 202113536,
+  "sha256": "b90419b89f33c6dd76d842f5a6ef79401434ca06ed8fe4601230b93b2133a14f",
+  "handtekening": "ktyIMQx5lNGZpZ0GqGSiF0BlqPeSw69qtBzw7H01qvpO9CTrznam7WPE61sPtaXorTQKvWrdI0BmZFI/fsusF/0roxAlB7arOA0QOnRD27RqI/xu5lQzPUk7NjnyoFEtQ36ecwyZvHvrdT+OxXueei3gNjiVgVlkAtaJr/CwTOruP0w2VAE1NW8NID3qQoU8t9sW/3iBSOs5onGMwpnAF0qa4BXUAsUfABMv01M2R/nyMtyoaTO3fTi779n3EoHClfb0GXBz/Fm9nDsbBJk0n6JGGX5mLGUKkdwldjTEAIMwIhnxlQBItqwj9qZLQ1EgQ53V1Bns/6AhKdIvbxFiSU0olC5+k0myY5KSVoAh5B1fLG9l/tAIJHYSlIHzbgkR2BD55KudWUf+m2TingFObKBCw/nm34OsZVzx9fZbkk1FzixU9SqEmBh6uolrO2OYUj/OUACddq/qBRqAyXMRPAFwgELKm7Pl0dQ82hpZG0KeXbuNwQc1uJjXF8Ml61NCenU00fViW6/6QsxGmN4izIaqflnYTh+IiJ2czZu5X4ay6kqoOsER/N5p7TiiLVFovfLipSf3fkH3Lz3ZFWOy3oseHM308GP0xWE1iG/3Zex9f/UEQ5kQJBM99H3S8Yy9GFZZx51OShFLppBNU+uaB4ypFTgQcwJ7h/LWG3Oaz64=",
+  "nieuw": [
+   "Om stremmingen heen varen en zelf je vertrekdag kiezen",
+   "Gemeten wind en regen, ook op een andere plek",
+   "Borden op bijna 200 bruggen",
+   "Waarschuwingen van het KNMI voor harde wind",
+   "Man overboord, ankerwacht en gratis aanlegplekken"
+  ]
+ }
+}
