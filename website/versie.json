@@ -1,31 +1,31 @@
 {
- "nieuwste": "0.36",
+ "nieuwste": "0.38",
  "android": {
-  "versie": "0.36",
-  "bestand": "https://github.com/Vaarbaken/vaarbaken.github.io/releases/download/0.36/Vaarbaken.apk",
-  "bytes": 134712515,
-  "sha256": "0fd0cdd0e1c52fa56e092d144ad664184b110722ec06035c1689789b8681d561",
-  "handtekening": "Kr4FkGthztPtdjnfabrfu0IZfIXn3qd5b6z8sBUb36XElI39U3i7fUp242vcA8+n3kcogwf7guwdMkkaHfS2aw3WBj9PwoBJSdv+Ow1ennTFSZtJGV0363STAAQ+9EqM+wci+6tICa3rTgnuZXQmCX7VnBrov2gLfjOXj9EtTEJBayr9rsPa4+ULO1en3JXs4+AI8tZqjf+Vf41KrwsrhKzKaLoLHTlR6rVJvFBOwZvmpElFLl3NRYGma8NmPWKxOWapL8skxgcl9piczysX3hv+Wkzahngvh6yjTosxjQ7IDENu6JvtcZhPLLlJh1ejGwLpf1SbYPrlBSt/OXSOSm5DeGnbkhMVlqf7QNwqjor/oDciEXfT+Jq+rx01B23BXFxQ/Mcct2Dh+6vFVj4chB60nV8PDh7TZo+okPJxqv69JXRfjlL3/F0pg3ozOnr4H+yqfFRxH0OvZirbDV4u8YPUbuSfCjl5BVJjJPSATxhLGibRUUTxA9GIlEhbRIgR3TvYJQTWnAPML8Hqafd3NjHEp5k/EbhXYwlvUVqPxnvdyg4jKWlh4T0lzjh/e0JwcoItq1G5JQlzH6LzPI6PjRz8wnVSxiGEQiBv18jBmRtk7lQ+y+nfEPSBqnTqlOyDNPpkH2IR43Qe6fCcicY19dzXBs8Q8Z73oNoSP27Qrzw=",
+  "versie": "0.38",
+  "bestand": "https://github.com/Vaarbaken/vaarbaken.github.io/releases/download/0.38/Vaarbaken.apk",
+  "bytes": 135230098,
+  "sha256": "bdbbcb48d0a219a959a7b852e617d160e5fe0cfce97bae53f60d01fcef1fc3fc",
+  "handtekening": "ZVp/LRoZdoDoyuDlSiYkLtnqgNvMqbI8rTlfR6ebmbOtEFhh1XEPmxCh5qKiiEXsKYYOuhHDSm87JpNw3SiBb/D1BUyxFHURha8LR9zVor1fELo9mn4JWCT/Bf2//6iJH1CT//A6uH4fqI++ADcnREoS+1c+qNWxXS2XmGYPBmsqfpGR0iRDMgEXt+QvNhbYhYPQ2JSzaybWYAZGyx2SU2SUhKAu/GYrxW/3lSYz4iEZfGdSlSq3Q+FXbkYtZ+FlEAoxUSuHRl4NQ2xW5slOh1ssH5JFZB3DcWWupUXLJuxirxXp+LtPeslTx8CZqjGvfYew2cHdgaVLFgdWAKAXZ6IQ68TT8o+IjRAm/P347eLQFZOwo6AC+IZZukjGbXd0mKjolmRrJifd/YIh44AHHqUM0VuTpsqPI8cft8+EiSusMnpSyj3uGBopZdtPukmgUI9ry+0tKVAJlgs9ItIvF3hV4DIiGHX01nvah2zUYjPasdVBxvQrf3HXf/MFKgKs/fNp7A7xY5e66g8YE0r8Oqy5ZXwkbMHOZnXmawXBrBtDm6K+pYIg3aIqXRdrghYA6hRDwC0ZOqz1rnZdyeEAq3fI8ZlvH2hSg7wmKnm/oHvQFnIgYr+AZPqdL1kAHIFGEGjWdcJGc3gn282pAh7hVFkBdxyWrwQPywQBpekNC7o=",
   "nieuw": [
-   "Om stremmingen heen varen en zelf je vertrekdag kiezen",
-   "Gemeten wind en regen, ook op een andere plek",
-   "Borden op bijna 200 bruggen",
-   "Waarschuwingen van het KNMI voor harde wind",
-   "Man overboord, ankerwacht en gratis aanlegplekken"
+   "Meer op de kaart: vaargeulen, vuurtorens, kilometerborden en veren",
+   "Ook brandstof, aanlegplaatsen, trailerhellingen en zwemwater",
+   "De diepte van een deel van de havens op de kaart",
+   "Cirkels om je boot, en al je tochten samen op de kaart",
+   "Windows: wat je aantikt, zie je nu altijd meteen"
   ]
  },
  "windows": {
-  "versie": "0.36",
-  "bestand": "https://github.com/Vaarbaken/vaarbaken.github.io/releases/download/0.36/Vaarbaken.msi",
-  "bytes": 202113536,
-  "sha256": "b90419b89f33c6dd76d842f5a6ef79401434ca06ed8fe4601230b93b2133a14f",
-  "handtekening": "ktyIMQx5lNGZpZ0GqGSiF0BlqPeSw69qtBzw7H01qvpO9CTrznam7WPE61sPtaXorTQKvWrdI0BmZFI/fsusF/0roxAlB7arOA0QOnRD27RqI/xu5lQzPUk7NjnyoFEtQ36ecwyZvHvrdT+OxXueei3gNjiVgVlkAtaJr/CwTOruP0w2VAE1NW8NID3qQoU8t9sW/3iBSOs5onGMwpnAF0qa4BXUAsUfABMv01M2R/nyMtyoaTO3fTi779n3EoHClfb0GXBz/Fm9nDsbBJk0n6JGGX5mLGUKkdwldjTEAIMwIhnxlQBItqwj9qZLQ1EgQ53V1Bns/6AhKdIvbxFiSU0olC5+k0myY5KSVoAh5B1fLG9l/tAIJHYSlIHzbgkR2BD55KudWUf+m2TingFObKBCw/nm34OsZVzx9fZbkk1FzixU9SqEmBh6uolrO2OYUj/OUACddq/qBRqAyXMRPAFwgELKm7Pl0dQ82hpZG0KeXbuNwQc1uJjXF8Ml61NCenU00fViW6/6QsxGmN4izIaqflnYTh+IiJ2czZu5X4ay6kqoOsER/N5p7TiiLVFovfLipSf3fkH3Lz3ZFWOy3oseHM308GP0xWE1iG/3Zex9f/UEQ5kQJBM99H3S8Yy9GFZZx51OShFLppBNU+uaB4ypFTgQcwJ7h/LWG3Oaz64=",
+  "versie": "0.38",
+  "bestand": "https://github.com/Vaarbaken/vaarbaken.github.io/releases/download/0.38/Vaarbaken.msi",
+  "bytes": 202879608,
+  "sha256": "4d765eb6ecb68d61e544ea0a4aec7a83329d74da2df4ba272e554f8eb07b1850",
+  "handtekening": "jelgt+85nj8N1wSUf9JyS162SknUIK0EhB+IgbHzZxnQnZtoFuGD8SakrV7Xp3riwdIHPW1L8ZJ6MJfXW4faOGkgDREkWMj/bys32r5//Z5otBzra2jIctMKv4hkoKQgDC6aTecWIG90EHlfMcViI8cXkEq+p8MmZ6Bjitvk+mz1uiT2cS+bPw5Ud92yMab2hVxVDLyOHi8PCBZ0ZYCBV+37gQhXSfpno85obRVOAX4DIQrVve+30xe/qfecjDWE0jmgs5Pze9ZTKxg0rayQidhopg33G5tM+w4vayob3S13u5d+WPSBU/jVP7AmCIzPs2XhfwJKc+18cRjVgAsIMVNXoavbWYAZ3SSapohbM+OWcEDVUFXE5whNm4pqBnEBda3dcrh+1NTTFtK+CcTSbgjgmmxZcFkkLBebZgYBg60GqozOfmH/rqw1sTgHGmYtPDl9zWM8Oh8DJUaUlpGB6aWXsxnFnFuGkkhqWwzP4cEiIPl4XUnIdsTOQBVIdsBmCdG404C4c+UpR7eejlOgeQGf0MUoPzux8ioDdi6PnxXpKGQk7dno6SEi3WDmEYAEOBrTB6EbfHCeRkEOTR+g+peR8YXBuME1jpVzpmmHOt1qLzMoZmBp/Oa4lJrNOQUW4ZdOc3fjzX+WMKB7e0OoHExl1xQRITtNEwvjlsQJF1I=",
   "nieuw": [
-   "Om stremmingen heen varen en zelf je vertrekdag kiezen",
-   "Gemeten wind en regen, ook op een andere plek",
-   "Borden op bijna 200 bruggen",
-   "Waarschuwingen van het KNMI voor harde wind",
-   "Man overboord, ankerwacht en gratis aanlegplekken"
+   "Meer op de kaart: vaargeulen, vuurtorens, kilometerborden en veren",
+   "Ook brandstof, aanlegplaatsen, trailerhellingen en zwemwater",
+   "De diepte van een deel van de havens op de kaart",
+   "Cirkels om je boot, en al je tochten samen op de kaart",
+   "Windows: wat je aantikt, zie je nu altijd meteen"
   ]
  }
 }
