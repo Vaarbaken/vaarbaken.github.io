@@ -1,6 +1,6 @@
 // Telt de downloads en stelt na een klik op downloaden een vrijwillige vraag. De download zelf wacht nergens op.
 {
-  const DOEL = 'https://forminit.com/f/5n2l3ubktte', VANAF = 100, EIGEN = 5; // EIGEN: onze eigen downloads van voor de teller
+  const DOEL = 'https://forminit.com/f/5n2l3ubktte', VANAF = 1, EIGEN = 5; // EIGEN: onze eigen downloads van voor de teller
   const $ = id => document.getElementById(id), kaart = $('vraagkaart'), f = $('vraagform');
   fetch('https://api.github.com/repos/Vaarbaken/vaarbaken.github.io/releases?per_page=100').then(r => r.ok ? r.json() : []).then(l => {
     const n = l.flatMap(r => r.assets).filter(a => /\.(apk|msi)$/.test(a.name)).reduce((s, a) => s + a.download_count, 0) - EIGEN;
